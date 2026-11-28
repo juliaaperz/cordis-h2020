@@ -110,7 +110,19 @@ etiquetas y no a los modelos.
 ### 4.1. TF-IDF
 <!-- Lucía Mora -->
 ### 4.2. Word2Vec
-<!-- Lucía Fournier -->
+
+Entrenamos Word2Vec únicamente con los resúmenes del conjunto de entrenamiento para aprender representaciones adaptadas al vocabulario científico del corpus. Frente a utilizar embeddings generales preentrenados, esta opción permite aprender relaciones propias de nuestros textos, aunque depende de la cantidad y frecuencia de los términos disponibles.
+
+El preprocesado consiste en pasar a minúsculas, tokenizar, eliminar stopwords del inglés y lematizar. Conservamos únicamente palabras alfabéticas de más de dos caracteres.
+
+Probamos vectores de 100 y 300 dimensiones, con ventana de contexto de 5, frecuencia mínima de 5 y 10 épocas de entrenamiento. El vocabulario obtenido contiene 24.887 palabras.
+
+Representamos cada resumen mediante la media de los vectores de sus palabras conocidas. Así obtenemos un vector de tamaño fijo, aunque perdemos el orden de las palabras. Las palabras fuera del vocabulario (OOV) se ignoran al calcular la media. Si no hay ninguna palabra conocida, se utiliza un vector de ceros.
+
+El porcentaje de tokens OOV fue del 3,5 % en validación y del 3,4 % en test. No se observaron resúmenes sin palabras conocidas.
+
+Para clasificar utilizamos un pipeline con StandardScaler y regresión logística. Probamos C = 0,01, 0,1 y 1, seleccionando la configuración mediante macro-F1 de validación en nivel 2. La mejor combinación fue Word2Vec de 300 dimensiones y C = 0,1, con un macro-F1 de validación de 0,287. El escalado se ajustó únicamente con entrenamiento.
+
 ### 4.3. Embeddings contextuales (BERT congelado)
 <!-- María -->
 
@@ -118,7 +130,43 @@ etiquetas y no a los modelos.
 ### 5.1. Modelo de scikit-learn
 <!-- Lucía Mora -->
 ### 5.2. Red neuronal en PyTorch
-<!-- Lucía Fournier -->
+
+Aplicamos una red neuronal a tres representaciones de los resúmenes: Word2Vec, TF-IDF y embeddings congelados de BERT con pooling de media. Los embeddings de BERT se utilizan como entrada; no se ajustan los pesos de BERT.
+
+La arquitectura es:
+
+Entrada → capa lineal → ReLU → Dropout → capa lineal de salida.
+
+La capa de salida tiene una neurona por clase. Probamos cuatro configuraciones, combinando 256 o 512 neuronas ocultas con dropout de 0,2 o 0,5.
+
+Utilizamos entropía cruzada (CrossEntropyLoss), optimizador Adam, tasa de aprendizaje de 0,001, weight_decay de 0,0001 y lotes de 128 ejemplos. Entrenamos durante un máximo de 50 épocas, con parada temprana tras 5 épocas sin mejora del macro-F1 de validación. Al terminar, recuperamos los pesos de la mejor época.
+
+Para TF-IDF utilizamos min_df=5, max_df=0.5 y sublinear_tf=True. Estandarizamos Word2Vec y BERT con StandardScaler ajustado únicamente sobre entrenamiento. TF-IDF conserva su normalización L2.
+
+Las mejores configuraciones para nivel 2 fueron:
+
+| Representación | Neuronas ocultas | Dropout | Macro-F1 de validación |
+|---|---:|---:|---:|
+| Word2Vec | 512 | 0,5 | 0,307 |
+| TF-IDF | 512 | 0,5 | 0,362 |
+| BERT con media | 256 | 0,2 | 0,322 |
+
+La red sobre TF-IDF obtuvo el mayor macro-F1 de validación entre las alternativas probadas. La red sobre Word2Vec mejoró el resultado de la regresión logística sobre esa misma representación: 0,307 frente a 0,287.
+
+Seleccionamos los hiperparámetros con validación en nivel 2 y los reutilizamos para entrenar una red independiente de nivel 1. El conjunto de test se reservó para generar las predicciones finales, sin utilizarlo para elegir configuraciones.
+
+Para analizar el sobreajuste registramos la pérdida de entrenamiento, la pérdida de validación y el macro-F1 de validación en cada época. Un descenso de la pérdida de entrenamiento acompañado de un aumento de la pérdida de validación puede indicar sobreajuste. Utilizamos dropout, weight_decay y parada temprana para limitarlo.
+
+#### Curvas de aprendizaje
+
+Las siguientes curvas corresponden a las configuraciones seleccionadas para nivel 2.
+
+![Curvas de la red sobre Word2Vec](figuras/w2v_mlp_curvas.png)
+
+![Curvas de la red sobre TF-IDF](figuras/tfidf_mlp_curvas.png)
+
+![Curvas de la red sobre BERT](figuras/bert_mlp_curvas.png)
+
 ### 5.3. Fine-tuning de un Transformer
 <!-- María -->
 
