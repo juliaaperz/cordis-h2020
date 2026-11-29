@@ -108,7 +108,18 @@ etiquetas y no a los modelos.
 
 ## 4. Representaciones del texto
 ### 4.1. TF-IDF
-<!-- Lucía Mora -->
+
+Usamos solo el resumen de cada proyecto. Pasamos el texto a minúsculas y lo tokenizamos con
+`wordpunct_tokenize` de NLTK. Conservamos los tokens alfabéticos de al menos tres caracteres,
+eliminamos las palabras vacías en inglés y aplicamos el lematizador WordNet. Por ejemplo,
+*networks* pasa a *network*.
+
+Ajustamos el vocabulario y los pesos IDF solo con el conjunto de entrenamiento. Usamos
+`min_df=5` para descartar términos que aparecen en menos de cinco resúmenes y `max_df=0.5`
+para descartar los que aparecen en más de la mitad. Aplicamos frecuencia sublineal
+(`1 + log(tf)`) y normalización L2. Probamos unigramas y la combinación de unigramas y
+bigramas. La configuración elegida usa unigramas y da una matriz dispersa de unas 18.830
+columnas. Validación y prueba se transforman con el mismo vectorizador.
 ### 4.2. Word2Vec
 
 Entrenamos Word2Vec únicamente con los resúmenes del conjunto de entrenamiento para aprender representaciones adaptadas al vocabulario científico del corpus. Frente a utilizar embeddings generales preentrenados, esta opción permite aprender relaciones propias de nuestros textos, aunque depende de la cantidad y frecuencia de los términos disponibles.
@@ -127,8 +138,29 @@ Para clasificar utilizamos un pipeline con StandardScaler y regresión logístic
 <!-- María -->
 
 ## 5. Modelos
-### 5.1. Modelo de scikit-learn
-<!-- Lucía Mora -->
+### 5.1. Regresión logística
+
+Entrenamos una regresión logística multiclase con los vectores TF-IDF. En el nivel 2
+probamos 12 combinaciones de representación (unigramas o unigramas con bigramas),
+regularización (`C` de 1, 10 o 100) y pesos por clase (uniformes o balanceados).
+Elegimos por macro-F1 de validación, que da el mismo peso a cada clase. Los pesos
+balanceados aumentan la importancia de las clases con menos ejemplos durante el
+entrenamiento.
+
+En la búsqueda del notebook 02, la mejor configuración fue unigramas, `C=10` y
+`class_weight="balanced"`, con un macro-F1 de validación de 0,396. Con bigramas,
+la mejor combinación llegó a 0,393. La clasificación de nivel 1 se entrenó por
+separado con la misma configuración y la misma partición.
+
+![Búsqueda de hiperparámetros de la regresión logística](figuras/tfidf_logreg_validacion.png)
+
+Al volver a entrenar con esa configuración, el macro-F1 de validación del nivel 2
+fue 0,397. La tabla recoge los resultados de los CSV que lee el notebook 05.
+
+| Etiqueta | Accuracy en validación | Macro-F1 en validación | Accuracy en prueba | Macro-F1 en prueba |
+|---|---:|---:|---:|---:|
+| Nivel 2 (39 clases) | 0,520 | 0,397 | 0,503 | 0,377 |
+| Nivel 1 (6 clases) | 0,658 | 0,605 | 0,651 | 0,602 |
 ### 5.2. Red neuronal en PyTorch
 
 Aplicamos una red neuronal a tres representaciones de los resúmenes: Word2Vec, TF-IDF y embeddings congelados de BERT con pooling de media. Los embeddings de BERT se utilizan como entrada; no se ajustan los pesos de BERT.
@@ -187,29 +219,26 @@ La extensión parte del notebook 06 compartido por el equipo y reutiliza el
 preprocesamiento del notebook 02. Los clasificadores planos se volvieron a
 entrenar para esta comparación. La ejecución se realizó con scikit-learn 1.9.1.
 
-| Modelo | val accuracy | val macro-F1 | test accuracy | test macro-F1 |
+| Modelo | Accuracy en validación | Macro-F1 en validación | Accuracy en prueba | Macro-F1 en prueba |
 | --- | --- | --- | --- | --- |
-| plano | 0.520 | 0.397 | 0.503 | 0.377 |
-| jerárquico | 0.485 | 0.361 | 0.471 | 0.343 |
-| jerárquico con raíz verdadera (oráculo) | 0.721 | 0.598 | 0.706 | 0.566 |
+| plano | 0,520 | 0,397 | 0,503 | 0,377 |
+| jerárquico | 0,485 | 0,361 | 0,471 | 0,343 |
+| jerárquico con raíz verdadera (oráculo) | 0,721 | 0,598 | 0,706 | 0,566 |
 
 ![Macro-F1 en test](figuras/extension_comparacion.png)
 
-En prueba, la diferencia de macro-F1 (jerárquico menos plano) fue -0.035.
-El intervalo percentil del 95 % con 1.000 remuestreos emparejados fue
-[-0.047, -0.021]. El intervalo favorece al clasificador plano.
+**La jerarquía no mejora la clasificación de nivel 2 en este experimento.**
+En prueba, la diferencia de macro-F1 (jerárquico menos plano) fue de −0,035.
+El intervalo del 95 % obtenido con 1.000 remuestreos emparejados fue
+[−0,047, −0,021]. Como excluye el cero, la diferencia es estadísticamente
+significativa y favorece al clasificador plano.
 
-La raíz se predijo correctamente en el 65.1 % de los
-proyectos de prueba. Cuando falla la raíz, el segundo clasificador no puede elegir
-la subcategoría correcta. Este caso representa 1673 de los
-2537 errores del jerárquico. Con la raíz verdadera, su macro-F1
-fue 0.566, una diferencia de +0.224 respecto a la
-cascada. Entre los errores del plano, el
-65.3 % cambió de raíz.
-En la cascada, esa proporción fue del
-65.9 %.
+La primera etapa acertó la raíz en el 65,1 % de los proyectos de prueba.
+Fallar la raíz explica 1.673 de los 2.537 errores del jerárquico (65,9 %,
+aproximadamente el 66 %). Al darle la raíz correcta al segundo clasificador, el macro-F1 sube a 0,566.
+En el modelo plano, el 65,3 % de los errores también fueron confusiones entre raíces distintas.
 
-Mayores subidas de F1 por clase: health sciences (+0.031), history and archaeology (+0.029), nanotechnology (+0.016). Mayores bajadas: other engineering and technologies (-0.183), educational sciences (-0.176), animal and dairy science (-0.114).
+Mayores subidas de F1 por clase: health sciences (+0,031), history and archaeology (+0,029), nanotechnology (+0,016). Mayores bajadas: other engineering and technologies (−0,183), educational sciences (−0,176), animal and dairy science (−0,114).
 Estas diferencias por clase son descriptivas y pueden fluctuar en clases con pocos ejemplos.
 
 ![Cambios de F1 por clase](figuras/extension_diferencia_por_clase.png)
