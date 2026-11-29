@@ -247,6 +247,22 @@ La comparación mide esta cascada con TF-IDF y regresión logística sobre una �
 partición. Además, cada proyecto se evalúa contra una sola etiqueta EuroSciVoc,
 aunque algunos proyectos pertenezcan a varias áreas.
 
+### Variante suave
+
+En la cascada anterior el segundo clasificador solo considera las subcategorías de
+la raíz más probable. En la versión suave, multiplicamos la probabilidad de cada
+raíz por la probabilidad de cada subcategoría dentro de ella. Elegimos la
+subcategoría con mayor producto. Usamos los mismos modelos y la misma partición.
+
+| Modelo | Macro-F1 en validación | Macro-F1 en prueba |
+|---|---:|---:|
+| Plano | 0,397 | 0,377 |
+| Jerárquico | 0,361 | 0,343 |
+| Jerárquico suave | 0,373 | 0,357 |
+
+Frente al jerárquico, la diferencia fue de 0,014 de macro-F1 (IC del 95 % [0,007, 0,021]). El intervalo favorece a la variante suave.
+Frente al plano, la diferencia fue de −0,020 de macro-F1 (IC del 95 % [−0,032, −0,009]). El intervalo favorece al modelo plano.
+
 ## 8. Conclusiones y limitaciones
 
 ## 9. Cómo reproducir los resultados
