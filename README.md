@@ -112,7 +112,7 @@ etiquetas y no a los modelos.
 Usamos solo el resumen de cada proyecto. Pasamos el texto a minúsculas y lo tokenizamos con
 `wordpunct_tokenize` de NLTK. Conservamos los tokens alfabéticos de al menos tres caracteres,
 eliminamos las palabras vacías en inglés y aplicamos el lematizador WordNet. Por ejemplo,
-*networks* pasa a *network*. Así reducimos las variantes de un mismo término.
+*networks* pasa a *network*.
 
 Ajustamos el vocabulario y los pesos IDF solo con el conjunto de entrenamiento. Usamos
 `min_df=5` para descartar términos que aparecen en menos de cinco resúmenes y `max_df=0.5`
@@ -154,8 +154,8 @@ separado con la misma configuración y la misma partición.
 
 ![Búsqueda de hiperparámetros de la regresión logística](figuras/tfidf_logreg_validacion.png)
 
-La tabla se ha calculado a partir de los CSV de predicciones que usa el notebook 05.
-En esta ejecución, el macro-F1 de validación del nivel 2 fue 0,397.
+Al volver a entrenar con esa configuración, el macro-F1 de validación del nivel 2
+fue 0,397. La tabla recoge los resultados de los CSV que lee el notebook 05.
 
 | Etiqueta | Accuracy en validación | Macro-F1 en validación | Accuracy en prueba | Macro-F1 en prueba |
 |---|---:|---:|---:|---:|
@@ -235,10 +235,8 @@ significativa y favorece al clasificador plano.
 
 La primera etapa acertó la raíz en el 65,1 % de los proyectos de prueba.
 Fallar la raíz explica 1.673 de los 2.537 errores del jerárquico (65,9 %,
-aproximadamente el 66 %). Cuando se da la raíz verdadera al segundo clasificador,
-el macro-F1 sube a 0,566. Este resultado muestra cuánto limita a la cascada la
-primera etapa. Del total de errores del modelo plano, el 65,3 % cruzó de raíz,
-frente al 65,9 % de los errores del jerárquico.
+aproximadamente el 66 %). Al darle la raíz correcta al segundo clasificador, el macro-F1 sube a 0,566.
+En el modelo plano, el 65,3 % de los errores también fueron confusiones entre raíces distintas.
 
 Mayores subidas de F1 por clase: health sciences (+0,031), history and archaeology (+0,029), nanotechnology (+0,016). Mayores bajadas: other engineering and technologies (−0,183), educational sciences (−0,176), animal and dairy science (−0,114).
 Estas diferencias por clase son descriptivas y pueden fluctuar en clases con pocos ejemplos.
