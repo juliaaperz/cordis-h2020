@@ -132,7 +132,8 @@ Representamos cada resumen mediante la media de los vectores de sus palabras con
 
 El porcentaje de tokens OOV fue del 3,5 % en validación y del 3,4 % en test. No se observaron resúmenes sin palabras conocidas.
 
-Para clasificar utilizamos un pipeline con StandardScaler y regresión logística. Probamos C = 0,01, 0,1 y 1, seleccionando la configuración mediante macro-F1 de validación en nivel 2. La mejor combinación fue Word2Vec de 300 dimensiones y C = 0,1, con un macro-F1 de validación de 0,287. El escalado se ajustó únicamente con entrenamiento.
+Para clasificar utilizamos un pipeline con StandardScaler y regresión logística. Probamos C = 0,01, 0,1 y 1, seleccionando la configuración mediante macro-F1 de validación en nivel 2. La mejor combinación fue Word2Vec de 300 dimensiones y C = 0,1, con un macro-F1 de validación de . El escalado se ajustó únicamente con entrenamiento.
+Para clasificar utilizamos un pipeline con StandardScaler y regresión logística. Probamos C = 0,01, 0,1 y 1, seleccionando la configuración mediante macro-F1 de validación en nivel 2. La mejor combinación fue Word2Vec de 300 dimensiones y C = 0,1, con un macro-F1 de validación de 0,286. El escalado se ajustó únicamente con entrenamiento.
 
 ### 4.3. Embeddings contextuales (BERT congelado)
 <!-- María -->
@@ -179,15 +180,17 @@ Las mejores configuraciones para nivel 2 fueron:
 
 | Representación | Neuronas ocultas | Dropout | Macro-F1 de validación |
 |---|---:|---:|---:|
-| Word2Vec | 512 | 0,5 | 0,307 |
-| TF-IDF | 512 | 0,5 | 0,362 |
-| BERT con media | 256 | 0,2 | 0,322 |
+| Word2Vec | 512 | 0,2 | 0,302 |
+| TF-IDF | 512 | 0,5 | 0,357 |
+| BERT con media | 256 | 0,2 | 0,309 |
 
-La red sobre TF-IDF obtuvo el mayor macro-F1 de validación entre las alternativas probadas. La red sobre Word2Vec mejoró el resultado de la regresión logística sobre esa misma representación: 0,307 frente a 0,287.
+La red sobre TF-IDF obtuvo el mayor macro-F1 de validación entre las alternativas probadas. La red sobre Word2Vec mejoró el resultado de la regresión logística sobre esa misma representación: 0,302 frente a 0,286.
 
 Seleccionamos los hiperparámetros con validación en nivel 2 y los reutilizamos para entrenar una red independiente de nivel 1. El conjunto de test se reservó para generar las predicciones finales, sin utilizarlo para elegir configuraciones.
 
 Para analizar el sobreajuste registramos la pérdida de entrenamiento, la pérdida de validación y el macro-F1 de validación en cada época. Un descenso de la pérdida de entrenamiento acompañado de un aumento de la pérdida de validación puede indicar sobreajuste. Utilizamos dropout, weight_decay y parada temprana para limitarlo.
+
+En estos experimentos usamos CrossEntropyLoss sin pesos por clase, por lo que cada ejemplo contribuye por igual a la pérdida. Si las clases están desequilibradas, las más frecuentes pueden influir más en el entrenamiento, mientras que el macro-F1 da el mismo peso a cada clase. Esta es una posible limitación, pero no hemos realizado una comparación con pérdida ponderada que permita atribuirle la diferencia respecto a la regresión logística sobre TF-IDF. La configuración de la red y su regularización también pueden influir. Como mejora futura, proponemos evaluar pesos calculados únicamente con las etiquetas de entrenamiento y seleccionar la alternativa mediante validación.
 
 #### Curvas de aprendizaje
 
