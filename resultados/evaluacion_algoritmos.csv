@@ -1,4 +1,4 @@
 representación,comparación,diferencia,"IC 2,5 %","IC 97,5 %",¿significativa?
-tfidf,red - regresión logística,-0.026,-0.04,-0.011,sí
-w2v,red - regresión logística,-0.018,-0.034,-0.003,sí
-bert,red - regresión logística,-0.002,-0.018,0.014,no
+tfidf,red - regresión logística,-0.022,-0.037,-0.008,sí
+w2v,red - regresión logística,-0.002,-0.016,0.012,no
+bert,red - regresión logística,0.001,-0.016,0.016,no

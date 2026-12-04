@@ -1,7 +1,7 @@
 nivel,comparación,diferencia,"IC 2,5 %","IC 97,5 %",¿significativa?
-nivel 2,TF-IDF - Word2Vec,0.086,0.065,0.106,sí
+nivel 2,TF-IDF - Word2Vec,0.098,0.079,0.117,sí
 nivel 2,TF-IDF - BERT congelado,0.088,0.07,0.108,sí
-nivel 2,Word2Vec - BERT congelado,0.002,-0.018,0.021,no
-nivel 1,TF-IDF - Word2Vec,0.024,0.001,0.047,sí
+nivel 2,Word2Vec - BERT congelado,-0.01,-0.03,0.009,no
+nivel 1,TF-IDF - Word2Vec,0.03,0.008,0.051,sí
 nivel 1,TF-IDF - BERT congelado,0.033,0.013,0.054,sí
-nivel 1,Word2Vec - BERT congelado,0.009,-0.01,0.029,no
+nivel 1,Word2Vec - BERT congelado,0.003,-0.015,0.024,no

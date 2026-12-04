@@ -1,8 +1,8 @@
 ,errores,% descartada,% hermana,% no relacionada
 bert_finetune,2021.0,52.2,16.1,31.8
 bert_logreg,2643.0,47.1,18.6,34.3
-bert_mlp,2657.0,47.5,18.6,33.9
+bert_mlp,2677.0,46.8,17.9,35.3
 tfidf_logreg,2384.0,50.4,17.0,32.6
-tfidf_mlp,2424.0,46.4,17.7,35.9
-w2v_logreg,2663.0,45.4,19.2,35.4
-w2v_mlp,2697.0,44.9,19.7,35.4
+tfidf_mlp,2452.0,45.5,17.7,36.8
+w2v_logreg,2662.0,45.8,18.6,35.6
+w2v_mlp,2662.0,46.2,19.0,34.8

@@ -1,8 +1,8 @@
 comparación,diferencia,"IC 2,5 %","IC 97,5 %",¿significativa?
 bert_finetune - bert_logreg,0.133,0.109,0.159,sí
-bert_finetune - bert_mlp,0.135,0.109,0.161,sí
+bert_finetune - bert_mlp,0.133,0.109,0.158,sí
 bert_finetune - tfidf_logreg,0.046,0.021,0.069,sí
-bert_finetune - tfidf_mlp,0.072,0.046,0.097,sí
-bert_finetune - w2v_logreg,0.131,0.106,0.158,sí
-bert_finetune - w2v_mlp,0.149,0.124,0.176,sí
+bert_finetune - tfidf_mlp,0.067,0.041,0.094,sí
+bert_finetune - w2v_logreg,0.143,0.119,0.168,sí
+bert_finetune - w2v_mlp,0.145,0.121,0.17,sí
 bert_finetune - baseline,0.418,0.394,0.446,sí
