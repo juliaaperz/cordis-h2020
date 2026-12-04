@@ -120,6 +120,7 @@ para descartar los que aparecen en más de la mitad. Aplicamos frecuencia sublin
 (`1 + log(tf)`) y normalización L2. Probamos unigramas y la combinación de unigramas y
 bigramas. La configuración elegida usa unigramas y da una matriz dispersa de unas 18.830
 columnas. Validación y prueba se transforman con el mismo vectorizador.
+
 ### 4.2. Word2Vec
 
 Entrenamos Word2Vec únicamente con los resúmenes del conjunto de entrenamiento para aprender representaciones adaptadas al vocabulario científico del corpus. Frente a utilizar embeddings generales preentrenados, esta opción permite aprender relaciones propias de nuestros textos, aunque depende de la cantidad y frecuencia de los términos disponibles.
@@ -132,7 +133,7 @@ Representamos cada resumen mediante la media de los vectores de sus palabras con
 
 El porcentaje de tokens OOV fue del 3,5 % en validación y del 3,4 % en test. No se observaron resúmenes sin palabras conocidas.
 
-Para clasificar utilizamos un pipeline con StandardScaler y regresión logística. Probamos C = 0,01, 0,1 y 1, seleccionando la configuración mediante macro-F1 de validación en nivel 2. La mejor combinación fue Word2Vec de 300 dimensiones y C = 0,1, con un macro-F1 de validación de 0,287. El escalado se ajustó únicamente con entrenamiento.
+Para clasificar utilizamos un pipeline con StandardScaler y regresión logística. Probamos C = 0,01, 0,1 y 1, seleccionando la configuración mediante macro-F1 de validación en nivel 2. La mejor combinación fue Word2Vec de 300 dimensiones y C = 0,1, con un macro-F1 de validación de 0,284. El escalado se ajustó únicamente con entrenamiento.
 
 ### 4.3. Embeddings contextuales (BERT congelado)
 <!-- María -->
@@ -179,15 +180,17 @@ Las mejores configuraciones para nivel 2 fueron:
 
 | Representación | Neuronas ocultas | Dropout | Macro-F1 de validación |
 |---|---:|---:|---:|
-| Word2Vec | 512 | 0,5 | 0,307 |
-| TF-IDF | 512 | 0,5 | 0,362 |
-| BERT con media | 256 | 0,2 | 0,322 |
+| Word2Vec | 512 | 0,2 | 0,304 |
+| TF-IDF | 512 | 0,2 | 0,354 |
+| BERT con media | 256 | 0,2 | 0,307 |
 
-La red sobre TF-IDF obtuvo el mayor macro-F1 de validación entre las alternativas probadas. La red sobre Word2Vec mejoró el resultado de la regresión logística sobre esa misma representación: 0,307 frente a 0,287.
+La red sobre TF-IDF obtuvo el mayor macro-F1 de validación entre las tres representaciones probadas con la red. La red sobre Word2Vec mejoró el resultado de la regresión logística sobre esa misma representación: 0,304 frente a 0,284.
 
 Seleccionamos los hiperparámetros con validación en nivel 2 y los reutilizamos para entrenar una red independiente de nivel 1. El conjunto de test se reservó para generar las predicciones finales, sin utilizarlo para elegir configuraciones.
 
 Para analizar el sobreajuste registramos la pérdida de entrenamiento, la pérdida de validación y el macro-F1 de validación en cada época. Un descenso de la pérdida de entrenamiento acompañado de un aumento de la pérdida de validación puede indicar sobreajuste. Utilizamos dropout, weight_decay y parada temprana para limitarlo.
+
+En estos experimentos usamos CrossEntropyLoss sin pesos por clase, por lo que cada ejemplo contribuye por igual a la pérdida. Si las clases están desequilibradas, las más frecuentes pueden influir más en el entrenamiento, mientras que el macro-F1 da el mismo peso a cada clase. Esta es una posible limitación, pero no hemos realizado una comparación con pérdida ponderada que permita atribuirle la diferencia respecto a la regresión logística sobre TF-IDF. La configuración de la red y su regularización también pueden influir. Como mejora futura, proponemos evaluar pesos calculados únicamente con las etiquetas de entrenamiento y seleccionar la alternativa mediante validación.
 
 #### Curvas de aprendizaje
 
@@ -203,11 +206,171 @@ Las siguientes curvas corresponden a las configuraciones seleccionadas para nive
 <!-- María -->
 
 ## 6. Evaluación comparativa
-<!-- Julia -->
+
+Todos los modelos se evalúan en el notebook `05_evaluacion.ipynb` con el mismo código. Cada notebook
+guarda sus predicciones en `resultados/` (`<modelo>_<nivel>_<conjunto>.csv`) y el 05 las lee todas,
+así que ningún modelo se evalúa de forma distinta a los demás. El mejor modelo se elige con el
+macro-F1 de **validación**; el test solo se usa para dar el resultado final y su incertidumbre.
+
+**Métricas.** La métrica principal es el **macro-F1**: la media del F1 de las 39 clases, todas con el
+mismo peso. Con clases tan desbalanceadas, la accuracy engaña (el baseline ya llega al 39 % en nivel 1,
+sección 3), mientras que el macro-F1 solo es alto si el modelo funciona también en las clases pequeñas.
+Damos la accuracy como dato complementario y el F1 por clase en el análisis de errores (sección 6.4).
+
 ### 6.1. Comparación de representaciones y modelos (nivel 2)
+
+| Modelo | Representación | Clasificador | Macro-F1 val | Accuracy test | Macro-F1 test (IC 95 %) |
+|---|---|---|---:|---:|---|
+| `bert_finetune` | BERT (fine-tuning) | capa lineal + BERT | 0,423 | 0,579 | **0,423** (0,399–0,451) |
+| `tfidf_logreg` | TF-IDF | regresión logística | 0,397 | 0,503 | 0,377 (0,359–0,400) |
+| `tfidf_mlp` | TF-IDF | red PyTorch | 0,354 | 0,489 | 0,356 (0,337–0,380) |
+| `bert_mlp` | BERT congelado | red PyTorch | 0,307 | 0,442 | 0,290 (0,273–0,311) |
+| `bert_logreg` | BERT congelado | regresión logística | 0,302 | 0,449 | 0,289 (0,270–0,311) |
+| `w2v_logreg` | Word2Vec | regresión logística | 0,284 | 0,445 | 0,280 (0,264–0,299) |
+| `w2v_mlp` | Word2Vec | red PyTorch | 0,304 | 0,445 | 0,278 (0,262–0,296) |
+| baseline | — | clase mayoritaria | 0,005 | 0,108 | 0,005 |
+
+![Macro-F1 en test de todos los modelos](figuras/eval_modelos_nivel2.png)
+
+Todos los modelos superan con mucho al baseline. Lo que sale de la comparación:
+
+- **El fine-tuning de BERT es el mejor modelo**, y la diferencia con el segundo (TF-IDF + regresión
+  logística) es significativa: +0,046 de macro-F1, con un intervalo del 95 % de (0,021–0,069).
+- **Representaciones.** Con el mismo clasificador (regresión logística), TF-IDF supera a Word2Vec
+  (+0,098) y a BERT congelado (+0,088), y las dos diferencias son significativas. Word2Vec y BERT
+  congelado quedan empatados (−0,010, intervalo de −0,030 a 0,009).
+- **BERT solo funciona si se ajusta.** Usado como extractor de características, BERT no mejora a TF-IDF:
+  sus pesos se entrenaron con texto general y la media de los vectores de los tokens diluye los términos
+  técnicos que distinguen unas áreas de otras. Con fine-tuning pasa de 0,289 a 0,423 (+0,13). TF-IDF, en
+  cambio, se queda justo con esas palabras específicas de cada área (sección 5.1). Además, el enunciado
+  avisa de que las etiquetas se propusieron con herramientas automáticas a partir del propio texto, lo
+  que puede favorecer a las representaciones basadas en palabras.
+- **Algoritmos.** La red de PyTorch no mejora a la regresión logística con ninguna representación
+  (`evaluacion_algoritmos.csv`). Con Word2Vec y BERT congelado quedan empatadas (diferencias de −0,002 y
+  +0,001), y con TF-IDF la red es algo peor (−0,022, intervalo de −0,037 a −0,008). Una posible causa
+  es que la red se entrena sin pesos por clase y la regresión logística con `class_weight="balanced"`
+  (sección 5.2). Con más de 22.000 ejemplos y una representación ya buena, el modelo lineal es suficiente.
+
 ### 6.2. Nivel 1 (6 clases)
+
+Repetimos todos los modelos con la etiqueta de nivel 1, con la misma configuración elegida en nivel 2 y
+la misma partición (no se ha ajustado nada mirando el nivel 1).
+
+| Modelo | Macro-F1 test nivel 2 | Macro-F1 test nivel 1 (IC 95 %) |
+|---|---:|---|
+| `bert_finetune` | 0,423 | **0,660** (0,640–0,681) |
+| `tfidf_logreg` | 0,377 | 0,602 (0,582–0,621) |
+| `tfidf_mlp` | 0,356 | 0,592 (0,569–0,613) |
+| `w2v_mlp` | 0,278 | 0,580 (0,559–0,600) |
+| `w2v_logreg` | 0,280 | 0,572 (0,549–0,594) |
+| `bert_logreg` | 0,289 | 0,569 (0,549–0,589) |
+| `bert_mlp` | 0,290 | 0,567 (0,546–0,587) |
+| baseline | 0,005 | 0,094 |
+
+Para ver si cambia el ranking de **las tres representaciones**, las comparamos con el mismo clasificador
+(regresión logística):
+
+| Comparación | Diferencia nivel 2 (IC 95 %) | Diferencia nivel 1 (IC 95 %) |
+|---|---|---|
+| TF-IDF − Word2Vec | +0,098 (0,079–0,117) | +0,030 (0,008–0,051) |
+| TF-IDF − BERT congelado | +0,088 (0,070–0,108) | +0,033 (0,013–0,054) |
+| Word2Vec − BERT congelado | −0,010 (−0,030–0,009) | +0,003 (−0,015–0,024) |
+
+![Representaciones en nivel 1 y nivel 2](figuras/eval_representaciones_niveles.png)
+
+**El ranking no cambia**: TF-IDF sigue primero y Word2Vec y BERT congelado siguen empatados. Lo que
+cambia es la distancia. En nivel 1 la ventaja de TF-IDF se reduce a la tercera parte (de unos 0,09 a unos
+0,03), aunque sigue siendo significativa. Tiene sentido: separar 6 grandes áreas (medicina, ingeniería,
+humanidades...) es más fácil y basta con una idea general del tema, que también capturan los embeddings
+densos. Las diferencias entre representaciones aparecen sobre todo al distinguir subáreas parecidas.
+
+En la tabla de todos los modelos, las redes sobre Word2Vec y BERT cambian de posición respecto al nivel 2,
+pero esos cambios son menores que la incertidumbre y no los interpretamos. El fine-tuning sigue siendo el
+mejor también en nivel 1 (accuracy de 0,709).
+
 ### 6.3. Incertidumbre del test
+
+El test tiene 4.798 proyectos: con otros 4.798 las métricas saldrían algo distintas. Para medirlo
+usamos **bootstrap**: remuestreamos el test con reemplazamiento 1.000 veces, recalculamos el macro-F1 y nos
+quedamos con el intervalo que contiene el 95 % de los valores. Todos los intervalos de este informe están
+calculados así.
+
+- El intervalo de cada modelo tiene un semiancho de entre **±0,017 y ±0,026** de macro-F1.
+- Para comparar dos modelos usamos **bootstrap emparejado**: en cada remuestreo se usan los mismos
+  proyectos para los dos y se calcula la diferencia. Si el intervalo de la diferencia contiene el 0, no
+  podemos decir que un modelo sea mejor que el otro.
+- El semiancho de esas diferencias va de unos **±0,015** (modelos parecidos, como la red y la regresión
+  logística sobre TF-IDF) a unos **±0,025** (modelos muy distintos). **Criterio que aplicamos: una
+  diferencia de macro-F1 menor que 0,02–0,025 no la interpretamos** si su intervalo emparejado contiene el 0.
+
+Con este criterio, las conclusiones de las secciones 6.1 y 6.2 son las que se sostienen: el fine-tuning es
+mejor que todo lo demás, TF-IDF es mejor que Word2Vec y BERT congelado en los dos niveles, y entre Word2Vec
+y BERT congelado no hay diferencia.
+
+Una parte de la incertidumbre viene de las clases muy pequeñas. *Other medical sciences* tiene un solo
+proyecto en test, y otras cinco clases tienen 14 o menos. Su F1 salta entre 0 y valores altos según qué
+proyectos caigan en cada remuestreo, y como en el macro-F1 pesan lo mismo que las grandes, ensanchan el
+intervalo.
+
 ### 6.4. Análisis de errores
+
+Analizamos el mejor modelo (fine-tuning de BERT, nivel 2).
+
+**F1 por clase.** El F1 va de 0 a 0,68 y depende sobre todo del tamaño de la clase (correlación de
+Spearman de 0,85 entre el F1 y el número de proyectos de test). Las 6 clases con F1 = 0 son de las más
+pequeñas, con 14 proyectos o menos en test: *agricultural biotechnology*, *environmental biotechnology*,
+*other humanities*, *industrial biotechnology*, *media and communications* y *other medical sciences*. El
+fine-tuning no usa pesos por clase, así que el modelo casi nunca predice estas clases. Las mejores
+(*medical biotechnology*, *biological sciences*, *political sciences*) están entre 0,65 y 0,68.
+
+![F1 por clase del mejor modelo](figuras/eval_f1_por_clase.png)
+
+**Matriz de confusión.** Ordenamos las clases por su categoría de nivel 1, así las hermanas quedan juntas.
+Las líneas grises separan las 6 raíces.
+
+![Matriz de confusión normalizada](figuras/eval_matriz_confusion.png)
+
+**¿Dónde están los errores?** Clasificamos cada error en tres tipos:
+- **Categoría descartada**: el modelo predice otra de las áreas de nivel 2 a las que también pertenece el
+  proyecto (sección 2). No es un error real: es el coste de quedarnos con una sola etiqueta.
+- **Hermana**: no es una descartada, pero es de la misma categoría de nivel 1 (por ejemplo, *basic
+  medicine* frente a *clinical medicine*). Es un error razonable.
+- **No relacionada**: ni descartada ni hermana.
+
+| Modelo | Errores | Categoría descartada | Hermana | No relacionada |
+|---|---:|---:|---:|---:|
+| `bert_finetune` | 2.021 | **52,2 %** | 16,1 % | 31,8 % |
+| `tfidf_logreg` | 2.384 | 50,4 % | 17,0 % | 32,6 % |
+| `tfidf_mlp` | 2.452 | 45,5 % | 17,7 % | 36,8 % |
+| `bert_logreg` | 2.643 | 47,1 % | 18,6 % | 34,3 % |
+| `bert_mlp` | 2.677 | 46,8 % | 17,9 % | 35,3 % |
+| `w2v_logreg` | 2.662 | 45,8 % | 18,6 % | 35,6 % |
+| `w2v_mlp` | 2.662 | 46,2 % | 19,0 % | 34,8 % |
+
+Este es probablemente el resultado más importante del análisis. **En todos los modelos, alrededor de la
+mitad de los errores son predicciones de otra área a la que el proyecto también pertenece.** En el mejor
+modelo, el 52 % de los errores son de este tipo y otro 16 % son confusiones entre categorías hermanas, así
+que solo un tercio (unos 640 proyectos, el 13 % del test) son fallos sin relación con la etiqueta. Es el
+techo que anunciaba el enunciado: buena parte de lo que cuenta como error se debe a la ambigüedad de la
+etiqueta y no al modelo. Además, los mejores modelos tienen una proporción algo mayor de errores
+"descartada", es decir, cuando fallan suelen fallar hacia otra área válida.
+
+Las confusiones más frecuentes del mejor modelo lo confirman:
+
+| Real | Predicha | Proyectos | ¿Hermanas? |
+|---|---|---:|---|
+| basic medicine | clinical medicine | 42 | sí |
+| biological sciences | clinical medicine | 32 | no |
+| basic medicine | biological sciences | 28 | no |
+| biological sciences | physical sciences | 27 | sí |
+| electrical engineering, electronic engineering, information engineering | environmental engineering | 26 | sí |
+| computer and information sciences | electrical engineering, electronic engineering, information engineering | 25 | no |
+| economics and business | computer and information sciences | 24 | no |
+
+Varias de las confusiones "no relacionadas" lo son solo para la taxonomía: biología y medicina, o
+informática y electrónica, están en raíces distintas de EuroSciVoc (ciencias naturales frente a medicina,
+o frente a ingeniería), pero en la práctica muchos proyectos están en la frontera entre las dos. Así que
+incluso el tercio de errores "no relacionados" sobreestima los fallos reales del modelo.
 
 ## 7. Extensión: ¿ayuda la jerarquía?
 
@@ -265,9 +428,56 @@ Frente al plano, la diferencia fue de −0,020 de macro-F1 (IC del 95 % [−0,03
 
 ## 8. Conclusiones y limitaciones
 
+**Conclusiones**
+
+1. **El mejor modelo es BERT con fine-tuning**: macro-F1 de 0,423 en nivel 2 y 0,660 en nivel 1. Es el
+   único modelo que supera de forma significativa a TF-IDF + regresión logística (+0,046 en nivel 2).
+2. **Entre las representaciones fijas gana TF-IDF**, en los dos niveles. Word2Vec y BERT congelado quedan
+   empatados y por debajo. Usar un Transformer como extractor de características no basta: hay que
+   ajustarlo a la tarea.
+3. **El ranking de las representaciones no cambia con la granularidad**, pero en nivel 1 las diferencias
+   son tres veces más pequeñas. La representación importa sobre todo para distinguir subáreas parecidas.
+4. **La red de PyTorch no mejora a la regresión logística** con ninguna representación.
+5. **La jerarquía no ayuda** (sección 7). La cascada pierde 0,035 de macro-F1 frente al clasificador plano,
+   porque dos tercios de sus errores vienen de fallar la raíz. La variante suave reduce la pérdida, pero
+   sigue sin alcanzar al plano.
+6. **Buena parte del error se debe a la etiqueta, no al modelo.** Dos de cada tres proyectos pertenecen a
+   varias áreas, y en el mejor modelo el 52 % de los errores son otra de esas áreas y un 16 % más son
+   categorías hermanas. Los fallos realmente sin relación son un tercio de los errores (un 13 % del test).
+
+**Limitaciones**
+
+- **Una sola etiqueta por proyecto.** Seguimos la regla del enunciado (la primera categoría válida), que
+  pone un techo a cualquier modelo. La formulación multietiqueta sería más fiel al problema real.
+- **Ruido en las etiquetas.** Hay etiquetas discutibles (sección 3), y las etiquetas se propusieron con
+  herramientas automáticas a partir del propio texto, lo que puede favorecer a las representaciones basadas
+  en palabras.
+- **Clases muy pequeñas.** Seis clases tienen 14 proyectos o menos en test y el fine-tuning no acierta
+  ninguno de ellos (F1 = 0). Además, estas clases hacen más ancho el intervalo del macro-F1.
+- **Pesos por clase solo en la regresión logística.** Ni la red de PyTorch ni el fine-tuning usan pesos por
+  clase, así que la comparación de algoritmos no es del todo equivalente.
+- **Búsqueda de hiperparámetros limitada.** Por el tiempo de GPU en Colab, en el fine-tuning solo probamos
+  dos learning rates y un máximo de 3 épocas, y el macro-F1 de validación todavía subía en la última. Los
+  clasificadores del paso 2 del jerárquico usan la configuración del plano sin volver a ajustarla.
+- **Una única partición.** No usamos validación cruzada porque reentrenar BERT varias veces no era viable.
+  La incertidumbre del test la medimos con bootstrap, pero no la variabilidad debida a la partición ni a la
+  semilla de entrenamiento: al volver a entrenar las redes en GPU, los resultados cambian en el tercer decimal.
+
 ## 9. Cómo reproducir los resultados
 1. Copiar `projects.xlsx` y `SciVocCodes.xlsx` en `data/`.
 2. `pip install -r requirements.txt`
-3. Ejecutar los notebooks en orden (01 → 06). El 04 se ejecuta en Google Colab.
+3. Ejecutar los notebooks en este orden: **01 → 02 → 04 → 03 → 06 → 05**.
+   - El 04 se ejecuta en Google Colab con GPU. Guarda en Google Drive los embeddings de BERT congelado
+     (`emb_media_*.npy` y `orden_*.csv`, carpeta `cordis_embeddings`). El 03 los necesita para la red sobre
+     BERT: en Colab hay que subirlos a `/content/` y en local copiarlos en `data/cordis_embeddings/`.
+   - El 06 solo necesita lo que genera el 01 (vuelve a entrenar sus propios clasificadores).
+   - El 05 lee las predicciones de todos los modelos en `resultados/`, así que va al final.
 
 ## Contribuciones
+
+| Persona | Contribución |
+|---|---|
+| Julia Pérez | Repositorio y organización del equipo. Construcción de la etiqueta, partición train/val/test, análisis exploratorio y baseline (notebook 01). Evaluación comparativa: métricas, intervalos por bootstrap, nivel 1 y análisis de errores (notebook 05). Redacción de las secciones 1–3, 6 del informe. |
+| Lucía Mora | Preprocesado, TF-IDF y regresión logística (notebook 02). Extensión «¿ayuda la jerarquía?», incluida la variante suave (notebook 06). Secciones 4.1, 5.1 y 7 del informe. |
+| Lucía Fournier | Word2Vec y red neuronal en PyTorch sobre las tres representaciones (notebook 03). Secciones 4.2 y 5.2 del informe. |
+| María Sánchez | Embeddings contextuales de BERT congelado y fine-tuning en Google Colab (notebook 04). Secciones 4.3 y 5.3 del informe. |
