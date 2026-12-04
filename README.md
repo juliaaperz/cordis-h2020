@@ -378,9 +378,7 @@ Comparamos una regresión logística que predice directamente las categorías de
 con una cascada que predice la raíz y aplica una regresión logística específica de esa raíz.
 Ambas usan TF-IDF de unigramas, ajustado solo con entrenamiento, y la configuración
 seleccionada en validación en el notebook 02 (C=10 y pesos balanceados).
-La extensión parte del notebook 06 compartido por el equipo y reutiliza el
-preprocesamiento del notebook 02. Los clasificadores planos se volvieron a
-entrenar para esta comparación. La ejecución se realizó con scikit-learn 1.9.1.
+Los clasificadores planos se volvieron a entrenar para esta comparación.
 
 | Modelo | Accuracy en validación | Macro-F1 en validación | Accuracy en prueba | Macro-F1 en prueba |
 | --- | --- | --- | --- | --- |
@@ -410,7 +408,7 @@ La comparación mide esta cascada con TF-IDF y regresión logística sobre una �
 partición. Además, cada proyecto se evalúa contra una sola etiqueta EuroSciVoc,
 aunque algunos proyectos pertenezcan a varias áreas.
 
-### Variante suave
+### 7.1. Variante suave
 
 En la cascada anterior el segundo clasificador solo considera las subcategorías de
 la raíz más probable. En la versión suave, multiplicamos la probabilidad de cada
