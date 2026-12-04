@@ -4,7 +4,7 @@ projectID,y_true,y_pred
 115910,health sciences,basic medicine
 115916,clinical medicine,basic medicine
 115966,basic medicine,basic medicine
-115975,medical biotechnology,basic medicine
+115975,medical biotechnology,biological sciences
 116030,basic medicine,biological sciences
 116064,clinical medicine,clinical medicine
 116072,basic medicine,basic medicine
@@ -25,7 +25,7 @@ projectID,y_true,y_pred
 634928,clinical medicine,clinical medicine
 634943,"electrical engineering, electronic engineering, information engineering",mechanical engineering
 635597,materials engineering,environmental engineering
-635773,social geography,social geography
+635773,social geography,economics and business
 635900,environmental engineering,environmental engineering
 635975,"electrical engineering, electronic engineering, information engineering",social geography
 636126,biological sciences,social geography
@@ -35,9 +35,9 @@ projectID,y_true,y_pred
 636811,environmental engineering,environmental engineering
 636816,environmental engineering,environmental engineering
 636895,economics and business,computer and information sciences
-637077,physical sciences,chemical sciences
+637077,physical sciences,chemical engineering
 637261,environmental engineering,environmental engineering
-637302,earth and related environmental sciences,social geography
+637302,earth and related environmental sciences,physical sciences
 637422,physical sciences,"electrical engineering, electronic engineering, information engineering"
 637456,biological sciences,biological sciences
 637483,earth and related environmental sciences,earth and related environmental sciences
@@ -46,7 +46,7 @@ projectID,y_true,y_pred
 637614,social geography,biological sciences
 637624,materials engineering,materials engineering
 637645,social geography,earth and related environmental sciences
-637647,political sciences,biological sciences
+637647,political sciences,political sciences
 637653,earth and related environmental sciences,mathematics
 637662,political sciences,political sciences
 637752,biological sciences,biological sciences
@@ -56,7 +56,7 @@ projectID,y_true,y_pred
 638028,chemical sciences,clinical medicine
 638115,political sciences,political sciences
 638218,biological sciences,biological sciences
-638258,biological sciences,biological sciences
+638258,biological sciences,basic medicine
 638273,biological sciences,biological sciences
 638307,mechanical engineering,mathematics
 638337,chemical sciences,chemical sciences
@@ -65,7 +65,7 @@ projectID,y_true,y_pred
 638573,biological sciences,clinical medicine
 638666,economics and business,economics and business
 638707,biological sciences,physical sciences
-639022,mathematics,physical sciences
+639022,mathematics,mathematics
 639119,materials engineering,physical sciences
 639249,basic medicine,basic medicine
 639300,medical biotechnology,clinical medicine
@@ -83,7 +83,7 @@ projectID,y_true,y_pred
 639905,basic medicine,biological sciences
 640143,social geography,social geography
 640254,chemical sciences,biological sciences
-640351,mechanical engineering,"electrical engineering, electronic engineering, information engineering"
+640351,mechanical engineering,physical sciences
 640354,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
 640462,chemical sciences,chemical sciences
 640488,political sciences,sociology
@@ -103,7 +103,7 @@ projectID,y_true,y_pred
 641585,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 641625,social geography,economics and business
 641794,economics and business,environmental engineering
-641816,earth and related environmental sciences,earth and related environmental sciences
+641816,earth and related environmental sciences,computer and information sciences
 641839,materials engineering,physical sciences
 641933,animal and dairy science,environmental engineering
 641941,economics and business,economics and business
@@ -136,10 +136,10 @@ projectID,y_true,y_pred
 643332,economics and business,economics and business
 643341,economics and business,economics and business
 643345,economics and business,economics and business
-643359,economics and business,economics and business
+643359,economics and business,environmental engineering
 643363,economics and business,economics and business
 643373,economics and business,economics and business
-643398,computer and information sciences,health sciences
+643398,computer and information sciences,sociology
 643535,"electrical engineering, electronic engineering, information engineering",economics and business
 643558,basic medicine,basic medicine
 643566,economics and business,economics and business
@@ -163,12 +163,12 @@ projectID,y_true,y_pred
 644298,computer and information sciences,computer and information sciences
 644367,economics and business,economics and business
 644385,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
-644453,materials engineering,"electrical engineering, electronic engineering, information engineering"
+644453,materials engineering,physical sciences
 644460,economics and business,computer and information sciences
 644497,biological sciences,computer and information sciences
 644571,economics and business,computer and information sciences
 644669,"electrical engineering, electronic engineering, information engineering",computer and information sciences
-644704,media and communications,biological sciences
+644704,media and communications,computer and information sciences
 644729,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
 644742,environmental engineering,chemical sciences
 644753,computer and information sciences,computer and information sciences
@@ -186,7 +186,7 @@ projectID,y_true,y_pred
 645220,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 645323,computer and information sciences,computer and information sciences
 645342,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-645360,"electrical engineering, electronic engineering, information engineering",computer and information sciences
+645360,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 645636,animal and dairy science,computer and information sciences
 645666,languages and literature,languages and literature
 645668,sociology,educational sciences
@@ -196,7 +196,7 @@ projectID,y_true,y_pred
 645736,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 645760,sociology,sociology
 645833,sociology,computer and information sciences
-645909,economics and business,political sciences
+645909,economics and business,economics and business
 645987,sociology,materials engineering
 646075,medical biotechnology,biological sciences
 646121,computer and information sciences,chemical sciences
@@ -216,7 +216,7 @@ projectID,y_true,y_pred
 646603,physical sciences,chemical sciences
 646625,biological sciences,biological sciences
 646649,mathematics,mathematics
-646671,basic medicine,basic medicine
+646671,basic medicine,biological sciences
 646758,physical sciences,physical sciences
 646858,"electrical engineering, electronic engineering, information engineering",earth and related environmental sciences
 646867,computer and information sciences,computer and information sciences
@@ -225,7 +225,7 @@ projectID,y_true,y_pred
 647047,clinical medicine,clinical medicine
 647055,biological sciences,medical biotechnology
 647073,biological sciences,clinical medicine
-647107,chemical sciences,environmental engineering
+647107,chemical sciences,physical sciences
 647112,arts,physical sciences
 647121,physical sciences,mathematics
 647144,social geography,social geography
@@ -233,19 +233,19 @@ projectID,y_true,y_pred
 647208,physical sciences,computer and information sciences
 647224,"agriculture, forestry, and fisheries",biological sciences
 647272,"philosophy, ethics and religion","philosophy, ethics and religion"
-647281,physical sciences,physical sciences
+647281,physical sciences,environmental engineering
 647315,chemical sciences,materials engineering
 647383,physical sciences,physical sciences
 647471,physical sciences,physical sciences
 647514,economics and business,economics and business
 647544,computer and information sciences,computer and information sciences
-647596,environmental engineering,environmental engineering
+647596,environmental engineering,nanotechnology
 647695,physical sciences,physical sciences
-647755,chemical sciences,chemical sciences
-647806,biological sciences,clinical medicine
+647755,chemical sciences,chemical engineering
+647806,biological sciences,biological sciences
 648017,mathematics,mathematics
 648039,biological sciences,biological sciences
-648124,medical biotechnology,medical biotechnology
+648124,medical biotechnology,physical sciences
 648131,health sciences,sociology
 648132,mathematics,mathematics
 648135,"electrical engineering, electronic engineering, information engineering",physical sciences
@@ -253,19 +253,19 @@ projectID,y_true,y_pred
 648239,biological sciences,chemical sciences
 648276,mathematics,mathematics
 648319,chemical sciences,chemical sciences
-648432,physical sciences,physical sciences
+648432,physical sciences,biological sciences
 648575,nanotechnology,nanotechnology
 648613,physical sciences,physical sciences
 648661,physical sciences,earth and related environmental sciences
-648693,computer and information sciences,sociology
-648709,biological sciences,clinical medicine
+648693,computer and information sciences,political sciences
+648709,biological sciences,biological sciences
 648785,computer and information sciences,computer and information sciences
 648810,arts,arts
 648916,clinical medicine,clinical medicine
-648974,chemical sciences,chemical sciences
+648974,chemical sciences,social geography
 649189,economics and business,political sciences
 649293,other engineering and technologies,environmental engineering
-649454,political sciences,sociology
+649454,political sciences,political sciences
 649484,sociology,political sciences
 649496,economics and business,sociology
 649565,economics and business,sociology
@@ -290,21 +290,21 @@ projectID,y_true,y_pred
 651636,"electrical engineering, electronic engineering, information engineering",environmental engineering
 651669,computer and information sciences,computer and information sciences
 651800,"agriculture, forestry, and fisheries",chemical sciences
-651805,economics and business,health sciences
-651901,psychology,political sciences
+651805,economics and business,other engineering and technologies
+651901,psychology,computer and information sciences
 651921,environmental engineering,environmental engineering
 652114,clinical medicine,health sciences
 652138,environmental engineering,environmental engineering
 652411,chemical engineering,environmental engineering
 652644,physical sciences,sociology
 652654,economics and business,economics and business
-652677,earth and related environmental sciences,earth and related environmental sciences
-652821,civil engineering,civil engineering
+652677,earth and related environmental sciences,sociology
+652821,civil engineering,sociology
 652868,health sciences,health sciences
 652890,chemical sciences,chemical sciences
 653004,political sciences,sociology
 653066,physical sciences,physical sciences
-653331,chemical sciences,social geography
+653331,chemical sciences,environmental engineering
 653355,law,computer and information sciences
 653417,computer and information sciences,computer and information sciences
 653468,social geography,mechanical engineering
@@ -316,7 +316,7 @@ projectID,y_true,y_pred
 653811,computer and information sciences,biological sciences
 653846,physical sciences,physical sciences
 653884,computer and information sciences,computer and information sciences
-653933,chemical sciences,mechanical engineering
+653933,chemical sciences,physical sciences
 653950,earth and related environmental sciences,earth and related environmental sciences
 653985,economics and business,economics and business
 653997,biological sciences,biological sciences
@@ -338,7 +338,7 @@ projectID,y_true,y_pred
 654732,economics and business,biological sciences
 654740,chemical sciences,biological sciences
 654825,history and archaeology,history and archaeology
-654853,sociology,biological sciences
+654853,sociology,sociology
 654908,biological sciences,physical sciences
 654925,economics and business,economics and business
 654927,biological sciences,earth and related environmental sciences
@@ -346,20 +346,20 @@ projectID,y_true,y_pred
 654936,physical sciences,physical sciences
 655009,computer and information sciences,computer and information sciences
 655016,computer and information sciences,basic medicine
-655026,psychology,computer and information sciences
+655026,psychology,biological sciences
 655075,earth and related environmental sciences,biological sciences
 655143,"philosophy, ethics and religion","philosophy, ethics and religion"
 655153,basic medicine,basic medicine
-655157,biological sciences,biological sciences
+655157,biological sciences,chemical sciences
 655162,mathematics,mathematics
 655178,basic medicine,biological sciences
-655222,computer and information sciences,computer and information sciences
+655222,computer and information sciences,mathematics
 655274,environmental engineering,economics and business
 655279,physical sciences,physical sciences
 655282,physical sciences,mathematics
 655283,computer and information sciences,earth and related environmental sciences
-655316,political sciences,political sciences
-655341,biological sciences,clinical medicine
+655316,political sciences,computer and information sciences
+655341,biological sciences,biological sciences
 655497,biological sciences,biological sciences
 655537,earth and related environmental sciences,biological sciences
 655621,mathematics,physical sciences
@@ -372,7 +372,7 @@ projectID,y_true,y_pred
 655864,chemical sciences,clinical medicine
 655866,materials engineering,materials engineering
 656010,biological sciences,biological sciences
-656067,chemical sciences,chemical sciences
+656067,chemical sciences,biological sciences
 656099,biological sciences,medical biotechnology
 656122,earth and related environmental sciences,earth and related environmental sciences
 656157,biological sciences,chemical sciences
@@ -385,7 +385,7 @@ projectID,y_true,y_pred
 656607,"electrical engineering, electronic engineering, information engineering",physical sciences
 656650,earth and related environmental sciences,history and archaeology
 656658,chemical sciences,social geography
-656697,biological sciences,biological sciences
+656697,biological sciences,basic medicine
 656767,sociology,sociology
 656778,medical biotechnology,biological sciences
 656812,chemical sciences,basic medicine
@@ -393,7 +393,7 @@ projectID,y_true,y_pred
 656886,computer and information sciences,clinical medicine
 656900,physical sciences,mathematics
 656908,clinical medicine,clinical medicine
-656937,medical engineering,clinical medicine
+656937,medical engineering,medical engineering
 656990,biological sciences,clinical medicine
 656998,social geography,economics and business
 657039,environmental engineering,environmental engineering
@@ -406,11 +406,11 @@ projectID,y_true,y_pred
 657227,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 657237,biological sciences,biological sciences
 657270,materials engineering,materials engineering
-657359,mechanical engineering,social geography
+657359,mechanical engineering,physical sciences
 657366,physical sciences,physical sciences
 657441,environmental engineering,sociology
 657452,social geography,physical sciences
-657466,environmental engineering,materials engineering
+657466,environmental engineering,environmental engineering
 657482,chemical sciences,health sciences
 657486,biological sciences,chemical sciences
 657510,physical sciences,physical sciences
@@ -426,9 +426,9 @@ projectID,y_true,y_pred
 657995,clinical medicine,clinical medicine
 658041,biological sciences,earth and related environmental sciences
 658110,history and archaeology,history and archaeology
-658126,chemical sciences,biological sciences
+658126,chemical sciences,animal and dairy science
 658162,computer and information sciences,computer and information sciences
-658172,chemical sciences,chemical sciences
+658172,chemical sciences,environmental engineering
 658186,economics and business,economics and business
 658270,physical sciences,environmental engineering
 658334,clinical medicine,medical biotechnology
@@ -442,13 +442,13 @@ projectID,y_true,y_pred
 658726,biological sciences,biological sciences
 658785,political sciences,computer and information sciences
 658793,languages and literature,sociology
-658813,languages and literature,political sciences
+658813,languages and literature,history and archaeology
 658980,chemical sciences,basic medicine
-659003,biological sciences,medical biotechnology
+659003,biological sciences,basic medicine
 659065,earth and related environmental sciences,sociology
 659114,physical sciences,computer and information sciences
 659147,physical sciences,physical sciences
-659166,biological sciences,basic medicine
+659166,biological sciences,biological sciences
 659174,chemical sciences,chemical sciences
 659183,basic medicine,biological sciences
 659193,medical biotechnology,biological sciences
@@ -456,12 +456,12 @@ projectID,y_true,y_pred
 659226,physical sciences,materials engineering
 659241,"philosophy, ethics and religion","philosophy, ethics and religion"
 659291,mathematics,mathematics
-659317,environmental engineering,"electrical engineering, electronic engineering, information engineering"
-659338,basic medicine,medical biotechnology
+659317,environmental engineering,physical sciences
+659338,basic medicine,biological sciences
 659359,biological sciences,biological sciences
 659371,clinical medicine,clinical medicine
 659398,earth and related environmental sciences,physical sciences
-659401,"agriculture, forestry, and fisheries",chemical sciences
+659401,"agriculture, forestry, and fisheries","agriculture, forestry, and fisheries"
 659434,computer and information sciences,computer and information sciences
 659449,earth and related environmental sciences,biological sciences
 659478,computer and information sciences,computer and information sciences
@@ -483,19 +483,19 @@ projectID,y_true,y_pred
 660039,biological sciences,basic medicine
 660060,clinical medicine,clinical medicine
 660064,chemical engineering,environmental engineering
-660081,"electrical engineering, electronic engineering, information engineering",physical sciences
+660081,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 660083,social geography,social geography
 660086,clinical medicine,computer and information sciences
 660147,medical biotechnology,physical sciences
 660155,biological sciences,basic medicine
 660258,physical sciences,basic medicine
-660275,civil engineering,computer and information sciences
+660275,civil engineering,biological sciences
 660295,medical biotechnology,medical biotechnology
 660341,political sciences,political sciences
 660349,biological sciences,biological sciences
 660375,computer and information sciences,biological sciences
 660378,biological sciences,biological sciences
-660477,biological sciences,biological sciences
+660477,biological sciences,basic medicine
 660489,biological sciences,medical biotechnology
 660521,physical sciences,physical sciences
 660608,economics and business,civil engineering
@@ -524,21 +524,21 @@ projectID,y_true,y_pred
 661322,biological sciences,biological sciences
 661398,basic medicine,clinical medicine
 661415,biological sciences,biological sciences
-661429,economics and business,chemical sciences
+661429,economics and business,environmental engineering
 661515,environmental engineering,environmental engineering
-661541,political sciences,political sciences
-661555,psychology,health sciences
+661541,political sciences,sociology
+661555,psychology,basic medicine
 661642,environmental engineering,environmental engineering
 661690,basic medicine,health sciences
 661705,physical sciences,computer and information sciences
-661739,economics and business,sociology
+661739,economics and business,psychology
 661777,physical sciences,physical sciences
 661796,environmental engineering,biological sciences
 661868,other engineering and technologies,chemical sciences
 661891,materials engineering,environmental engineering
 662155,other engineering and technologies,materials engineering
 662186,physical sciences,physical sciences
-662420,environmental engineering,earth and related environmental sciences
+662420,environmental engineering,computer and information sciences
 662421,economics and business,clinical medicine
 662446,basic medicine,basic medicine
 662458,psychology,clinical medicine
@@ -558,7 +558,7 @@ projectID,y_true,y_pred
 664174,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 664337,environmental engineering,materials engineering
 664526,political sciences,materials engineering
-664639,economics and business,economics and business
+664639,economics and business,"electrical engineering, electronic engineering, information engineering"
 664726,economics and business,"electrical engineering, electronic engineering, information engineering"
 664738,biological sciences,biological sciences
 664771,political sciences,sociology
@@ -572,9 +572,9 @@ projectID,y_true,y_pred
 665632,chemical sciences,chemical sciences
 665651,biological sciences,biological sciences
 665656,basic medicine,biological sciences
-665718,earth and related environmental sciences,biological sciences
+665718,earth and related environmental sciences,earth and related environmental sciences
 665756,mechanical engineering,"electrical engineering, electronic engineering, information engineering"
-665807,medical biotechnology,biological sciences
+665807,medical biotechnology,computer and information sciences
 665851,economics and business,economics and business
 665906,political sciences,political sciences
 666053,biological sciences,biological sciences
@@ -592,7 +592,7 @@ projectID,y_true,y_pred
 666815,basic medicine,computer and information sciences
 667192,clinical medicine,clinical medicine
 667302,clinical medicine,basic medicine
-667400,basic medicine,medical biotechnology
+667400,basic medicine,clinical medicine
 667787,clinical medicine,clinical medicine
 667942,chemical engineering,environmental engineering
 668294,medical biotechnology,medical biotechnology
@@ -604,38 +604,38 @@ projectID,y_true,y_pred
 669003,basic medicine,industrial biotechnology
 669046,other engineering and technologies,economics and business
 669062,economics and business,economics and business
-669190,languages and literature,arts
+669190,languages and literature,history and archaeology
 669387,biological sciences,medical biotechnology
 669562,physical sciences,chemical sciences
 669742,physical sciences,biological sciences
 669751,"philosophy, ethics and religion",sociology
 669792,social geography,computer and information sciences
-669844,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
+669844,"electrical engineering, electronic engineering, information engineering",mathematics
 669879,medical biotechnology,medical biotechnology
 669908,chemical engineering,physical sciences
 669941,computer and information sciences,physical sciences
-669991,materials engineering,chemical sciences
+669991,materials engineering,materials engineering
 670010,materials engineering,chemical sciences
 670077,mathematics,mathematics
 670133,medical biotechnology,basic medicine
 670193,physical sciences,physical sciences
 670239,mathematics,mathematics
 670283,clinical medicine,biological sciences
-670478,materials engineering,"electrical engineering, electronic engineering, information engineering"
+670478,materials engineering,chemical sciences
 670624,mathematics,mathematics
-670798,biological sciences,biological sciences
+670798,biological sciences,clinical medicine
 670851,social geography,sociology
 671027,biological sciences,biological sciences
-671055,basic medicine,biological sciences
+671055,basic medicine,basic medicine
 671262,clinical medicine,clinical medicine
 671379,economics and business,economics and business
 671396,environmental engineering,environmental engineering
-671459,physical sciences,chemical sciences
+671459,physical sciences,chemical engineering
 671486,"electrical engineering, electronic engineering, information engineering",environmental engineering
 671500,environmental engineering,computer and information sciences
 671562,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 671566,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-671578,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
+671578,computer and information sciences,computer and information sciences
 671610,political sciences,biological sciences
 671627,computer and information sciences,earth and related environmental sciences
 671668,medical engineering,"electrical engineering, electronic engineering, information engineering"
@@ -643,7 +643,7 @@ projectID,y_true,y_pred
 671852,economics and business,economics and business
 671873,clinical medicine,clinical medicine
 671970,materials engineering,clinical medicine
-671980,political sciences,biological sciences
+671980,political sciences,computer and information sciences
 672013,social geography,social geography
 672124,computer and information sciences,computer and information sciences
 672134,basic medicine,basic medicine
@@ -654,7 +654,7 @@ projectID,y_true,y_pred
 672344,economics and business,economics and business
 672530,"electrical engineering, electronic engineering, information engineering",environmental engineering
 672533,economics and business,economics and business
-672626,economics and business,"electrical engineering, electronic engineering, information engineering"
+672626,economics and business,environmental engineering
 672722,other engineering and technologies,other engineering and technologies
 672922,economics and business,"electrical engineering, electronic engineering, information engineering"
 672936,physical sciences,"electrical engineering, electronic engineering, information engineering"
@@ -676,14 +676,14 @@ projectID,y_true,y_pred
 673735,economics and business,basic medicine
 673751,computer and information sciences,computer and information sciences
 673753,clinical medicine,clinical medicine
-673763,chemical sciences,mechanical engineering
+673763,chemical sciences,chemical sciences
 673771,chemical sciences,animal and dairy science
 673865,physical sciences,materials engineering
 673902,economics and business,economics and business
 674094,environmental engineering,sociology
 674102,environmental engineering,environmental engineering
 674200,economics and business,basic medicine
-674203,arts,computer and information sciences
+674203,arts,sociology
 674274,other engineering and technologies,"electrical engineering, electronic engineering, information engineering"
 674311,materials engineering,environmental engineering
 674431,"electrical engineering, electronic engineering, information engineering",computer and information sciences
@@ -700,22 +700,22 @@ projectID,y_true,y_pred
 674857,economics and business,economics and business
 674875,computer and information sciences,computer and information sciences
 674899,physical sciences,physical sciences
-674901,computer and information sciences,biological sciences
-675063,materials engineering,physical sciences
+674901,computer and information sciences,clinical medicine
+675063,materials engineering,materials engineering
 675179,basic medicine,biological sciences
 675320,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
 675353,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 675512,physical sciences,medical engineering
-675602,physical sciences,mechanical engineering
+675602,physical sciences,physical sciences
 675659,"electrical engineering, electronic engineering, information engineering",environmental engineering
 675676,mathematics,environmental engineering
-675712,basic medicine,clinical medicine
+675712,basic medicine,"electrical engineering, electronic engineering, information engineering"
 675730,computer and information sciences,computer and information sciences
 675891,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 675919,mathematics,physical sciences
 675997,earth and related environmental sciences,economics and business
 676036,physical sciences,physical sciences
-676070,environmental engineering,political sciences
+676070,environmental engineering,economics and business
 676108,physical sciences,physical sciences
 676129,economics and business,biological sciences
 676154,biological sciences,history and archaeology
@@ -724,8 +724,8 @@ projectID,y_true,y_pred
 676828,sociology,sociology
 676895,physical sciences,physical sciences
 677013,computer and information sciences,chemical sciences
-677020,earth and related environmental sciences,computer and information sciences
-677147,mathematics,computer and information sciences
+677020,earth and related environmental sciences,basic medicine
+677147,mathematics,mathematics
 677270,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 677313,biological sciences,chemical sciences
 677352,languages and literature,computer and information sciences
@@ -733,11 +733,11 @@ projectID,y_true,y_pred
 677493,physical sciences,physical sciences
 677500,basic medicine,biological sciences
 677502,history and archaeology,political sciences
-677511,biological sciences,basic medicine
+677511,biological sciences,environmental engineering
 677532,materials engineering,biological sciences
 677548,"electrical engineering, electronic engineering, information engineering",physical sciences
 677575,medical biotechnology,medical biotechnology
-677663,physical sciences,biological sciences
+677663,physical sciences,materials engineering
 677687,computer and information sciences,computer and information sciences
 677693,sociology,sociology
 677697,computer and information sciences,biological sciences
@@ -756,11 +756,11 @@ projectID,y_true,y_pred
 678860,political sciences,political sciences
 678883,chemical sciences,chemical sciences
 679038,physical sciences,physical sciences
-679086,mathematics,mechanical engineering
+679086,mathematics,mathematics
 679158,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
 679242,biological sciences,clinical medicine
 679302,economics and business,animal and dairy science
-679303,economics and business,chemical sciences
+679303,economics and business,"agriculture, forestry, and fisheries"
 679368,clinical medicine,clinical medicine
 679399,computer and information sciences,computer and information sciences
 679408,physical sciences,physical sciences
@@ -783,7 +783,7 @@ projectID,y_true,y_pred
 680435,sociology,sociology
 680478,economics and business,economics and business
 680529,economics and business,economics and business
-680604,environmental engineering,"electrical engineering, electronic engineering, information engineering"
+680604,environmental engineering,sociology
 680658,environmental engineering,economics and business
 680759,economics and business,computer and information sciences
 680882,basic medicine,basic medicine
@@ -799,7 +799,7 @@ projectID,y_true,y_pred
 680943,economics and business,economics and business
 681031,clinical medicine,clinical medicine
 681107,materials engineering,environmental engineering
-681109,sociology,sociology
+681109,sociology,computer and information sciences
 681120,clinical medicine,clinical medicine
 681163,environmental engineering,environmental engineering
 681207,mathematics,mathematics
@@ -808,7 +808,7 @@ projectID,y_true,y_pred
 681404,"philosophy, ethics and religion","philosophy, ethics and religion"
 681432,physical sciences,physical sciences
 681484,biological sciences,biological sciences
-681524,clinical medicine,clinical medicine
+681524,clinical medicine,basic medicine
 681605,history and archaeology,history and archaeology
 681630,biological sciences,biological sciences
 681647,physical sciences,physical sciences
@@ -821,7 +821,7 @@ projectID,y_true,y_pred
 681895,chemical sciences,chemical sciences
 681917,social geography,physical sciences
 681978,computer and information sciences,computer and information sciences
-682118,basic medicine,biological sciences
+682118,basic medicine,clinical medicine
 682157,mechanical engineering,mechanical engineering
 682311,biological sciences,clinical medicine
 682315,computer and information sciences,computer and information sciences
@@ -834,18 +834,18 @@ projectID,y_true,y_pred
 682626,economics and business,sociology
 682629,physical sciences,physical sciences
 682707,earth and related environmental sciences,biological sciences
-682756,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
+682756,"electrical engineering, electronic engineering, information engineering",languages and literature
 682779,"philosophy, ethics and religion","philosophy, ethics and religion"
-682809,physical sciences,biological sciences
+682809,physical sciences,basic medicine
 682999,materials engineering,biological sciences
 683024,chemical sciences,chemical sciences
 683066,clinical medicine,mechanical engineering
 683083,biological sciences,chemical sciences
-683464,computer and information sciences,computer and information sciences
+683464,computer and information sciences,physical sciences
 683531,sociology,environmental engineering
 683541,sociology,economics and business
-683765,"electrical engineering, electronic engineering, information engineering",computer and information sciences
-683820,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
+683765,"electrical engineering, electronic engineering, information engineering",social geography
+683820,computer and information sciences,computer and information sciences
 683875,economics and business,environmental engineering
 683959,computer and information sciences,computer and information sciences
 683960,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
@@ -854,7 +854,7 @@ projectID,y_true,y_pred
 684100,environmental engineering,environmental engineering
 684232,economics and business,computer and information sciences
 684368,"electrical engineering, electronic engineering, information engineering",clinical medicine
-684375,mechanical engineering,computer and information sciences
+684375,mechanical engineering,mechanical engineering
 684458,computer and information sciences,economics and business
 684477,social geography,social geography
 684677,environmental engineering,economics and business
@@ -863,7 +863,7 @@ projectID,y_true,y_pred
 684915,computer and information sciences,economics and business
 685001,computer and information sciences,computer and information sciences
 685052,basic medicine,basic medicine
-685114,chemical sciences,"electrical engineering, electronic engineering, information engineering"
+685114,chemical sciences,medical engineering
 685218,basic medicine,clinical medicine
 685343,computer and information sciences,computer and information sciences
 685368,computer and information sciences,sociology
@@ -874,7 +874,7 @@ projectID,y_true,y_pred
 686282,clinical medicine,biological sciences
 686454,physical sciences,physical sciences
 686533,economics and business,"electrical engineering, electronic engineering, information engineering"
-686585,materials engineering,biological sciences
+686585,materials engineering,environmental engineering
 686647,physical sciences,basic medicine
 686783,"electrical engineering, electronic engineering, information engineering",mathematics
 686804,mechanical engineering,computer and information sciences
@@ -883,22 +883,22 @@ projectID,y_true,y_pred
 687228,"electrical engineering, electronic engineering, information engineering",clinical medicine
 687275,computer and information sciences,computer and information sciences
 687338,"electrical engineering, electronic engineering, information engineering",physical sciences
-687361,mechanical engineering,mechanical engineering
+687361,mechanical engineering,social geography
 687378,physical sciences,physical sciences
 687384,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 687399,"electrical engineering, electronic engineering, information engineering",social geography
-687447,mechanical engineering,"electrical engineering, electronic engineering, information engineering"
+687447,mechanical engineering,computer and information sciences
 687537,"electrical engineering, electronic engineering, information engineering",environmental engineering
 687548,materials engineering,materials engineering
 687567,history and archaeology,history and archaeology
 687697,clinical medicine,clinical medicine
 687777,materials engineering,computer and information sciences
-687785,clinical medicine,"electrical engineering, electronic engineering, information engineering"
+687785,clinical medicine,physical sciences
 687809,political sciences,political sciences
 687828,"electrical engineering, electronic engineering, information engineering",sociology
-687905,medical biotechnology,clinical medicine
+687905,medical biotechnology,medical biotechnology
 687983,"electrical engineering, electronic engineering, information engineering",computer and information sciences
-687992,civil engineering,computer and information sciences
+687992,civil engineering,economics and business
 688003,chemical sciences,chemical sciences
 688007,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 688015,"electrical engineering, electronic engineering, information engineering",health sciences
@@ -907,7 +907,7 @@ projectID,y_true,y_pred
 688116,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 688226,physical sciences,sociology
 688279,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-688303,clinical medicine,clinical medicine
+688303,clinical medicine,physical sciences
 688356,political sciences,computer and information sciences
 688363,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 688369,biological sciences,biological sciences
@@ -934,15 +934,15 @@ projectID,y_true,y_pred
 690142,environmental engineering,environmental engineering
 690425,computer and information sciences,computer and information sciences
 690658,social geography,social geography
-690674,mechanical engineering,"electrical engineering, electronic engineering, information engineering"
+690674,mechanical engineering,sociology
 690714,computer and information sciences,physical sciences
 690772,computer and information sciences,computer and information sciences
 690804,economics and business,political sciences
-690811,"electrical engineering, electronic engineering, information engineering",mechanical engineering
+690811,"electrical engineering, electronic engineering, information engineering",social geography
 690817,biological sciences,biological sciences
 690866,clinical medicine,biological sciences
 690876,basic medicine,basic medicine
-690915,sociology,mechanical engineering
+690915,sociology,social geography
 690925,economics and business,environmental engineering
 690998,earth and related environmental sciences,computer and information sciences
 691004,political sciences,sociology
@@ -950,9 +950,9 @@ projectID,y_true,y_pred
 691071,computer and information sciences,computer and information sciences
 691150,earth and related environmental sciences,earth and related environmental sciences
 691173,environmental engineering,environmental engineering
-691185,environmental engineering,physical sciences
+691185,environmental engineering,materials engineering
 691209,physical sciences,physical sciences
-691215,computer and information sciences,sociology
+691215,computer and information sciences,computer and information sciences
 691567,environmental engineering,computer and information sciences
 691676,economics and business,economics and business
 691735,social geography,social geography
@@ -989,9 +989,9 @@ projectID,y_true,y_pred
 693849,environmental engineering,biological sciences
 694033,biological sciences,clinical medicine
 694078,materials engineering,environmental engineering
-694217,"agriculture, forestry, and fisheries",sociology
+694217,"agriculture, forestry, and fisheries",social geography
 694289,biological sciences,biological sciences
-694345,nanotechnology,medical biotechnology
+694345,nanotechnology,nanotechnology
 694410,mathematics,biological sciences
 694424,biological sciences,chemical sciences
 694656,other humanities,history and archaeology
@@ -1013,7 +1013,7 @@ projectID,y_true,y_pred
 695288,biological sciences,biological sciences
 695446,political sciences,political sciences
 695459,political sciences,physical sciences
-695568,clinical medicine,biological sciences
+695568,clinical medicine,basic medicine
 695638,"agriculture, forestry, and fisheries",environmental engineering
 695646,physical sciences,biological sciences
 695669,biological sciences,chemical sciences
@@ -1030,8 +1030,8 @@ projectID,y_true,y_pred
 696331,computer and information sciences,computer and information sciences
 696391,animal and dairy science,animal and dairy science
 696502,earth and related environmental sciences,computer and information sciences
-696568,basic medicine,biological sciences
-696743,computer and information sciences,economics and business
+696568,basic medicine,materials engineering
+696743,computer and information sciences,social geography
 696828,biological sciences,"electrical engineering, electronic engineering, information engineering"
 696877,materials engineering,materials engineering
 696945,physical sciences,computer and information sciences
@@ -1047,15 +1047,15 @@ projectID,y_true,y_pred
 697908,economics and business,economics and business
 697910,environmental engineering,environmental engineering
 698065,social geography,"electrical engineering, electronic engineering, information engineering"
-698260,basic medicine,biological sciences
+698260,basic medicine,clinical medicine
 698282,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 698298,social geography,materials engineering
 698494,mathematics,chemical sciences
 698568,computer and information sciences,economics and business
 698585,clinical medicine,basic medicine
-698662,biological sciences,biological sciences
+698662,biological sciences,computer and information sciences
 698824,social geography,sociology
-698883,social geography,social geography
+698883,social geography,environmental engineering
 699009,clinical medicine,clinical medicine
 699024,earth and related environmental sciences,"electrical engineering, electronic engineering, information engineering"
 699282,sociology,sociology
@@ -1078,7 +1078,7 @@ projectID,y_true,y_pred
 700564,"electrical engineering, electronic engineering, information engineering",environmental engineering
 700699,earth and related environmental sciences,earth and related environmental sciences
 700745,nanotechnology,physical sciences
-700759,sociology,political sciences
+700759,sociology,sociology
 700788,chemical sciences,chemical sciences
 700802,physical sciences,physical sciences
 700862,biological sciences,basic medicine
@@ -1095,12 +1095,12 @@ projectID,y_true,y_pred
 701593,physical sciences,chemical sciences
 701621,psychology,computer and information sciences
 701652,physical sciences,earth and related environmental sciences
-701704,physical sciences,"electrical engineering, electronic engineering, information engineering"
+701704,physical sciences,nanotechnology
 701709,physical sciences,physical sciences
 701713,medical biotechnology,clinical medicine
 701717,clinical medicine,psychology
 701750,computer and information sciences,educational sciences
-701783,physical sciences,mechanical engineering
+701783,physical sciences,mathematics
 701852,biological sciences,materials engineering
 701962,chemical sciences,physical sciences
 701981,chemical sciences,biological sciences
@@ -1119,8 +1119,8 @@ projectID,y_true,y_pred
 702694,mathematics,physical sciences
 702713,physical sciences,physical sciences
 702714,civil engineering,biological sciences
-702715,physical sciences,physical sciences
-702726,biological sciences,mathematics
+702715,physical sciences,environmental engineering
+702726,biological sciences,physical sciences
 702772,history and archaeology,history and archaeology
 702880,political sciences,political sciences
 702916,biological sciences,earth and related environmental sciences
@@ -1132,7 +1132,7 @@ projectID,y_true,y_pred
 703204,mathematics,mathematics
 703226,clinical medicine,clinical medicine
 703293,languages and literature,history and archaeology
-703381,health sciences,biological sciences
+703381,health sciences,earth and related environmental sciences
 703419,physical sciences,physical sciences
 703493,"electrical engineering, electronic engineering, information engineering",psychology
 703497,chemical sciences,clinical medicine
@@ -1146,7 +1146,7 @@ projectID,y_true,y_pred
 703733,environmental engineering,earth and related environmental sciences
 703737,sociology,sociology
 703829,sociology,"electrical engineering, electronic engineering, information engineering"
-703862,earth and related environmental sciences,biological sciences
+703862,earth and related environmental sciences,economics and business
 703934,physical sciences,chemical sciences
 703937,arts,arts
 703959,"philosophy, ethics and religion","philosophy, ethics and religion"
@@ -1165,7 +1165,7 @@ projectID,y_true,y_pred
 704409,biological sciences,earth and related environmental sciences
 704450,basic medicine,basic medicine
 704464,biological sciences,biological sciences
-704473,chemical sciences,chemical sciences
+704473,chemical sciences,environmental engineering
 704479,political sciences,political sciences
 704501,earth and related environmental sciences,economics and business
 704507,political sciences,political sciences
@@ -1177,7 +1177,7 @@ projectID,y_true,y_pred
 704920,biological sciences,biological sciences
 704936,sociology,economics and business
 704974,biological sciences,basic medicine
-704992,physical sciences,biological sciences
+704992,physical sciences,computer and information sciences
 705108,medical engineering,clinical medicine
 705188,basic medicine,basic medicine
 705222,physical sciences,physical sciences
@@ -1185,7 +1185,7 @@ projectID,y_true,y_pred
 705432,earth and related environmental sciences,biological sciences
 705498,computer and information sciences,computer and information sciences
 705615,biological sciences,biological sciences
-705641,psychology,clinical medicine
+705641,psychology,biological sciences
 705723,chemical sciences,chemical sciences
 705791,basic medicine,biological sciences
 705805,basic medicine,physical sciences
@@ -1204,14 +1204,14 @@ projectID,y_true,y_pred
 706443,clinical medicine,clinical medicine
 706567,biological sciences,biological sciences
 706581,clinical medicine,basic medicine
-706620,mathematics,economics and business
+706620,mathematics,environmental engineering
 706642,environmental engineering,biological sciences
 706672,computer and information sciences,physical sciences
 706714,basic medicine,physical sciences
 706741,sociology,sociology
 706754,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 706809,physical sciences,physical sciences
-706888,economics and business,sociology
+706888,economics and business,law
 706899,"agriculture, forestry, and fisheries",chemical sciences
 706996,medical biotechnology,medical biotechnology
 707071,physical sciences,basic medicine
@@ -1230,23 +1230,23 @@ projectID,y_true,y_pred
 707658,social geography,mathematics
 707663,basic medicine,clinical medicine
 707818,biological sciences,biological sciences
-707837,mathematics,environmental engineering
+707837,mathematics,computer and information sciences
 707848,political sciences,political sciences
-707954,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
+707954,"electrical engineering, electronic engineering, information engineering",nanotechnology
 707962,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 707968,physical sciences,earth and related environmental sciences
 707990,computer and information sciences,sociology
-708007,mathematics,"electrical engineering, electronic engineering, information engineering"
+708007,mathematics,computer and information sciences
 708045,mathematics,mathematics
-708096,sociology,political sciences
+708096,sociology,"philosophy, ethics and religion"
 708124,physical sciences,mathematics
 708129,materials engineering,"electrical engineering, electronic engineering, information engineering"
-708169,medical biotechnology,basic medicine
+708169,medical biotechnology,biological sciences
 708232,biological sciences,biological sciences
 708255,sociology,biological sciences
 708329,physical sciences,economics and business
 708556,arts,history and archaeology
-708762,biological sciences,biological sciences
+708762,biological sciences,chemical sciences
 708832,biological sciences,chemical sciences
 708842,sociology,psychology
 708874,physical sciences,chemical sciences
@@ -1261,9 +1261,9 @@ projectID,y_true,y_pred
 710216,economics and business,economics and business
 710294,economics and business,economics and business
 710473,mechanical engineering,environmental engineering
-710477,sociology,clinical medicine
+710477,sociology,basic medicine
 710537,physical sciences,chemical sciences
-710603,environmental engineering,computer and information sciences
+710603,environmental engineering,"electrical engineering, electronic engineering, information engineering"
 710622,mechanical engineering,social geography
 710759,clinical medicine,basic medicine
 710936,computer and information sciences,environmental engineering
@@ -1279,7 +1279,7 @@ projectID,y_true,y_pred
 712949,economics and business,economics and business
 713410,basic medicine,"electrical engineering, electronic engineering, information engineering"
 713474,physical sciences,"electrical engineering, electronic engineering, information engineering"
-713482,basic medicine,basic medicine
+713482,basic medicine,biological sciences
 713524,medical biotechnology,physical sciences
 713551,basic medicine,basic medicine
 713612,basic medicine,basic medicine
@@ -1287,19 +1287,19 @@ projectID,y_true,y_pred
 713651,physical sciences,computer and information sciences
 713659,nanotechnology,nanotechnology
 713673,economics and business,sociology
-713691,health sciences,clinical medicine
+713691,health sciences,basic medicine
 713730,economics and business,computer and information sciences
 713750,earth and related environmental sciences,economics and business
-713864,economics and business,biological sciences
+713864,economics and business,social geography
 713927,mathematics,mathematics
 713999,sociology,mathematics
 714005,physical sciences,physical sciences
 714118,chemical sciences,physical sciences
 714161,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 714162,biological sciences,biological sciences
-714224,basic medicine,basic medicine
-714235,mathematics,"electrical engineering, electronic engineering, information engineering"
-714289,clinical medicine,basic medicine
+714224,basic medicine,biological sciences
+714235,mathematics,mathematics
+714289,clinical medicine,physical sciences
 714309,social geography,physical sciences
 714381,computer and information sciences,computer and information sciences
 714388,biological sciences,basic medicine
@@ -1333,8 +1333,8 @@ projectID,y_true,y_pred
 715626,history and archaeology,history and archaeology
 715861,mathematics,physical sciences
 715947,physical sciences,physical sciences
-716058,basic medicine,basic medicine
-716065,medical engineering,clinical medicine
+716058,basic medicine,biological sciences
+716065,medical engineering,medical engineering
 716082,physical sciences,physical sciences
 716140,basic medicine,clinical medicine
 716181,languages and literature,languages and literature
@@ -1347,7 +1347,7 @@ projectID,y_true,y_pred
 716461,political sciences,political sciences
 716471,environmental engineering,environmental engineering
 716472,physical sciences,materials engineering
-716509,medical biotechnology,clinical medicine
+716509,medical biotechnology,biological sciences
 716538,history and archaeology,history and archaeology
 716721,languages and literature,biological sciences
 716732,languages and literature,languages and literature
@@ -1359,9 +1359,9 @@ projectID,y_true,y_pred
 717175,mechanical engineering,materials engineering
 717238,mathematics,materials engineering
 717376,environmental engineering,environmental engineering
-717493,earth and related environmental sciences,earth and related environmental sciences
+717493,earth and related environmental sciences,"electrical engineering, electronic engineering, information engineering"
 717513,materials engineering,other engineering and technologies
-717701,biological sciences,biological sciences
+717701,biological sciences,economics and business
 717829,"agriculture, forestry, and fisheries",other engineering and technologies
 717863,environmental engineering,environmental engineering
 718003,chemical engineering,environmental engineering
@@ -1386,7 +1386,7 @@ projectID,y_true,y_pred
 719570,computer and information sciences,environmental engineering
 719768,clinical medicine,clinical medicine
 720032,civil engineering,"electrical engineering, electronic engineering, information engineering"
-720732,earth and related environmental sciences,sociology
+720732,earth and related environmental sciences,economics and business
 720755,basic medicine,basic medicine
 720777,chemical engineering,industrial biotechnology
 721105,computer and information sciences,social geography
@@ -1396,7 +1396,7 @@ projectID,y_true,y_pred
 721394,physical sciences,physical sciences
 721421,biological sciences,basic medicine
 721484,basic medicine,basic medicine
-721537,computer and information sciences,basic medicine
+721537,computer and information sciences,mathematics
 721613,chemical sciences,biological sciences
 721802,medical biotechnology,medical biotechnology
 721846,psychology,economics and business
@@ -1411,9 +1411,9 @@ projectID,y_true,y_pred
 722416,economics and business,earth and related environmental sciences
 722446,political sciences,political sciences
 722482,law,computer and information sciences
-722509,civil engineering,"electrical engineering, electronic engineering, information engineering"
+722509,civil engineering,computer and information sciences
 722606,biological sciences,chemical sciences
-722610,chemical sciences,biological sciences
+722610,chemical sciences,"electrical engineering, electronic engineering, information engineering"
 722626,economics and business,physical sciences
 722687,earth and related environmental sciences,"electrical engineering, electronic engineering, information engineering"
 722729,basic medicine,clinical medicine
@@ -1439,7 +1439,7 @@ projectID,y_true,y_pred
 723909,sociology,sociology
 723951,clinical medicine,biological sciences
 724036,mathematics,environmental engineering
-724060,environmental engineering,political sciences
+724060,environmental engineering,environmental engineering
 724097,earth and related environmental sciences,earth and related environmental sciences
 724101,environmental engineering,social geography
 724139,physical sciences,social geography
@@ -1453,27 +1453,27 @@ projectID,y_true,y_pred
 724482,biological sciences,biological sciences
 724489,biological sciences,physical sciences
 724586,environmental engineering,"agriculture, forestry, and fisheries"
-724681,chemical sciences,biological sciences
+724681,chemical sciences,physical sciences
 724703,history and archaeology,biological sciences
 724704,computer and information sciences,physical sciences
-724750,biological sciences,biological sciences
+724750,biological sciences,chemical sciences
 724857,history and archaeology,physical sciences
 724903,mathematics,mathematics
-724932,biological sciences,biological sciences
-724958,mechanical engineering,mechanical engineering
+724932,biological sciences,physical sciences
+724958,mechanical engineering,materials engineering
 725004,clinical medicine,biological sciences
-725026,earth and related environmental sciences,"agriculture, forestry, and fisheries"
+725026,earth and related environmental sciences,economics and business
 725100,chemical engineering,environmental engineering
 725110,physical sciences,physical sciences
 725128,sociology,sociology
-725165,nanotechnology,medical biotechnology
+725165,nanotechnology,nanotechnology
 725232,psychology,psychology
 725286,computer and information sciences,computer and information sciences
-725627,environmental engineering,environmental engineering
+725627,environmental engineering,computer and information sciences
 725698,earth and related environmental sciences,social geography
-725798,law,political sciences
+725798,law,sociology
 725832,economics and business,clinical medicine
-725883,physical sciences,history and archaeology
+725883,physical sciences,"philosophy, ethics and religion"
 726104,biological sciences,biological sciences
 726116,biological sciences,biological sciences
 726151,chemical sciences,chemical sciences
@@ -1488,7 +1488,7 @@ projectID,y_true,y_pred
 726666,clinical medicine,clinical medicine
 726788,sociology,sociology
 726797,other engineering and technologies,chemical sciences
-726849,physical sciences,physical sciences
+726849,physical sciences,environmental engineering
 726940,biological sciences,computer and information sciences
 726947,basic medicine,basic medicine
 727025,political sciences,political sciences
@@ -1501,19 +1501,19 @@ projectID,y_true,y_pred
 727277,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 727306,clinical medicine,clinical medicine
 727313,health sciences,biological sciences
-727315,economics and business,economics and business
-727362,environmental engineering,environmental engineering
+727315,economics and business,sociology
+727362,environmental engineering,social geography
 727402,"electrical engineering, electronic engineering, information engineering",environmental engineering
 727417,clinical medicine,computer and information sciences
-727451,civil engineering,environmental engineering
+727451,civil engineering,earth and related environmental sciences
 727470,environmental engineering,environmental engineering
-727473,educational sciences,"agriculture, forestry, and fisheries"
-727503,physical sciences,materials engineering
+727473,educational sciences,computer and information sciences
+727503,physical sciences,environmental engineering
 727598,environmental engineering,environmental engineering
 727624,biological sciences,earth and related environmental sciences
 727674,history and archaeology,basic medicine
 727694,economics and business,mechanical engineering
-727745,sociology,sociology
+727745,sociology,economics and business
 727832,economics and business,political sciences
 727862,earth and related environmental sciences,earth and related environmental sciences
 727874,environmental engineering,"agriculture, forestry, and fisheries"
@@ -1530,13 +1530,13 @@ projectID,y_true,y_pred
 728649,computer and information sciences,computer and information sciences
 728679,economics and business,economics and business
 728725,materials engineering,materials engineering
-728730,environmental engineering,chemical sciences
-728813,clinical medicine,"electrical engineering, electronic engineering, information engineering"
+728730,environmental engineering,other engineering and technologies
+728813,clinical medicine,basic medicine
 728867,physical sciences,"electrical engineering, electronic engineering, information engineering"
 729171,clinical medicine,clinical medicine
 729183,environmental engineering,environmental engineering
 729186,other engineering and technologies,other engineering and technologies
-729206,"agriculture, forestry, and fisheries",civil engineering
+729206,"agriculture, forestry, and fisheries",sociology
 729332,"agriculture, forestry, and fisheries","agriculture, forestry, and fisheries"
 729363,environmental engineering,environmental engineering
 729367,basic medicine,computer and information sciences
@@ -1548,31 +1548,31 @@ projectID,y_true,y_pred
 729733,economics and business,social geography
 729855,clinical medicine,clinical medicine
 729937,computer and information sciences,computer and information sciences
-730053,environmental engineering,earth and related environmental sciences
+730053,environmental engineering,economics and business
 730066,environmental engineering,earth and related environmental sciences
 730098,earth and related environmental sciences,"electrical engineering, electronic engineering, information engineering"
 730109,civil engineering,computer and information sciences
 730141,biological sciences,environmental engineering
 730211,educational sciences,sociology
 730222,biological sciences,biological sciences
-730224,chemical sciences,materials engineering
+730224,chemical sciences,computer and information sciences
 730302,sociology,economics and business
 730316,social geography,economics and business
 730390,social geography,chemical engineering
-730468,biological sciences,computer and information sciences
+730468,biological sciences,economics and business
 730471,environmental engineering,environmental engineering
 730497,biological sciences,biological sciences
 730569,mechanical engineering,computer and information sciences
-730790,other engineering and technologies,mechanical engineering
+730790,other engineering and technologies,materials engineering
 730818,social geography,social geography
-730836,sociology,sociology
+730836,sociology,social geography
 730843,social geography,computer and information sciences
 730943,educational sciences,chemical sciences
-730988,health sciences,biological sciences
+730988,health sciences,"agriculture, forestry, and fisheries"
 730989,other engineering and technologies,physical sciences
 731001,health sciences,"agriculture, forestry, and fisheries"
-731063,computer and information sciences,mathematics
-731075,computer and information sciences,computer and information sciences
+731063,computer and information sciences,computer and information sciences
+731075,computer and information sciences,basic medicine
 731077,physical sciences,chemical sciences
 731129,social geography,social geography
 731148,environmental engineering,social geography
@@ -1593,16 +1593,16 @@ projectID,y_true,y_pred
 731796,social geography,social geography
 731827,basic medicine,clinical medicine
 731861,mathematics,computer and information sciences
-731873,sociology,political sciences
-731877,clinical medicine,clinical medicine
-731946,"electrical engineering, electronic engineering, information engineering",computer and information sciences
+731873,sociology,computer and information sciences
+731877,clinical medicine,physical sciences
+731946,"electrical engineering, electronic engineering, information engineering",social geography
 731968,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 731993,biological sciences,computer and information sciences
 732049,educational sciences,educational sciences
 732064,economics and business,"agriculture, forestry, and fisheries"
 732068,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 732098,arts,computer and information sciences
-732189,law,computer and information sciences
+732189,law,biological sciences
 732194,psychology,computer and information sciences
 732204,computer and information sciences,computer and information sciences
 732287,"electrical engineering, electronic engineering, information engineering",computer and information sciences
@@ -1610,9 +1610,9 @@ projectID,y_true,y_pred
 732375,basic medicine,psychology
 732410,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 732482,biological sciences,mathematics
-732541,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
+732541,"electrical engineering, electronic engineering, information engineering",other engineering and technologies
 732561,computer and information sciences,political sciences
-732630,"electrical engineering, electronic engineering, information engineering",political sciences
+732630,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 732679,computer and information sciences,biological sciences
 732695,computer and information sciences,economics and business
 732732,biological sciences,health sciences
@@ -1623,11 +1623,11 @@ projectID,y_true,y_pred
 733057,basic medicine,basic medicine
 733100,basic medicine,basic medicine
 733161,basic medicine,basic medicine
-733176,languages and literature,basic medicine
+733176,languages and literature,biological sciences
 733206,clinical medicine,clinical medicine
 733617,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 733958,physical sciences,chemical sciences
-734137,social geography,environmental engineering
+734137,social geography,economics and business
 734140,social geography,social geography
 734161,social geography,social geography
 734168,social geography,social geography
@@ -1650,7 +1650,7 @@ projectID,y_true,y_pred
 735305,other engineering and technologies,chemical sciences
 735385,social geography,computer and information sciences
 735430,environmental engineering,environmental engineering
-735565,physical sciences,civil engineering
+735565,physical sciences,physical sciences
 735669,medical biotechnology,basic medicine
 735692,social geography,social geography
 735760,environmental engineering,environmental engineering
@@ -1659,19 +1659,19 @@ projectID,y_true,y_pred
 735812,materials engineering,economics and business
 735918,computer and information sciences,environmental engineering
 735990,sociology,sociology
-736007,"agriculture, forestry, and fisheries",economics and business
+736007,"agriculture, forestry, and fisheries","agriculture, forestry, and fisheries"
 736122,environmental engineering,social geography
 736205,computer and information sciences,clinical medicine
 736395,computer and information sciences,computer and information sciences
-736461,environmental engineering,sociology
+736461,environmental engineering,physical sciences
 736495,clinical medicine,psychology
 736532,economics and business,economics and business
-736566,other engineering and technologies,industrial biotechnology
+736566,other engineering and technologies,other engineering and technologies
 736795,environmental engineering,"electrical engineering, electronic engineering, information engineering"
-736937,clinical medicine,clinical medicine
+736937,clinical medicine,medical engineering
 737164,medical biotechnology,medical biotechnology
 737301,biological sciences,political sciences
-737422,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
+737422,computer and information sciences,computer and information sciences
 737434,environmental engineering,environmental engineering
 737480,economics and business,earth and related environmental sciences
 737543,economics and business,computer and information sciences
@@ -1681,9 +1681,9 @@ projectID,y_true,y_pred
 737889,social geography,mechanical engineering
 738028,social geography,social geography
 738036,mechanical engineering,mechanical engineering
-738076,materials engineering,computer and information sciences
+738076,materials engineering,environmental engineering
 738087,mechanical engineering,"electrical engineering, electronic engineering, information engineering"
-738160,mechanical engineering,mechanical engineering
+738160,mechanical engineering,physical sciences
 738182,sociology,mathematics
 738205,sociology,materials engineering
 738233,economics and business,economics and business
@@ -1691,10 +1691,10 @@ projectID,y_true,y_pred
 738296,environmental engineering,social geography
 738364,economics and business,languages and literature
 738377,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
-738789,economics and business,materials engineering
+738789,economics and business,economics and business
 738808,materials engineering,chemical sciences
 738874,environmental engineering,environmental engineering
-739349,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
+739349,computer and information sciences,biological sciences
 739503,other humanities,political sciences
 739509,economics and business,economics and business
 739511,political sciences,sociology
@@ -1702,7 +1702,7 @@ projectID,y_true,y_pred
 739525,economics and business,economics and business
 739528,economics and business,economics and business
 739568,health sciences,sociology
-739593,biological sciences,political sciences
+739593,biological sciences,health sciences
 739631,economics and business,economics and business
 739632,materials engineering,"agriculture, forestry, and fisheries"
 739648,mechanical engineering,physical sciences
@@ -1728,18 +1728,18 @@ projectID,y_true,y_pred
 740246,environmental engineering,physical sciences
 740269,physical sciences,physical sciences
 740311,chemical sciences,chemical sciences
-740384,physical sciences,"agriculture, forestry, and fisheries"
+740384,physical sciences,materials engineering
 740472,sociology,sociology
 740477,"electrical engineering, electronic engineering, information engineering",sociology
 740580,biological sciences,computer and information sciences
-740611,history and archaeology,political sciences
+740611,history and archaeology,history and archaeology
 740872,computer and information sciences,sociology
 740879,economics and business,economics and business
 740900,mathematics,mathematics
 740920,economics and business,computer and information sciences
 740934,political sciences,political sciences
 741112,computer and information sciences,earth and related environmental sciences
-741192,earth and related environmental sciences,health sciences
+741192,earth and related environmental sciences,physical sciences
 741284,social geography,social geography
 741316,economics and business,economics and business
 741409,mathematics,mathematics
@@ -1748,7 +1748,7 @@ projectID,y_true,y_pred
 741791,industrial biotechnology,industrial biotechnology
 741888,basic medicine,basic medicine
 741912,biological sciences,biological sciences
-741930,materials engineering,"electrical engineering, electronic engineering, information engineering"
+741930,materials engineering,materials engineering
 741941,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 741966,medical biotechnology,medical biotechnology
 741989,clinical medicine,clinical medicine
@@ -1759,10 +1759,10 @@ projectID,y_true,y_pred
 742137,computer and information sciences,languages and literature
 742138,medical biotechnology,medical biotechnology
 742178,mathematics,mathematics
-742206,biological sciences,earth and related environmental sciences
+742206,biological sciences,environmental engineering
 742224,earth and related environmental sciences,earth and related environmental sciences
 742288,biological sciences,biological sciences
-742436,medical biotechnology,medical biotechnology
+742436,medical biotechnology,biological sciences
 742685,mechanical engineering,chemical sciences
 742708,social geography,environmental engineering
 742719,physical sciences,physical sciences
@@ -1790,7 +1790,7 @@ projectID,y_true,y_pred
 744006,social geography,environmental engineering
 744038,basic medicine,basic medicine
 744081,arts,arts
-744126,clinical medicine,computer and information sciences
+744126,clinical medicine,clinical medicine
 744159,materials engineering,environmental engineering
 744332,mathematics,computer and information sciences
 744400,environmental engineering,mathematics
@@ -1809,7 +1809,7 @@ projectID,y_true,y_pred
 745689,chemical sciences,social geography
 745704,other humanities,economics and business
 745706,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-745723,"agriculture, forestry, and fisheries",biological sciences
+745723,"agriculture, forestry, and fisheries",animal and dairy science
 745746,industrial biotechnology,chemical sciences
 745798,physical sciences,physical sciences
 745805,materials engineering,biological sciences
@@ -1817,7 +1817,7 @@ projectID,y_true,y_pred
 745839,industrial biotechnology,chemical sciences
 745844,biological sciences,earth and related environmental sciences
 745855,environmental engineering,environmental engineering
-745869,history and archaeology,history and archaeology
+745869,history and archaeology,languages and literature
 745886,materials engineering,social geography
 745967,environmental engineering,chemical sciences
 746058,physical sciences,history and archaeology
@@ -1834,17 +1834,17 @@ projectID,y_true,y_pred
 746329,biological sciences,biological sciences
 746347,biological sciences,biological sciences
 746390,"philosophy, ethics and religion",political sciences
-746430,physical sciences,"electrical engineering, electronic engineering, information engineering"
+746430,physical sciences,medical engineering
 746497,biological sciences,physical sciences
 746507,biological sciences,biological sciences
-746530,chemical sciences,biological sciences
-746579,physical sciences,chemical sciences
+746530,chemical sciences,earth and related environmental sciences
+746579,physical sciences,physical sciences
 746628,basic medicine,basic medicine
 746695,earth and related environmental sciences,earth and related environmental sciences
 746778,biological sciences,clinical medicine
 746821,economics and business,chemical sciences
 746828,medical biotechnology,basic medicine
-746874,political sciences,history and archaeology
+746874,political sciences,sociology
 746909,economics and business,economics and business
 746964,physical sciences,environmental engineering
 746974,biological sciences,health sciences
@@ -1878,7 +1878,7 @@ projectID,y_true,y_pred
 748716,medical biotechnology,clinical medicine
 748750,earth and related environmental sciences,earth and related environmental sciences
 748839,physical sciences,physical sciences
-748889,biological sciences,clinical medicine
+748889,biological sciences,physical sciences
 748895,chemical sciences,chemical sciences
 748903,clinical medicine,clinical medicine
 748945,computer and information sciences,computer and information sciences
@@ -1917,16 +1917,16 @@ projectID,y_true,y_pred
 750353,biological sciences,physical sciences
 750403,basic medicine,basic medicine
 750408,sociology,sociology
-750459,psychology,computer and information sciences
+750459,psychology,biological sciences
 750533,chemical sciences,chemical sciences
 750556,political sciences,political sciences
 750559,economics and business,biological sciences
 750611,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 750618,arts,physical sciences
 750682,history and archaeology,political sciences
-750686,physical sciences,chemical sciences
+750686,physical sciences,clinical medicine
 750689,clinical medicine,clinical medicine
-750690,sociology,arts
+750690,sociology,languages and literature
 750777,physical sciences,physical sciences
 750812,clinical medicine,clinical medicine
 750866,economics and business,economics and business
@@ -1941,7 +1941,7 @@ projectID,y_true,y_pred
 751722,computer and information sciences,computer and information sciences
 751774,chemical sciences,physical sciences
 751859,mathematics,physical sciences
-751883,physical sciences,"electrical engineering, electronic engineering, information engineering"
+751883,physical sciences,physical sciences
 751898,materials engineering,materials engineering
 751903,clinical medicine,clinical medicine
 751931,biological sciences,biological sciences
@@ -1956,7 +1956,7 @@ projectID,y_true,y_pred
 752297,nanotechnology,medical biotechnology
 752299,earth and related environmental sciences,biological sciences
 752309,physical sciences,physical sciences
-752373,psychology,biological sciences
+752373,psychology,psychology
 752420,physical sciences,biological sciences
 752430,biological sciences,biological sciences
 752435,chemical sciences,chemical sciences
@@ -1973,7 +1973,7 @@ projectID,y_true,y_pred
 752920,health sciences,clinical medicine
 753100,basic medicine,computer and information sciences
 753296,medical biotechnology,clinical medicine
-753438,economics and business,political sciences
+753438,economics and business,economics and business
 753487,biological sciences,biological sciences
 753531,sociology,political sciences
 753540,"philosophy, ethics and religion","philosophy, ethics and religion"
@@ -1981,7 +1981,7 @@ projectID,y_true,y_pred
 753788,"electrical engineering, electronic engineering, information engineering",physical sciences
 753815,arts,arts
 753874,physical sciences,physical sciences
-753937,sociology,political sciences
+753937,sociology,sociology
 753954,biological sciences,biological sciences
 753994,economics and business,economics and business
 754059,civil engineering,computer and information sciences
@@ -2025,8 +2025,8 @@ projectID,y_true,y_pred
 755705,environmental engineering,computer and information sciences
 755865,biological sciences,biological sciences
 755876,physical sciences,biological sciences
-756006,materials engineering,economics and business
-756194,earth and related environmental sciences,earth and related environmental sciences
+756006,materials engineering,environmental engineering
+756194,earth and related environmental sciences,economics and business
 756195,basic medicine,basic medicine
 756435,"electrical engineering, electronic engineering, information engineering",mechanical engineering
 756436,mathematics,mathematics
@@ -2036,14 +2036,14 @@ projectID,y_true,y_pred
 756943,economics and business,animal and dairy science
 757004,arts,social geography
 757130,mechanical engineering,mechanical engineering
-757202,materials engineering,materials engineering
-757239,earth and related environmental sciences,social geography
+757202,materials engineering,clinical medicine
+757239,earth and related environmental sciences,physical sciences
 757254,mathematics,mathematics
 757291,languages and literature,languages and literature
 757360,computer and information sciences,mathematics
 757390,"agriculture, forestry, and fisheries",physical sciences
-757395,economics and business,sociology
-757526,"electrical engineering, electronic engineering, information engineering",biological sciences
+757395,economics and business,economics and business
+757526,"electrical engineering, electronic engineering, information engineering",earth and related environmental sciences
 757731,computer and information sciences,computer and information sciences
 757848,earth and related environmental sciences,earth and related environmental sciences
 757858,physical sciences,environmental engineering
@@ -2059,7 +2059,7 @@ projectID,y_true,y_pred
 758053,physical sciences,physical sciences
 758132,physical sciences,biological sciences
 758329,physical sciences,physical sciences
-758345,physical sciences,computer and information sciences
+758345,physical sciences,environmental engineering
 758450,political sciences,political sciences
 758461,physical sciences,physical sciences
 758508,biological sciences,biological sciences
@@ -2071,7 +2071,7 @@ projectID,y_true,y_pred
 758903,physical sciences,physical sciences
 758952,basic medicine,basic medicine
 759078,history and archaeology,history and archaeology
-759120,physical sciences,basic medicine
+759120,physical sciences,biological sciences
 759154,medical biotechnology,medical biotechnology
 759206,medical biotechnology,biological sciences
 759341,clinical medicine,clinical medicine
@@ -2085,7 +2085,7 @@ projectID,y_true,y_pred
 759782,chemical sciences,biological sciences
 759798,economics and business,political sciences
 759880,clinical medicine,clinical medicine
-759933,animal and dairy science,history and archaeology
+759933,animal and dairy science,sociology
 759967,mathematics,mathematics
 760067,biological sciences,biological sciences
 760150,"electrical engineering, electronic engineering, information engineering",computer and information sciences
@@ -2096,15 +2096,15 @@ projectID,y_true,y_pred
 760601,other engineering and technologies,materials engineering
 760801,"electrical engineering, electronic engineering, information engineering",environmental engineering
 760813,health sciences,biological sciences
-760827,materials engineering,"electrical engineering, electronic engineering, information engineering"
+760827,materials engineering,mechanical engineering
 760899,chemical engineering,environmental engineering
 760930,environmental engineering,environmental engineering
 761042,biological sciences,chemical sciences
-761072,environmental engineering,environmental engineering
-761338,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
+761072,environmental engineering,materials engineering
+761338,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 761348,physical sciences,physical sciences
-761412,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-761481,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
+761412,"electrical engineering, electronic engineering, information engineering",computer and information sciences
+761481,"electrical engineering, electronic engineering, information engineering",economics and business
 761510,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 761557,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 761623,social geography,economics and business
@@ -2122,12 +2122,12 @@ projectID,y_true,y_pred
 762368,medical biotechnology,medical biotechnology
 762468,basic medicine,computer and information sciences
 762583,health sciences,basic medicine
-762800,economics and business,economics and business
+762800,economics and business,"electrical engineering, electronic engineering, information engineering"
 762873,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
 762978,computer and information sciences,computer and information sciences
 762982,sociology,sociology
 763146,environmental engineering,environmental engineering
-763185,environmental engineering,"electrical engineering, electronic engineering, information engineering"
+763185,environmental engineering,environmental engineering
 763249,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 763558,physical sciences,computer and information sciences
 763599,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
@@ -2141,28 +2141,28 @@ projectID,y_true,y_pred
 764452,computer and information sciences,environmental engineering
 764513,medical engineering,medical engineering
 764553,mathematics,social geography
-764644,biological sciences,clinical medicine
+764644,biological sciences,computer and information sciences
 764675,environmental engineering,environmental engineering
 764706,environmental engineering,environmental engineering
 764713,materials engineering,materials engineering
 764717,environmental engineering,environmental engineering
 764785,"electrical engineering, electronic engineering, information engineering",computer and information sciences
-764799,agricultural biotechnology,environmental engineering
+764799,agricultural biotechnology,"electrical engineering, electronic engineering, information engineering"
 764879,environmental engineering,physical sciences
 765000,basic medicine,biological sciences
 765075,physical sciences,physical sciences
-765115,industrial biotechnology,industrial biotechnology
+765115,industrial biotechnology,economics and business
 765147,veterinary sciences,basic medicine
 765290,biological sciences,"agriculture, forestry, and fisheries"
 765426,physical sciences,physical sciences
 765441,basic medicine,basic medicine
-765472,social geography,physical sciences
+765472,social geography,materials engineering
 765585,environmental engineering,environmental engineering
 765608,basic medicine,clinical medicine
 765635,physical sciences,environmental engineering
 765704,basic medicine,basic medicine
 765811,other engineering and technologies,"electrical engineering, electronic engineering, information engineering"
-765860,chemical sciences,chemical sciences
+765860,chemical sciences,materials engineering
 766007,social geography,social geography
 766186,computer and information sciences,computer and information sciences
 766347,"agriculture, forestry, and fisheries",basic medicine
@@ -2183,23 +2183,23 @@ projectID,y_true,y_pred
 768287,economics and business,environmental engineering
 768386,social geography,environmental engineering
 768415,basic medicine,basic medicine
-768527,computer and information sciences,clinical medicine
+768527,computer and information sciences,biological sciences
 768583,"electrical engineering, electronic engineering, information engineering",chemical sciences
-768600,biological sciences,environmental engineering
+768600,biological sciences,computer and information sciences
 768604,mechanical engineering,economics and business
 768614,"electrical engineering, electronic engineering, information engineering",sociology
-768619,sociology,environmental engineering
-768634,economics and business,sociology
+768619,sociology,sociology
+768634,economics and business,computer and information sciences
 768652,computer and information sciences,computer and information sciences
 768772,materials engineering,environmental engineering
-768826,basic medicine,biological sciences
+768826,basic medicine,basic medicine
 768930,nanotechnology,nanotechnology
 769003,political sciences,political sciences
-769016,economics and business,environmental engineering
+769016,economics and business,social geography
 769072,social geography,economics and business
 769135,sociology,clinical medicine
 769142,mathematics,social geography
-769350,mechanical engineering,mechanical engineering
+769350,mechanical engineering,physical sciences
 769419,economics and business,mechanical engineering
 769506,social geography,chemical sciences
 769512,computer and information sciences,political sciences
@@ -2224,12 +2224,12 @@ projectID,y_true,y_pred
 770880,mathematics,mathematics
 770982,economics and business,economics and business
 770992,biological sciences,medical biotechnology
-771003,psychology,political sciences
+771003,psychology,economics and business
 771035,biological sciences,biological sciences
 771036,physical sciences,physical sciences
 771066,environmental engineering,computer and information sciences
 771146,nanotechnology,environmental engineering
-771168,biological sciences,clinical medicine
+771168,biological sciences,biological sciences
 771170,biological sciences,chemical sciences
 771209,biological sciences,biological sciences
 771271,"electrical engineering, electronic engineering, information engineering",computer and information sciences
@@ -2254,7 +2254,7 @@ projectID,y_true,y_pred
 772253,physical sciences,physical sciences
 772255,earth and related environmental sciences,earth and related environmental sciences
 772268,computer and information sciences,computer and information sciences
-772286,chemical sciences,chemical sciences
+772286,chemical sciences,physical sciences
 772293,physical sciences,physical sciences
 772331,economics and business,economics and business
 772354,political sciences,political sciences
@@ -2262,33 +2262,33 @@ projectID,y_true,y_pred
 772462,chemical engineering,medical biotechnology
 772473,basic medicine,basic medicine
 772479,mathematics,mathematics
-772762,history and archaeology,"philosophy, ethics and religion"
+772762,history and archaeology,history and archaeology
 772834,computer and information sciences,physical sciences
 773062,physical sciences,physical sciences
-773089,chemical sciences,biological sciences
+773089,chemical sciences,chemical sciences
 773091,social geography,physical sciences
 773161,computer and information sciences,computer and information sciences
 773260,basic medicine,biological sciences
 773570,basic medicine,basic medicine
-773639,environmental engineering,"electrical engineering, electronic engineering, information engineering"
-773649,animal and dairy science,"agriculture, forestry, and fisheries"
+773639,environmental engineering,environmental engineering
+773649,animal and dairy science,animal and dairy science
 773814,sociology,sociology
-773903,earth and related environmental sciences,earth and related environmental sciences
+773903,earth and related environmental sciences,civil engineering
 773921,health sciences,health sciences
 773932,computer and information sciences,computer and information sciences
-774012,basic medicine,clinical medicine
+774012,basic medicine,economics and business
 774030,physical sciences,physical sciences
 774094,biological sciences,sociology
-774210,political sciences,political sciences
+774210,political sciences,health sciences
 774401,clinical medicine,materials engineering
 774465,"agriculture, forestry, and fisheries","agriculture, forestry, and fisheries"
 774475,computer and information sciences,computer and information sciences
-774548,health sciences,political sciences
+774548,health sciences,biological sciences
 774567,health sciences,health sciences
 774623,clinical medicine,clinical medicine
 774629,environmental engineering,environmental engineering
 774632,sociology,economics and business
-774663,computer and information sciences,economics and business
+774663,computer and information sciences,other engineering and technologies
 774792,materials engineering,other engineering and technologies
 775077,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 775210,materials engineering,environmental engineering
@@ -2297,7 +2297,7 @@ projectID,y_true,y_pred
 775519,physical sciences,environmental engineering
 775591,basic medicine,clinical medicine
 775720,"electrical engineering, electronic engineering, information engineering",environmental engineering
-775827,"electrical engineering, electronic engineering, information engineering",environmental engineering
+775827,"electrical engineering, electronic engineering, information engineering",civil engineering
 775892,arts,arts
 775984,computer and information sciences,political sciences
 776261,economics and business,computer and information sciences
@@ -2307,19 +2307,19 @@ projectID,y_true,y_pred
 776332,computer and information sciences,social geography
 776403,physical sciences,physical sciences
 776487,political sciences,political sciences
-776692,political sciences,political sciences
+776692,political sciences,economics and business
 776787,environmental engineering,environmental engineering
 777023,social geography,social geography
 777107,clinical medicine,clinical medicine
 777123,basic medicine,basic medicine
 777377,clinical medicine,clinical medicine
 777449,political sciences,physical sciences
-777483,physical sciences,political sciences
+777483,physical sciences,computer and information sciences
 777541,political sciences,computer and information sciences
 777691,clinical medicine,clinical medicine
 777720,educational sciences,"electrical engineering, electronic engineering, information engineering"
-777742,biological sciences,biological sciences
-777773,materials engineering,economics and business
+777742,biological sciences,earth and related environmental sciences
+777773,materials engineering,computer and information sciences
 777778,mathematics,mathematics
 777832,clinical medicine,clinical medicine
 777996,environmental engineering,environmental engineering
@@ -2341,7 +2341,7 @@ projectID,y_true,y_pred
 779322,basic medicine,medical biotechnology
 779373,nanotechnology,physical sciences
 779391,"electrical engineering, electronic engineering, information engineering",computer and information sciences
-779486,materials engineering,chemical sciences
+779486,materials engineering,materials engineering
 779689,basic medicine,basic medicine
 779694,social geography,social geography
 779730,educational sciences,economics and business
@@ -2349,29 +2349,29 @@ projectID,y_true,y_pred
 779860,computer and information sciences,computer and information sciences
 779896,biological sciences,biological sciences
 780004,"electrical engineering, electronic engineering, information engineering",social geography
-780061,chemical sciences,biological sciences
+780061,chemical sciences,materials engineering
 780089,"electrical engineering, electronic engineering, information engineering",biological sciences
 780121,computer and information sciences,economics and business
 780151,clinical medicine,clinical medicine
-780170,earth and related environmental sciences,"electrical engineering, electronic engineering, information engineering"
+780170,earth and related environmental sciences,physical sciences
 780229,computer and information sciences,biological sciences
 780262,health sciences,computer and information sciences
 780283,materials engineering,chemical sciences
 780302,physical sciences,"electrical engineering, electronic engineering, information engineering"
 780315,environmental engineering,computer and information sciences
-780333,computer and information sciences,computer and information sciences
+780333,computer and information sciences,physical sciences
 780383,basic medicine,basic medicine
 780439,environmental engineering,computer and information sciences
 780440,clinical medicine,clinical medicine
 780458,clinical medicine,clinical medicine
-780473,political sciences,political sciences
+780473,political sciences,"electrical engineering, electronic engineering, information engineering"
 780659,clinical medicine,clinical medicine
-780662,"electrical engineering, electronic engineering, information engineering",environmental engineering
+780662,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 780669,medical engineering,basic medicine
 780718,physical sciences,physical sciences
 780785,biological sciences,"electrical engineering, electronic engineering, information engineering"
 780930,physical sciences,chemical sciences
-781195,environmental engineering,environmental engineering
+781195,environmental engineering,chemical sciences
 781253,chemical sciences,social geography
 781276,civil engineering,economics and business
 781483,social geography,environmental engineering
@@ -2384,33 +2384,33 @@ projectID,y_true,y_pred
 782178,earth and related environmental sciences,environmental engineering
 782194,environmental engineering,environmental engineering
 782319,industrial biotechnology,environmental engineering
-782517,environmental engineering,environmental engineering
+782517,environmental engineering,"electrical engineering, electronic engineering, information engineering"
 782825,civil engineering,social geography
-782875,economics and business,biological sciences
+782875,economics and business,economics and business
 783112,social geography,social geography
 783174,environmental engineering,environmental engineering
 783176,computer and information sciences,physical sciences
-783458,economics and business,environmental engineering
+783458,economics and business,computer and information sciences
 783552,animal and dairy science,economics and business
 783717,clinical medicine,clinical medicine
 783750,basic medicine,computer and information sciences
 784172,environmental engineering,environmental engineering
 784183,computer and information sciences,computer and information sciences
-784498,basic medicine,clinical medicine
+784498,basic medicine,basic medicine
 784802,mathematics,sociology
 784909,"electrical engineering, electronic engineering, information engineering",economics and business
 785061,environmental engineering,economics and business
 785081,environmental engineering,environmental engineering
 785217,mathematics,mechanical engineering
-785289,chemical sciences,mechanical engineering
-785341,materials engineering,computer and information sciences
+785289,chemical sciences,mathematics
+785341,materials engineering,materials engineering
 785349,mechanical engineering,mechanical engineering
-785410,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
+785410,computer and information sciences,computer and information sciences
 785416,"electrical engineering, electronic engineering, information engineering",environmental engineering
 785419,sociology,economics and business
 785462,materials engineering,chemical sciences
-785530,physical sciences,mechanical engineering
-785562,computer and information sciences,mechanical engineering
+785530,physical sciences,mathematics
+785562,computer and information sciences,computer and information sciences
 785635,earth and related environmental sciences,political sciences
 785793,history and archaeology,psychology
 785813,political sciences,political sciences
@@ -2444,16 +2444,16 @@ projectID,y_true,y_pred
 787289,political sciences,political sciences
 787304,mathematics,mathematics
 787331,computer and information sciences,physical sciences
-787340,computer and information sciences,physical sciences
+787340,computer and information sciences,computer and information sciences
 787462,clinical medicine,clinical medicine
 787510,clinical medicine,materials engineering
 787525,"philosophy, ethics and religion","philosophy, ethics and religion"
 787544,chemical sciences,physical sciences
-787580,educational sciences,educational sciences
+787580,educational sciences,computer and information sciences
 787611,biological sciences,biological sciences
 787684,biological sciences,biological sciences
 787925,clinical medicine,clinical medicine
-787926,chemical sciences,basic medicine
+787926,chemical sciences,biological sciences
 787929,psychology,languages and literature
 788001,economics and business,sociology
 788031,social geography,physical sciences
@@ -2464,7 +2464,7 @@ projectID,y_true,y_pred
 788321,"philosophy, ethics and religion","philosophy, ethics and religion"
 788352,computer and information sciences,political sciences
 788363,social geography,social geography
-788476,history and archaeology,computer and information sciences
+788476,history and archaeology,sociology
 788651,sociology,sociology
 788681,biological sciences,biological sciences
 788692,earth and related environmental sciences,economics and business
@@ -2526,7 +2526,7 @@ projectID,y_true,y_pred
 793262,"philosophy, ethics and religion","philosophy, ethics and religion"
 793316,environmental engineering,environmental engineering
 793324,chemical sciences,chemical sciences
-793325,civil engineering,animal and dairy science
+793325,civil engineering,environmental engineering
 793402,social geography,"electrical engineering, electronic engineering, information engineering"
 793479,languages and literature,languages and literature
 793499,physical sciences,physical sciences
@@ -2550,11 +2550,11 @@ projectID,y_true,y_pred
 794196,health sciences,computer and information sciences
 794287,physical sciences,physical sciences
 794315,basic medicine,chemical sciences
-794393,physical sciences,computer and information sciences
+794393,physical sciences,physical sciences
 794425,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 794453,basic medicine,biological sciences
 794458,medical biotechnology,biological sciences
-794526,"agriculture, forestry, and fisheries",biological sciences
+794526,"agriculture, forestry, and fisheries",physical sciences
 794618,biological sciences,basic medicine
 794636,physical sciences,physical sciences
 794651,clinical medicine,basic medicine
@@ -2562,7 +2562,7 @@ projectID,y_true,y_pred
 794766,earth and related environmental sciences,earth and related environmental sciences
 794823,environmental engineering,history and archaeology
 794827,biological sciences,biological sciences
-794925,sociology,computer and information sciences
+794925,sociology,sociology
 794999,basic medicine,basic medicine
 795044,earth and related environmental sciences,physical sciences
 795051,health sciences,health sciences
@@ -2604,10 +2604,10 @@ projectID,y_true,y_pred
 796907,physical sciences,physical sciences
 796923,physical sciences,physical sciences
 796941,physical sciences,physical sciences
-797028,biological sciences,biological sciences
+797028,biological sciences,basic medicine
 797038,chemical sciences,basic medicine
 797113,biological sciences,biological sciences
-797176,environmental engineering,chemical sciences
+797176,environmental engineering,social geography
 797188,earth and related environmental sciences,biological sciences
 797242,materials engineering,materials engineering
 797259,biological sciences,environmental engineering
@@ -2619,11 +2619,11 @@ projectID,y_true,y_pred
 797431,physical sciences,physical sciences
 797497,biological sciences,biological sciences
 797546,social geography,environmental engineering
-797777,medical biotechnology,clinical medicine
+797777,medical biotechnology,medical biotechnology
 797880,sociology,sociology
 797888,biological sciences,clinical medicine
 797937,physical sciences,physical sciences
-797944,basic medicine,medical biotechnology
+797944,basic medicine,basic medicine
 797989,economics and business,economics and business
 798063,"electrical engineering, electronic engineering, information engineering",mechanical engineering
 798106,biological sciences,biological sciences
@@ -2642,7 +2642,7 @@ projectID,y_true,y_pred
 798739,mechanical engineering,environmental engineering
 798867,biological sciences,earth and related environmental sciences
 798912,law,computer and information sciences
-798916,biological sciences,"electrical engineering, electronic engineering, information engineering"
+798916,biological sciences,nanotechnology
 798917,clinical medicine,materials engineering
 798927,clinical medicine,clinical medicine
 798983,"agriculture, forestry, and fisheries",biological sciences
@@ -2663,13 +2663,13 @@ projectID,y_true,y_pred
 800036,nanotechnology,chemical sciences
 800112,clinical medicine,clinical medicine
 800290,physical sciences,physical sciences
-800489,clinical medicine,biological sciences
+800489,clinical medicine,clinical medicine
 800832,clinical medicine,clinical medicine
 800904,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 800925,physical sciences,sociology
 800983,medical biotechnology,clinical medicine
 800995,social geography,social geography
-800999,computer and information sciences,biological sciences
+800999,computer and information sciences,computer and information sciences
 801055,physical sciences,computer and information sciences
 801221,environmental engineering,earth and related environmental sciences
 801305,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
@@ -2683,7 +2683,7 @@ projectID,y_true,y_pred
 801728,physical sciences,biological sciences
 801781,physical sciences,physical sciences
 801945,economics and business,"electrical engineering, electronic engineering, information engineering"
-802008,economics and business,biological sciences
+802008,economics and business,economics and business
 802053,physical sciences,law
 802348,mathematics,computer and information sciences
 802533,physical sciences,physical sciences
@@ -2693,9 +2693,9 @@ projectID,y_true,y_pred
 802777,earth and related environmental sciences,earth and related environmental sciences
 802800,computer and information sciences,computer and information sciences
 802878,basic medicine,basic medicine
-802923,biological sciences,"electrical engineering, electronic engineering, information engineering"
-802960,biological sciences,physical sciences
-802986,nanotechnology,physical sciences
+802923,biological sciences,biological sciences
+802960,biological sciences,biological sciences
+802986,nanotechnology,nanotechnology
 803051,clinical medicine,sociology
 803082,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 803084,computer and information sciences,mathematics
@@ -2705,15 +2705,15 @@ projectID,y_true,y_pred
 803277,physical sciences,physical sciences
 803526,clinical medicine,clinical medicine
 803630,medical biotechnology,medical biotechnology
-803665,physical sciences,"electrical engineering, electronic engineering, information engineering"
-803758,physical sciences,social geography
+803665,physical sciences,physical sciences
+803758,physical sciences,environmental engineering
 803862,"electrical engineering, electronic engineering, information engineering",physical sciences
 803894,"electrical engineering, electronic engineering, information engineering",biological sciences
 803972,biological sciences,biological sciences
 803992,medical biotechnology,biological sciences
 804068,biological sciences,biological sciences
 804095,social geography,social geography
-804108,clinical medicine,clinical medicine
+804108,clinical medicine,computer and information sciences
 804249,biological sciences,biological sciences
 804252,computer and information sciences,clinical medicine
 804371,basic medicine,computer and information sciences
@@ -2729,13 +2729,13 @@ projectID,y_true,y_pred
 804933,basic medicine,basic medicine
 804981,biological sciences,biological sciences
 804994,biological sciences,biological sciences
-805038,basic medicine,basic medicine
+805038,basic medicine,clinical medicine
 805046,biological sciences,biological sciences
 805057,biological sciences,biological sciences
 805162,social geography,social geography
-805241,computer and information sciences,computer and information sciences
+805241,computer and information sciences,mathematics
 805437,environmental engineering,chemical engineering
-805498,health sciences,biological sciences
+805498,health sciences,"philosophy, ethics and religion"
 805609,health sciences,basic medicine
 805749,clinical medicine,"electrical engineering, electronic engineering, information engineering"
 806095,social geography,materials engineering
@@ -2746,7 +2746,7 @@ projectID,y_true,y_pred
 806773,materials engineering,materials engineering
 807015,mathematics,basic medicine
 807089,mechanical engineering,mechanical engineering
-807090,economics and business,mechanical engineering
+807090,economics and business,social geography
 807102,chemical sciences,environmental engineering
 807148,environmental engineering,environmental engineering
 807265,other engineering and technologies,clinical medicine
@@ -2771,7 +2771,7 @@ projectID,y_true,y_pred
 808861,civil engineering,economics and business
 809046,industrial biotechnology,chemical sciences
 809276,economics and business,economics and business
-809385,environmental engineering,computer and information sciences
+809385,environmental engineering,environmental engineering
 809943,earth and related environmental sciences,economics and business
 809994,"philosophy, ethics and religion",history and archaeology
 810057,biological sciences,biological sciences
@@ -2783,7 +2783,7 @@ projectID,y_true,y_pred
 810685,basic medicine,basic medicine
 811145,environmental engineering,environmental engineering
 811248,chemical sciences,materials engineering
-811305,physical sciences,chemical sciences
+811305,physical sciences,physical sciences
 811385,clinical medicine,clinical medicine
 811389,clinical medicine,clinical medicine
 811473,environmental engineering,environmental engineering
@@ -2819,7 +2819,7 @@ projectID,y_true,y_pred
 814035,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 814102,biological sciences,biological sciences
 814247,economics and business,economics and business
-814408,biological sciences,biological sciences
+814408,biological sciences,chemical sciences
 814439,economics and business,clinical medicine
 814496,arts,"electrical engineering, electronic engineering, information engineering"
 814572,computer and information sciences,computer and information sciences
@@ -2834,20 +2834,20 @@ projectID,y_true,y_pred
 815059,"electrical engineering, electronic engineering, information engineering","agriculture, forestry, and fisheries"
 815083,civil engineering,environmental engineering
 815284,"electrical engineering, electronic engineering, information engineering",environmental engineering
-815289,civil engineering,environmental engineering
+815289,civil engineering,civil engineering
 815319,nanotechnology,"electrical engineering, electronic engineering, information engineering"
 815357,materials engineering,materials engineering
 815379,computer and information sciences,basic medicine
 815418,biological sciences,basic medicine
 815488,chemical sciences,chemical sciences
-815493,health sciences,health sciences
+815493,health sciences,other engineering and technologies
 815657,clinical medicine,clinical medicine
 815668,biological sciences,biological sciences
-815751,economics and business,economics and business
+815751,economics and business,"electrical engineering, electronic engineering, information engineering"
 815776,clinical medicine,health sciences
 815807,"electrical engineering, electronic engineering, information engineering",economics and business
 815811,social geography,materials engineering
-815821,materials engineering,"agriculture, forestry, and fisheries"
+815821,materials engineering,materials engineering
 815914,computer and information sciences,computer and information sciences
 815991,clinical medicine,clinical medicine
 816044,"electrical engineering, electronic engineering, information engineering",computer and information sciences
@@ -2867,12 +2867,12 @@ projectID,y_true,y_pred
 817116,clinical medicine,clinical medicine
 817150,materials engineering,materials engineering
 817161,mechanical engineering,"electrical engineering, electronic engineering, information engineering"
-817235,materials engineering,"electrical engineering, electronic engineering, information engineering"
+817235,materials engineering,materials engineering
 817328,computer and information sciences,environmental engineering
 817340,computer and information sciences,computer and information sciences
 817375,"electrical engineering, electronic engineering, information engineering",computer and information sciences
-817378,political sciences,mechanical engineering
-817564,earth and related environmental sciences,history and archaeology
+817378,political sciences,sociology
+817564,earth and related environmental sciences,earth and related environmental sciences
 817626,basic medicine,basic medicine
 817661,sociology,physical sciences
 817680,economics and business,law
@@ -2902,14 +2902,14 @@ projectID,y_true,y_pred
 819454,basic medicine,basic medicine
 819526,computer and information sciences,computer and information sciences
 819650,educational sciences,computer and information sciences
-819956,medical biotechnology,medical biotechnology
-819960,sociology,biological sciences
+819956,medical biotechnology,biological sciences
+819960,sociology,sociology
 820292,basic medicine,basic medicine
 820314,"electrical engineering, electronic engineering, information engineering",physical sciences
 820352,social geography,environmental engineering
 820391,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-820393,medical engineering,"electrical engineering, electronic engineering, information engineering"
-820404,physical sciences,physical sciences
+820393,medical engineering,physical sciences
+820404,physical sciences,computer and information sciences
 820482,environmental engineering,environmental engineering
 820495,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 820567,"electrical engineering, electronic engineering, information engineering",environmental engineering
@@ -2917,8 +2917,8 @@ projectID,y_true,y_pred
 820615,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 820660,political sciences,computer and information sciences
 820701,sociology,sociology
-820787,environmental engineering,chemical sciences
-820835,social geography,mechanical engineering
+820787,environmental engineering,economics and business
+820835,social geography,social geography
 820911,environmental engineering,chemical sciences
 820971,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 821040,mechanical engineering,mechanical engineering
@@ -2928,7 +2928,7 @@ projectID,y_true,y_pred
 821336,mechanical engineering,mechanical engineering
 821352,mechanical engineering,mathematics
 821381,physical sciences,"electrical engineering, electronic engineering, information engineering"
-821488,sociology,sociology
+821488,sociology,economics and business
 821508,clinical medicine,computer and information sciences
 822070,physical sciences,physical sciences
 822123,sociology,economics and business
@@ -2957,7 +2957,7 @@ projectID,y_true,y_pred
 824007,medical biotechnology,medical biotechnology
 824022,physical sciences,environmental engineering
 824036,biological sciences,clinical medicine
-824069,civil engineering,biological sciences
+824069,civil engineering,"electrical engineering, electronic engineering, information engineering"
 824070,medical biotechnology,medical biotechnology
 824072,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
 824084,earth and related environmental sciences,earth and related environmental sciences
@@ -2975,7 +2975,7 @@ projectID,y_true,y_pred
 824939,computer and information sciences,computer and information sciences
 824946,mechanical engineering,biological sciences
 824986,chemical sciences,clinical medicine
-824994,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
+824994,"electrical engineering, electronic engineering, information engineering",biological sciences
 824996,materials engineering,materials engineering
 825014,computer and information sciences,computer and information sciences
 825033,sociology,basic medicine
@@ -2993,7 +2993,7 @@ projectID,y_true,y_pred
 825700,clinical medicine,clinical medicine
 825710,biological sciences,biological sciences
 825730,medical biotechnology,basic medicine
-825731,health sciences,basic medicine
+825731,health sciences,health sciences
 825771,clinical medicine,clinical medicine
 825922,health sciences,health sciences
 825925,basic medicine,basic medicine
@@ -3001,7 +3001,7 @@ projectID,y_true,y_pred
 826246,environmental engineering,environmental engineering
 826339,social geography,environmental engineering
 826356,health sciences,health sciences
-826588,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
+826588,"electrical engineering, electronic engineering, information engineering",physical sciences
 826614,environmental engineering,economics and business
 826655,computer and information sciences,computer and information sciences
 826761,computer and information sciences,computer and information sciences
@@ -3027,24 +3027,24 @@ projectID,y_true,y_pred
 828001,computer and information sciences,computer and information sciences
 828110,economics and business,economics and business
 828200,computer and information sciences,computer and information sciences
-828207,health sciences,other engineering and technologies
+828207,health sciences,computer and information sciences
 828376,economics and business,"electrical engineering, electronic engineering, information engineering"
 828439,political sciences,political sciences
 828826,computer and information sciences,computer and information sciences
-828835,medical biotechnology,basic medicine
+828835,medical biotechnology,animal and dairy science
 828841,computer and information sciences,computer and information sciences
 828922,clinical medicine,clinical medicine
 828966,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 829035,computer and information sciences,physical sciences
 829044,computer and information sciences,physical sciences
-829047,chemical sciences,chemical sciences
+829047,chemical sciences,environmental engineering
 829116,physical sciences,"electrical engineering, electronic engineering, information engineering"
 829161,materials engineering,materials engineering
 829284,computer and information sciences,biological sciences
 829319,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 829416,clinical medicine,basic medicine
 829941,"agriculture, forestry, and fisheries","agriculture, forestry, and fisheries"
-830017,clinical medicine,computer and information sciences
+830017,clinical medicine,clinical medicine
 830698,earth and related environmental sciences,chemical sciences
 830927,computer and information sciences,computer and information sciences
 830947,economics and business,economics and business
@@ -3061,7 +3061,7 @@ projectID,y_true,y_pred
 831716,"electrical engineering, electronic engineering, information engineering",mechanical engineering
 831809,mechanical engineering,mechanical engineering
 831833,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-831872,mechanical engineering,mechanical engineering
+831872,mechanical engineering,computer and information sciences
 831882,materials engineering,mechanical engineering
 831979,materials engineering,materials engineering
 831998,"electrical engineering, electronic engineering, information engineering",computer and information sciences
@@ -3081,19 +3081,19 @@ projectID,y_true,y_pred
 832703,physical sciences,physical sciences
 832800,law,law
 832820,basic medicine,clinical medicine
-832862,computer and information sciences,sociology
+832862,computer and information sciences,economics and business
 832994,chemical sciences,chemical sciences
 833088,political sciences,computer and information sciences
 833092,mechanical engineering,mechanical engineering
 833120,history and archaeology,computer and information sciences
-833125,civil engineering,environmental engineering
-833196,computer and information sciences,political sciences
+833125,civil engineering,civil engineering
+833196,computer and information sciences,sociology
 833214,social geography,biological sciences
 833222,"philosophy, ethics and religion","philosophy, ethics and religion"
 833223,languages and literature,computer and information sciences
 833353,sociology,earth and related environmental sciences
 833408,chemical sciences,chemical sciences
-833422,mathematics,biological sciences
+833422,mathematics,earth and related environmental sciences
 833423,mathematics,mathematics
 833481,computer and information sciences,economics and business
 833572,civil engineering,environmental engineering
@@ -3101,7 +3101,7 @@ projectID,y_true,y_pred
 833671,computer and information sciences,computer and information sciences
 833683,computer and information sciences,computer and information sciences
 833702,social geography,social geography
-833704,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
+833704,computer and information sciences,computer and information sciences
 833801,computer and information sciences,physical sciences
 833805,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 833881,"electrical engineering, electronic engineering, information engineering",computer and information sciences
@@ -3117,11 +3117,11 @@ projectID,y_true,y_pred
 834330,earth and related environmental sciences,earth and related environmental sciences
 834355,environmental engineering,environmental engineering
 834389,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-834531,medical engineering,"electrical engineering, electronic engineering, information engineering"
+834531,medical engineering,medical engineering
 834653,biological sciences,biological sciences
 834716,earth and related environmental sciences,earth and related environmental sciences
 834728,mathematics,mathematics
-834742,nanotechnology,"electrical engineering, electronic engineering, information engineering"
+834742,nanotechnology,nanotechnology
 834756,computer and information sciences,computer and information sciences
 834759,"philosophy, ethics and religion",political sciences
 834966,materials engineering,materials engineering
@@ -3129,7 +3129,7 @@ projectID,y_true,y_pred
 835087,earth and related environmental sciences,physical sciences
 835103,biological sciences,biological sciences
 835197,social geography,economics and business
-835263,languages and literature,psychology
+835263,languages and literature,languages and literature
 835284,mathematics,"electrical engineering, electronic engineering, information engineering"
 835339,physical sciences,physical sciences
 835374,"agriculture, forestry, and fisheries","agriculture, forestry, and fisheries"
@@ -3137,10 +3137,10 @@ projectID,y_true,y_pred
 835472,biological sciences,biological sciences
 835548,computer and information sciences,other engineering and technologies
 835569,computer and information sciences,political sciences
-835577,clinical medicine,health sciences
+835577,clinical medicine,economics and business
 835614,sociology,computer and information sciences
 835692,biological sciences,clinical medicine
-835736,basic medicine,chemical sciences
+835736,basic medicine,biological sciences
 835740,sociology,biological sciences
 835767,educational sciences,"electrical engineering, electronic engineering, information engineering"
 835775,chemical sciences,computer and information sciences
@@ -3171,14 +3171,14 @@ projectID,y_true,y_pred
 836886,computer and information sciences,computer and information sciences
 837028,basic medicine,basic medicine
 837120,clinical medicine,computer and information sciences
-837139,chemical sciences,mechanical engineering
+837139,chemical sciences,materials engineering
 837154,arts,"philosophy, ethics and religion"
-837172,"electrical engineering, electronic engineering, information engineering",economics and business
+837172,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 837213,computer and information sciences,computer and information sciences
 837228,biological sciences,"electrical engineering, electronic engineering, information engineering"
 837249,nanotechnology,nanotechnology
 837298,economics and business,economics and business
-837498,environmental engineering,sociology
+837498,environmental engineering,economics and business
 837501,biological sciences,basic medicine
 837626,economics and business,political sciences
 837667,clinical medicine,clinical medicine
@@ -3206,19 +3206,19 @@ projectID,y_true,y_pred
 838596,clinical medicine,basic medicine
 838621,biological sciences,basic medicine
 838675,history and archaeology,"philosophy, ethics and religion"
-838793,biological sciences,biological sciences
+838793,biological sciences,clinical medicine
 838904,earth and related environmental sciences,history and archaeology
 838937,history and archaeology,sociology
 839004,physical sciences,physical sciences
 839036,basic medicine,basic medicine
-839062,earth and related environmental sciences,physical sciences
+839062,earth and related environmental sciences,computer and information sciences
 839191,sociology,sociology
 839315,health sciences,physical sciences
 839363,biological sciences,biological sciences
 839376,physical sciences,chemical sciences
 839412,mathematics,mathematics
 839474,history and archaeology,sociology
-839535,biological sciences,biological sciences
+839535,biological sciences,basic medicine
 839611,law,psychology
 839639,economics and business,economics and business
 839641,physical sciences,physical sciences
@@ -3245,17 +3245,17 @@ projectID,y_true,y_pred
 840675,earth and related environmental sciences,earth and related environmental sciences
 840797,mathematics,mathematics
 840804,chemical sciences,biological sciences
-840842,languages and literature,psychology
+840842,languages and literature,languages and literature
 840913,languages and literature,history and archaeology
 840917,political sciences,political sciences
 840984,basic medicine,basic medicine
-841096,history and archaeology,political sciences
+841096,history and archaeology,sociology
 841265,environmental engineering,environmental engineering
 841315,biological sciences,"electrical engineering, electronic engineering, information engineering"
 841317,"electrical engineering, electronic engineering, information engineering",chemical sciences
 841355,sociology,sociology
 841379,biological sciences,clinical medicine
-841419,biological sciences,biological sciences
+841419,biological sciences,clinical medicine
 841454,"electrical engineering, electronic engineering, information engineering",physical sciences
 841482,sociology,biological sciences
 841489,sociology,sociology
@@ -3264,8 +3264,8 @@ projectID,y_true,y_pred
 841603,political sciences,political sciences
 841797,chemical engineering,chemical sciences
 841865,basic medicine,basic medicine
-841882,chemical sciences,biological sciences
-841975,other engineering and technologies,clinical medicine
+841882,chemical sciences,"agriculture, forestry, and fisheries"
+841975,other engineering and technologies,basic medicine
 842043,chemical sciences,chemical sciences
 842066,computer and information sciences,computer and information sciences
 842125,languages and literature,languages and literature
@@ -3279,11 +3279,11 @@ projectID,y_true,y_pred
 842577,biological sciences,history and archaeology
 842676,physical sciences,materials engineering
 842694,nanotechnology,physical sciences
-842812,health sciences,political sciences
+842812,health sciences,health sciences
 842860,computer and information sciences,biological sciences
 842993,health sciences,biological sciences
 843014,clinical medicine,clinical medicine
-843044,clinical medicine,clinical medicine
+843044,clinical medicine,physical sciences
 843144,clinical medicine,clinical medicine
 843166,medical biotechnology,basic medicine
 843303,physical sciences,physical sciences
@@ -3310,7 +3310,7 @@ projectID,y_true,y_pred
 844145,chemical sciences,chemical sciences
 844167,health sciences,political sciences
 844184,law,economics and business
-844290,computer and information sciences,computer and information sciences
+844290,computer and information sciences,medical engineering
 844364,physical sciences,physical sciences
 844398,biological sciences,biological sciences
 844423,other engineering and technologies,computer and information sciences
@@ -3327,11 +3327,11 @@ projectID,y_true,y_pred
 845185,chemical engineering,physical sciences
 845320,computer and information sciences,computer and information sciences
 845336,basic medicine,basic medicine
-845349,basic medicine,basic medicine
+845349,basic medicine,biological sciences
 845374,"philosophy, ethics and religion",languages and literature
 845495,biological sciences,biological sciences
 845631,mathematics,basic medicine
-845658,biological sciences,biological sciences
+845658,biological sciences,basic medicine
 845674,veterinary sciences,biological sciences
 845756,clinical medicine,mechanical engineering
 845783,educational sciences,economics and business
@@ -3373,7 +3373,7 @@ projectID,y_true,y_pred
 849841,environmental engineering,environmental engineering
 850054,civil engineering,civil engineering
 850339,environmental engineering,environmental engineering
-850424,basic medicine,basic medicine
+850424,basic medicine,biological sciences
 850488,biological sciences,clinical medicine
 850530,physical sciences,physical sciences
 850638,biological sciences,basic medicine
@@ -3382,7 +3382,7 @@ projectID,y_true,y_pred
 850852,biological sciences,biological sciences
 850861,clinical medicine,computer and information sciences
 850891,computer and information sciences,sociology
-850936,clinical medicine,basic medicine
+850936,clinical medicine,clinical medicine
 850974,biological sciences,basic medicine
 850975,languages and literature,languages and literature
 850979,computer and information sciences,computer and information sciences
@@ -3393,7 +3393,7 @@ projectID,y_true,y_pred
 851173,biological sciences,biological sciences
 851241,medical biotechnology,medical biotechnology
 851255,social geography,social geography
-851288,medical biotechnology,biological sciences
+851288,medical biotechnology,mathematics
 851356,physical sciences,basic medicine
 851411,history and archaeology,history and archaeology
 851441,chemical sciences,chemical sciences
@@ -3412,7 +3412,7 @@ projectID,y_true,y_pred
 852048,earth and related environmental sciences,biological sciences
 852069,social geography,social geography
 852097,physical sciences,physical sciences
-852136,biological sciences,basic medicine
+852136,biological sciences,biological sciences
 852178,medical biotechnology,medical biotechnology
 852236,physical sciences,physical sciences
 852317,psychology,psychology
@@ -3430,7 +3430,7 @@ projectID,y_true,y_pred
 853005,physical sciences,biological sciences
 853057,basic medicine,basic medicine
 853133,chemical sciences,social geography
-853179,biological sciences,biological sciences
+853179,biological sciences,basic medicine
 853291,physical sciences,physical sciences
 853323,biological sciences,biological sciences
 853356,sociology,sociology
@@ -3445,27 +3445,27 @@ projectID,y_true,y_pred
 853736,biological sciences,basic medicine
 853765,economics and business,animal and dairy science
 853806,computer and information sciences,mechanical engineering
-853886,sociology,basic medicine
-853932,basic medicine,basic medicine
+853886,sociology,medical biotechnology
+853932,basic medicine,clinical medicine
 853981,clinical medicine,basic medicine
 854113,physical sciences,"electrical engineering, electronic engineering, information engineering"
 854343,"agriculture, forestry, and fisheries","agriculture, forestry, and fisheries"
 854590,"agriculture, forestry, and fisheries",biological sciences
-854596,mathematics,materials engineering
+854596,mathematics,economics and business
 854946,sociology,computer and information sciences
 855170,environmental engineering,environmental engineering
 855257,"electrical engineering, electronic engineering, information engineering",environmental engineering
-855274,sociology,"electrical engineering, electronic engineering, information engineering"
-855443,physical sciences,earth and related environmental sciences
+855274,sociology,economics and business
+855443,physical sciences,mechanical engineering
 855463,medical biotechnology,medical biotechnology
 855554,"electrical engineering, electronic engineering, information engineering",social geography
-855607,health sciences,social geography
+855607,health sciences,"electrical engineering, electronic engineering, information engineering"
 855610,environmental engineering,physical sciences
 855779,earth and related environmental sciences,computer and information sciences
 855915,mechanical engineering,physical sciences
 856075,computer and information sciences,computer and information sciences
 856130,animal and dairy science,animal and dairy science
-856225,materials engineering,economics and business
+856225,materials engineering,"electrical engineering, electronic engineering, information engineering"
 856446,chemical sciences,chemical sciences
 856478,sociology,sociology
 856529,basic medicine,clinical medicine
@@ -3473,7 +3473,7 @@ projectID,y_true,y_pred
 856777,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 856967,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 856998,computer and information sciences,computer and information sciences
-857088,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
+857088,computer and information sciences,economics and business
 857202,computer and information sciences,biological sciences
 857223,computer and information sciences,computer and information sciences
 857251,biological sciences,biological sciences
@@ -3486,12 +3486,12 @@ projectID,y_true,y_pred
 857636,political sciences,economics and business
 857645,sociology,sociology
 857768,environmental engineering,environmental engineering
-857806,agricultural biotechnology,environmental engineering
+857806,agricultural biotechnology,economics and business
 857839,environmental engineering,social geography
 857840,environmental engineering,environmental engineering
 857851,environmental engineering,economics and business
 858064,environmental engineering,environmental engineering
-858092,earth and related environmental sciences,computer and information sciences
+858092,earth and related environmental sciences,"electrical engineering, electronic engineering, information engineering"
 858132,biological sciences,economics and business
 858149,medical engineering,clinical medicine
 858617,environmental engineering,civil engineering
@@ -3506,7 +3506,7 @@ projectID,y_true,y_pred
 859881,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 859957,materials engineering,environmental engineering
 859962,biological sciences,clinical medicine
-860101,psychology,environmental engineering
+860101,psychology,physical sciences
 860124,mathematics,mathematics
 860239,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 860246,mechanical engineering,physical sciences
@@ -3520,7 +3520,7 @@ projectID,y_true,y_pred
 860775,environmental engineering,physical sciences
 860881,physical sciences,physical sciences
 860960,economics and business,biological sciences
-861034,political sciences,political sciences
+861034,political sciences,economics and business
 861079,mathematics,environmental engineering
 861091,sociology,sociology
 861151,physical sciences,environmental engineering
@@ -3547,15 +3547,15 @@ projectID,y_true,y_pred
 862442,nanotechnology,mechanical engineering
 862506,clinical medicine,clinical medicine
 862545,basic medicine,clinical medicine
-862551,clinical medicine,clinical medicine
+862551,clinical medicine,health sciences
 862568,animal and dairy science,economics and business
-862716,environmental engineering,political sciences
+862716,environmental engineering,environmental engineering
 862848,animal and dairy science,animal and dairy science
 862900,economics and business,earth and related environmental sciences
 862973,"electrical engineering, electronic engineering, information engineering",environmental engineering
 863098,computer and information sciences,physical sciences
 863102,basic medicine,basic medicine
-863155,physical sciences,computer and information sciences
+863155,physical sciences,physical sciences
 863203,biological sciences,physical sciences
 863322,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 863357,computer and information sciences,computer and information sciences
@@ -3569,7 +3569,7 @@ projectID,y_true,y_pred
 864164,medical engineering,basic medicine
 864180,basic medicine,biological sciences
 864189,computer and information sciences,sociology
-864290,physical sciences,mechanical engineering
+864290,physical sciences,mathematics
 864309,history and archaeology,"philosophy, ethics and religion"
 864319,environmental engineering,computer and information sciences
 864337,environmental engineering,computer and information sciences
@@ -3584,11 +3584,11 @@ projectID,y_true,y_pred
 864819,mechanical engineering,mathematics
 864850,earth and related environmental sciences,chemical sciences
 864877,physical sciences,physical sciences
-865089,"electrical engineering, electronic engineering, information engineering",mechanical engineering
+865089,"electrical engineering, electronic engineering, information engineering",environmental engineering
 865094,medical biotechnology,biological sciences
 865162,biological sciences,biological sciences
 865227,economics and business,economics and business
-865322,health sciences,economics and business
+865322,health sciences,clinical medicine
 865380,clinical medicine,clinical medicine
 865430,sociology,economics and business
 865437,medical engineering,physical sciences
@@ -3604,7 +3604,7 @@ projectID,y_true,y_pred
 866236,physical sciences,physical sciences
 866338,chemical sciences,clinical medicine
 866340,computer and information sciences,computer and information sciences
-866355,basic medicine,computer and information sciences
+866355,basic medicine,mathematics
 866411,medical biotechnology,computer and information sciences
 866530,biological sciences,biological sciences
 866681,sociology,"electrical engineering, electronic engineering, information engineering"
@@ -3618,7 +3618,7 @@ projectID,y_true,y_pred
 867461,health sciences,basic medicine
 867482,social geography,social geography
 867493,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
-867556,basic medicine,sociology
+867556,basic medicine,economics and business
 867637,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 867659,basic medicine,clinical medicine
 867690,nanotechnology,social geography
@@ -3647,7 +3647,7 @@ projectID,y_true,y_pred
 868967,environmental engineering,computer and information sciences
 868978,environmental engineering,biological sciences
 869055,materials engineering,physical sciences
-869274,environmental engineering,environmental engineering
+869274,environmental engineering,computer and information sciences
 869301,other engineering and technologies,other engineering and technologies
 869429,economics and business,economics and business
 869448,biological sciences,biological sciences
@@ -3662,7 +3662,7 @@ projectID,y_true,y_pred
 870092,mechanical engineering,economics and business
 870142,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 870337,earth and related environmental sciences,earth and related environmental sciences
-870344,computer and information sciences,computer and information sciences
+870344,computer and information sciences,earth and related environmental sciences
 870378,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
 870405,social geography,social geography
 870421,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
@@ -3676,16 +3676,16 @@ projectID,y_true,y_pred
 870772,political sciences,political sciences
 870827,political sciences,biological sciences
 871042,computer and information sciences,computer and information sciences
-871121,earth and related environmental sciences,"electrical engineering, electronic engineering, information engineering"
+871121,earth and related environmental sciences,physical sciences
 871126,biological sciences,sociology
 871128,biological sciences,biological sciences
 871212,clinical medicine,clinical medicine
-871336,medical engineering,computer and information sciences
+871336,medical engineering,physical sciences
 871403,computer and information sciences,computer and information sciences
 871449,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 871533,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 871542,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-871650,chemical sciences,chemical sciences
+871650,chemical sciences,basic medicine
 871741,"electrical engineering, electronic engineering, information engineering",materials engineering
 871763,computer and information sciences,clinical medicine
 871875,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
@@ -3701,10 +3701,10 @@ projectID,y_true,y_pred
 873087,"electrical engineering, electronic engineering, information engineering",sociology
 873089,physical sciences,physical sciences
 873261,civil engineering,civil engineering
-873460,animal and dairy science,basic medicine
+873460,animal and dairy science,chemical sciences
 874079,civil engineering,computer and information sciences
-874082,psychology,computer and information sciences
-874146,medical biotechnology,medical biotechnology
+874082,psychology,health sciences
+874146,medical biotechnology,clinical medicine
 874184,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
 874313,computer and information sciences,computer and information sciences
 874454,educational sciences,educational sciences
@@ -3723,16 +3723,16 @@ projectID,y_true,y_pred
 875524,chemical sciences,chemical sciences
 875530,social geography,social geography
 875533,social geography,social geography
-875555,medical biotechnology,medical biotechnology
+875555,medical biotechnology,basic medicine
 875604,basic medicine,medical biotechnology
 875610,clinical medicine,clinical medicine
 875637,chemical sciences,chemical sciences
 875671,computer and information sciences,computer and information sciences
-875905,social geography,"electrical engineering, electronic engineering, information engineering"
+875905,social geography,physical sciences
 875946,"electrical engineering, electronic engineering, information engineering",sociology
 875981,civil engineering,civil engineering
 876000,basic medicine,clinical medicine
-876086,chemical sciences,biological sciences
+876086,chemical sciences,materials engineering
 876192,political sciences,arts
 876252,"agriculture, forestry, and fisheries",other engineering and technologies
 876280,computer and information sciences,computer and information sciences
@@ -3748,14 +3748,14 @@ projectID,y_true,y_pred
 877027,educational sciences,computer and information sciences
 877065,clinical medicine,clinical medicine
 877280,chemical sciences,chemical sciences
-877334,"agriculture, forestry, and fisheries",economics and business
+877334,"agriculture, forestry, and fisheries","electrical engineering, electronic engineering, information engineering"
 877373,clinical medicine,clinical medicine
 877422,biological sciences,environmental engineering
 877430,clinical medicine,biological sciences
 877532,psychology,environmental engineering
 877557,sociology,economics and business
 877649,environmental engineering,economics and business
-877651,medical biotechnology,basic medicine
+877651,medical biotechnology,"electrical engineering, electronic engineering, information engineering"
 877730,"agriculture, forestry, and fisheries",chemical sciences
 877811,social geography,social geography
 877973,mechanical engineering,mechanical engineering
@@ -3786,8 +3786,8 @@ projectID,y_true,y_pred
 880002,economics and business,economics and business
 880032,environmental engineering,environmental engineering
 880603,clinical medicine,clinical medicine
-880726,mechanical engineering,mechanical engineering
-880793,materials engineering,chemical sciences
+880726,mechanical engineering,economics and business
+880793,materials engineering,materials engineering
 880886,earth and related environmental sciences,earth and related environmental sciences
 881273,physical sciences,physical sciences
 881444,chemical sciences,environmental engineering
@@ -3798,7 +3798,7 @@ projectID,y_true,y_pred
 882247,clinical medicine,clinical medicine
 882300,mechanical engineering,mechanical engineering
 882314,economics and business,economics and business
-882365,clinical medicine,clinical medicine
+882365,clinical medicine,basic medicine
 882520,materials engineering,materials engineering
 882556,languages and literature,languages and literature
 882601,sociology,political sciences
@@ -3821,7 +3821,7 @@ projectID,y_true,y_pred
 883614,economics and business,"electrical engineering, electronic engineering, information engineering"
 883670,civil engineering,computer and information sciences
 883701,chemical sciences,sociology
-883728,computer and information sciences,computer and information sciences
+883728,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
 883740,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 883742,biological sciences,biological sciences
 883766,biological sciences,basic medicine
@@ -3831,7 +3831,7 @@ projectID,y_true,y_pred
 884111,industrial biotechnology,chemical sciences
 884114,chemical sciences,chemical sciences
 884133,physical sciences,economics and business
-884161,political sciences,computer and information sciences
+884161,political sciences,environmental engineering
 884217,physical sciences,physical sciences
 884226,"electrical engineering, electronic engineering, information engineering",chemical sciences
 884229,environmental engineering,environmental engineering
@@ -3844,7 +3844,7 @@ projectID,y_true,y_pred
 884650,earth and related environmental sciences,biological sciences
 884699,clinical medicine,clinical medicine
 884719,physical sciences,physical sciences
-884916,environmental engineering,environmental engineering
+884916,environmental engineering,materials engineering
 884928,materials engineering,physical sciences
 885214,clinical medicine,clinical medicine
 885222,"philosophy, ethics and religion","philosophy, ethics and religion"
@@ -3874,7 +3874,7 @@ projectID,y_true,y_pred
 886446,environmental engineering,"electrical engineering, electronic engineering, information engineering"
 886474,biological sciences,biological sciences
 886483,biological sciences,environmental engineering
-886540,physical sciences,mathematics
+886540,physical sciences,physical sciences
 886567,materials engineering,chemical sciences
 886664,chemical sciences,environmental engineering
 886718,mechanical engineering,mechanical engineering
@@ -3883,7 +3883,7 @@ projectID,y_true,y_pred
 887010,computer and information sciences,mechanical engineering
 887104,materials engineering,materials engineering
 887106,environmental engineering,social geography
-887227,chemical sciences,biological sciences
+887227,chemical sciences,industrial biotechnology
 887268,nanotechnology,sociology
 887367,physical sciences,nanotechnology
 887412,basic medicine,biological sciences
@@ -3907,7 +3907,7 @@ projectID,y_true,y_pred
 888798,languages and literature,physical sciences
 888900,computer and information sciences,computer and information sciences
 888926,economics and business,computer and information sciences
-889075,environmental engineering,environmental engineering
+889075,environmental engineering,chemical sciences
 889126,"agriculture, forestry, and fisheries","agriculture, forestry, and fisheries"
 889190,environmental engineering,environmental engineering
 889279,sociology,sociology
@@ -3919,12 +3919,12 @@ projectID,y_true,y_pred
 889817,chemical sciences,chemical sciences
 890018,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 890169,computer and information sciences,basic medicine
-890254,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
+890254,computer and information sciences,computer and information sciences
 890257,sociology,biological sciences
 890296,basic medicine,basic medicine
-890316,computer and information sciences,psychology
+890316,computer and information sciences,biological sciences
 890376,mathematics,mathematics
-890457,clinical medicine,clinical medicine
+890457,clinical medicine,biological sciences
 890479,biological sciences,physical sciences
 890493,psychology,economics and business
 890599,psychology,psychology
@@ -3939,19 +3939,19 @@ projectID,y_true,y_pred
 890975,arts,arts
 891025,political sciences,political sciences
 891068,materials engineering,biological sciences
-891090,biological sciences,earth and related environmental sciences
+891090,biological sciences,biological sciences
 891144,biological sciences,biological sciences
 891186,physical sciences,chemical sciences
 891217,materials engineering,materials engineering
 891230,earth and related environmental sciences,earth and related environmental sciences
 891347,sociology,computer and information sciences
-891382,sociology,clinical medicine
+891382,sociology,health sciences
 891477,biological sciences,biological sciences
 891493,languages and literature,languages and literature
 891686,physical sciences,environmental engineering
 891710,chemical sciences,physical sciences
 891721,clinical medicine,biological sciences
-891737,computer and information sciences,earth and related environmental sciences
+891737,computer and information sciences,history and archaeology
 891776,sociology,sociology
 891959,"electrical engineering, electronic engineering, information engineering",biological sciences
 892048,"agriculture, forestry, and fisheries","agriculture, forestry, and fisheries"
@@ -3977,7 +3977,7 @@ projectID,y_true,y_pred
 892889,earth and related environmental sciences,biological sciences
 892933,physical sciences,physical sciences
 892951,"philosophy, ethics and religion",political sciences
-893027,economics and business,political sciences
+893027,economics and business,economics and business
 893032,economics and business,sociology
 893079,computer and information sciences,computer and information sciences
 893106,arts,arts
@@ -3999,25 +3999,25 @@ projectID,y_true,y_pred
 894071,sociology,sociology
 894088,chemical engineering,environmental engineering
 894115,chemical sciences,physical sciences
-894207,basic medicine,basic medicine
+894207,basic medicine,clinical medicine
 894303,political sciences,sociology
 894378,"agriculture, forestry, and fisheries",sociology
 894395,earth and related environmental sciences,physical sciences
 894400,political sciences,political sciences
 894508,chemical sciences,physical sciences
-894515,economics and business,earth and related environmental sciences
+894515,economics and business,"agriculture, forestry, and fisheries"
 894547,sociology,sociology
-894593,social geography,"electrical engineering, electronic engineering, information engineering"
+894593,social geography,social geography
 894596,basic medicine,medical biotechnology
 894645,biological sciences,biological sciences
 894679,physical sciences,physical sciences
 894750,social geography,social geography
 894805,law,computer and information sciences
-894971,economics and business,political sciences
+894971,economics and business,sociology
 895029,mathematics,mathematics
 895134,medical biotechnology,medical biotechnology
 895144,chemical sciences,basic medicine
-895158,mathematics,earth and related environmental sciences
+895158,mathematics,computer and information sciences
 895164,biological sciences,biological sciences
 895247,earth and related environmental sciences,earth and related environmental sciences
 895286,computer and information sciences,computer and information sciences
@@ -4026,9 +4026,9 @@ projectID,y_true,y_pred
 895380,medical biotechnology,medical biotechnology
 895384,arts,sociology
 895432,social geography,social geography
-895525,physical sciences,computer and information sciences
+895525,physical sciences,physical sciences
 895685,psychology,economics and business
-895790,biological sciences,clinical medicine
+895790,biological sciences,biological sciences
 895792,biological sciences,basic medicine
 895794,history and archaeology,political sciences
 895808,clinical medicine,medical biotechnology
@@ -4048,12 +4048,12 @@ projectID,y_true,y_pred
 896290,"agriculture, forestry, and fisheries","agriculture, forestry, and fisheries"
 896320,social geography,biological sciences
 896390,nanotechnology,physical sciences
-896438,"agriculture, forestry, and fisheries",earth and related environmental sciences
+896438,"agriculture, forestry, and fisheries",computer and information sciences
 896536,political sciences,political sciences
 896610,basic medicine,biological sciences
 896637,physical sciences,chemical sciences
 896642,materials engineering,environmental engineering
-896761,earth and related environmental sciences,mathematics
+896761,earth and related environmental sciences,sociology
 896821,computer and information sciences,sociology
 896824,materials engineering,materials engineering
 896846,chemical sciences,chemical sciences
@@ -4065,11 +4065,11 @@ projectID,y_true,y_pred
 897014,chemical sciences,environmental engineering
 897137,biological sciences,biological sciences
 897283,biological sciences,biological sciences
-897297,"philosophy, ethics and religion",history and archaeology
+897297,"philosophy, ethics and religion",sociology
 897344,basic medicine,basic medicine
 897407,physical sciences,physical sciences
 897408,materials engineering,basic medicine
-897414,biological sciences,chemical sciences
+897414,biological sciences,physical sciences
 897496,social geography,social geography
 897584,basic medicine,basic medicine
 897761,political sciences,political sciences
@@ -4084,7 +4084,7 @@ projectID,y_true,y_pred
 898507,economics and business,sociology
 898549,medical biotechnology,basic medicine
 898594,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-898732,"electrical engineering, electronic engineering, information engineering",physical sciences
+898732,"electrical engineering, electronic engineering, information engineering",biological sciences
 898737,biological sciences,biological sciences
 898843,chemical sciences,chemical sciences
 899066,environmental engineering,chemical sciences
@@ -4101,20 +4101,20 @@ projectID,y_true,y_pred
 899880,economics and business,computer and information sciences
 899906,basic medicine,basic medicine
 899928,biological sciences,biological sciences
-900012,civil engineering,sociology
+900012,civil engineering,physical sciences
 900025,medical engineering,economics and business
 945011,basic medicine,basic medicine
 945098,other engineering and technologies,environmental engineering
 945238,sociology,sociology
 945273,other engineering and technologies,computer and information sciences
 945307,biological sciences,computer and information sciences
-945335,other engineering and technologies,"electrical engineering, electronic engineering, information engineering"
+945335,other engineering and technologies,environmental engineering
 945385,biological sciences,basic medicine
 945408,educational sciences,sociology
 945530,computer and information sciences,biological sciences
 945549,mechanical engineering,mechanical engineering
 945773,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-945993,chemical sciences,chemical sciences
+945993,chemical sciences,basic medicine
 946039,biological sciences,biological sciences
 946174,basic medicine,biological sciences
 946192,clinical medicine,clinical medicine
@@ -4162,7 +4162,7 @@ projectID,y_true,y_pred
 949811,physical sciences,physical sciences
 949830,basic medicine,basic medicine
 949841,clinical medicine,basic medicine
-949852,earth and related environmental sciences,earth and related environmental sciences
+949852,earth and related environmental sciences,chemical sciences
 949914,biological sciences,physical sciences
 950013,chemical sciences,computer and information sciences
 950219,"electrical engineering, electronic engineering, information engineering",clinical medicine
@@ -4171,7 +4171,7 @@ projectID,y_true,y_pred
 950635,psychology,psychology
 950692,physical sciences,physical sciences
 950872,languages and literature,economics and business
-951275,basic medicine,physical sciences
+951275,basic medicine,biological sciences
 951319,social geography,computer and information sciences
 951330,medical biotechnology,biological sciences
 951475,basic medicine,basic medicine
@@ -4183,10 +4183,10 @@ projectID,y_true,y_pred
 951821,computer and information sciences,computer and information sciences
 951852,physical sciences,"electrical engineering, electronic engineering, information engineering"
 951880,environmental engineering,environmental engineering
-951900,computer and information sciences,computer and information sciences
+951900,computer and information sciences,political sciences
 951902,chemical sciences,chemical sciences
 951933,"electrical engineering, electronic engineering, information engineering",clinical medicine
-951963,earth and related environmental sciences,earth and related environmental sciences
+951963,earth and related environmental sciences,political sciences
 951975,biological sciences,biological sciences
 951989,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 952002,computer and information sciences,computer and information sciences
@@ -4205,20 +4205,20 @@ projectID,y_true,y_pred
 952480,chemical sciences,physical sciences
 952520,basic medicine,basic medicine
 952541,biological sciences,biological sciences
-952594,other engineering and technologies,materials engineering
+952594,other engineering and technologies,other engineering and technologies
 952622,"electrical engineering, electronic engineering, information engineering",computer and information sciences
-952781,health sciences,political sciences
+952781,health sciences,biological sciences
 952792,physical sciences,physical sciences
 952851,environmental engineering,environmental engineering
 952936,environmental engineering,economics and business
 952953,environmental engineering,environmental engineering
-952972,social geography,economics and business
+952972,social geography,environmental engineering
 952982,materials engineering,materials engineering
 953040,environmental engineering,environmental engineering
 953326,sociology,economics and business
 953327,clinical medicine,clinical medicine
 953348,computer and information sciences,computer and information sciences
-953360,health sciences,physical sciences
+953360,health sciences,chemical sciences
 953378,languages and literature,languages and literature
 953418,basic medicine,basic medicine
 953426,social geography,social geography
@@ -4226,10 +4226,10 @@ projectID,y_true,y_pred
 953636,"agriculture, forestry, and fisheries",environmental engineering
 954418,other engineering and technologies,basic medicine
 954604,clinical medicine,clinical medicine
-954732,physical sciences,physical sciences
+954732,physical sciences,basic medicine
 954798,clinical medicine,"electrical engineering, electronic engineering, information engineering"
 954920,physical sciences,physical sciences
-955269,civil engineering,"electrical engineering, electronic engineering, information engineering"
+955269,civil engineering,environmental engineering
 955273,computer and information sciences,social geography
 955321,basic medicine,biological sciences
 955356,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
@@ -4240,17 +4240,17 @@ projectID,y_true,y_pred
 955529,environmental engineering,environmental engineering
 955575,medical biotechnology,medical biotechnology
 955606,computer and information sciences,computer and information sciences
-955643,"electrical engineering, electronic engineering, information engineering",chemical sciences
+955643,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 955648,computer and information sciences,computer and information sciences
 955681,mechanical engineering,computer and information sciences
 955701,mathematics,mathematics
 955811,"electrical engineering, electronic engineering, information engineering",computer and information sciences
-955956,clinical medicine,health sciences
+955956,clinical medicine,medical engineering
 956030,social geography,social geography
 956107,earth and related environmental sciences,earth and related environmental sciences
 956190,medical biotechnology,clinical medicine
 956325,industrial biotechnology,biological sciences
-956394,computer and information sciences,computer and information sciences
+956394,computer and information sciences,basic medicine
 956439,chemical sciences,chemical sciences
 956477,biological sciences,clinical medicine
 956481,biological sciences,biological sciences
@@ -4265,14 +4265,14 @@ projectID,y_true,y_pred
 957110,computer and information sciences,computer and information sciences
 957138,environmental engineering,environmental engineering
 957161,biological sciences,computer and information sciences
-957202,environmental engineering,materials engineering
+957202,environmental engineering,environmental engineering
 957204,computer and information sciences,sociology
 957242,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-957273,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
+957273,"electrical engineering, electronic engineering, information engineering",environmental engineering
 957406,computer and information sciences,computer and information sciences
-957512,medical biotechnology,basic medicine
+957512,medical biotechnology,clinical medicine
 957532,clinical medicine,clinical medicine
-957545,physical sciences,physical sciences
+957545,physical sciences,materials engineering
 957581,medical biotechnology,basic medicine
 957669,environmental engineering,environmental engineering
 957755,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
@@ -4285,21 +4285,21 @@ projectID,y_true,y_pred
 958472,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 958491,materials engineering,materials engineering
 958827,computer and information sciences,computer and information sciences
-959200,law,political sciences
+959200,law,sociology
 959211,materials engineering,materials engineering
 959379,health sciences,computer and information sciences
 959546,chemical sciences,clinical medicine
 959646,economics and business,economics and business
 960129,"electrical engineering, electronic engineering, information engineering",clinical medicine
-960509,computer and information sciences,health sciences
+960509,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
 960719,computer and information sciences,computer and information sciences
 960828,clinical medicine,clinical medicine
 961127,clinical medicine,health sciences
-963845,computer and information sciences,health sciences
+963845,computer and information sciences,biological sciences
 963862,clinical medicine,clinical medicine
 963893,economics and business,"electrical engineering, electronic engineering, information engineering"
 963912,chemical sciences,social geography
-963913,civil engineering,civil engineering
+963913,civil engineering,environmental engineering
 963937,clinical medicine,"electrical engineering, electronic engineering, information engineering"
 964049,clinical medicine,clinical medicine
 964191,physical sciences,chemical sciences
@@ -4310,14 +4310,14 @@ projectID,y_true,y_pred
 964430,chemical sciences,chemical sciences
 964492,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 964505,computer and information sciences,computer and information sciences
-964590,health sciences,health sciences
+964590,health sciences,computer and information sciences
 964766,health sciences,basic medicine
-964770,materials engineering,"electrical engineering, electronic engineering, information engineering"
+964770,materials engineering,physical sciences
 964874,basic medicine,clinical medicine
-964931,mathematics,"electrical engineering, electronic engineering, information engineering"
+964931,mathematics,mathematics
 964998,chemical sciences,basic medicine
 965046,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
-965173,basic medicine,basic medicine
+965173,basic medicine,chemical sciences
 965221,clinical medicine,clinical medicine
 965246,computer and information sciences,computer and information sciences
 965280,basic medicine,political sciences
@@ -4328,14 +4328,14 @@ projectID,y_true,y_pred
 966625,clinical medicine,clinical medicine
 966674,clinical medicine,materials engineering
 966696,computer and information sciences,computer and information sciences
-966785,computer and information sciences,health sciences
-966826,health sciences,basic medicine
+966785,computer and information sciences,computer and information sciences
+966826,health sciences,biological sciences
 967555,economics and business,economics and business
 968565,health sciences,computer and information sciences
 968850,chemical sciences,basic medicine
 969116,physical sciences,physical sciences
 971007,physical sciences,physical sciences
-971149,physical sciences,environmental engineering
+971149,physical sciences,materials engineering
 101000236,biological sciences,biological sciences
 101000309,biological sciences,biological sciences
 101000318,economics and business,economics and business
@@ -4360,7 +4360,7 @@ projectID,y_true,y_pred
 101001295,biological sciences,biological sciences
 101001331,mathematics,"electrical engineering, electronic engineering, information engineering"
 101001470,biological sciences,basic medicine
-101001499,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
+101001499,"electrical engineering, electronic engineering, information engineering",computer and information sciences
 101001637,biological sciences,biological sciences
 101001638,"electrical engineering, electronic engineering, information engineering",chemical sciences
 101001678,other engineering and technologies,basic medicine
@@ -4373,8 +4373,8 @@ projectID,y_true,y_pred
 101002086,arts,arts
 101002115,political sciences,political sciences
 101002188,physical sciences,physical sciences
-101002280,medical biotechnology,chemical sciences
-101002330,history and archaeology,political sciences
+101002280,medical biotechnology,biological sciences
+101002330,history and archaeology,history and archaeology
 101002463,computer and information sciences,physical sciences
 101002561,industrial biotechnology,chemical sciences
 101002563,earth and related environmental sciences,earth and related environmental sciences
@@ -4383,7 +4383,7 @@ projectID,y_true,y_pred
 101002644,"electrical engineering, electronic engineering, information engineering",biological sciences
 101002649,physical sciences,chemical sciences
 101002690,physical sciences,physical sciences
-101002696,sociology,sociology
+101002696,sociology,history and archaeology
 101002812,chemical sciences,chemical sciences
 101002870,biological sciences,biological sciences
 101002885,biological sciences,biological sciences
@@ -4400,8 +4400,8 @@ projectID,y_true,y_pred
 101003394,biological sciences,physical sciences
 101003396,chemical sciences,basic medicine
 101003397,computer and information sciences,computer and information sciences
-101003411,computer and information sciences,chemical sciences
-101003441,basic medicine,health sciences
+101003411,computer and information sciences,environmental engineering
+101003441,basic medicine,economics and business
 101003442,physical sciences,physical sciences
 101003469,computer and information sciences,earth and related environmental sciences
 101003470,environmental engineering,earth and related environmental sciences
@@ -4411,10 +4411,10 @@ projectID,y_true,y_pred
 101003688,health sciences,health sciences
 101003805,earth and related environmental sciences,earth and related environmental sciences
 101003815,economics and business,environmental engineering
-101003864,political sciences,"agriculture, forestry, and fisheries"
+101003864,political sciences,environmental engineering
 101003876,computer and information sciences,earth and related environmental sciences
 101003880,economics and business,economics and business
-101003881,economics and business,political sciences
+101003881,economics and business,economics and business
 101003884,economics and business,economics and business
 101003893,"agriculture, forestry, and fisheries",materials engineering
 101004052,environmental engineering,physical sciences
@@ -4425,11 +4425,11 @@ projectID,y_true,y_pred
 101004275,social geography,social geography
 101004318,environmental engineering,"agriculture, forestry, and fisheries"
 101004469,computer and information sciences,computer and information sciences
-101004480,political sciences,political sciences
+101004480,political sciences,economics and business
 101004545,biological sciences,biological sciences
 101004635,political sciences,political sciences
 101005026,basic medicine,health sciences
-101005144,biological sciences,health sciences
+101005144,biological sciences,basic medicine
 101006275,sociology,economics and business
 101006279,biological sciences,biological sciences
 101006364,social geography,social geography
@@ -4438,11 +4438,11 @@ projectID,y_true,y_pred
 101006544,economics and business,economics and business
 101006656,environmental engineering,environmental engineering
 101006696,social geography,social geography
-101006717,chemical engineering,earth and related environmental sciences
-101006771,"electrical engineering, electronic engineering, information engineering",mechanical engineering
-101006828,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
+101006717,chemical engineering,social geography
+101006771,"electrical engineering, electronic engineering, information engineering",computer and information sciences
+101006828,"electrical engineering, electronic engineering, information engineering",sociology
 101006841,"electrical engineering, electronic engineering, information engineering",mechanical engineering
-101006873,environmental biotechnology,biological sciences
+101006873,environmental biotechnology,"electrical engineering, electronic engineering, information engineering"
 101006912,environmental biotechnology,environmental engineering
 101006923,social geography,social geography
 101007084,environmental engineering,environmental engineering
@@ -4462,12 +4462,12 @@ projectID,y_true,y_pred
 101007715,environmental engineering,mechanical engineering
 101007804,physical sciences,physical sciences
 101007873,computer and information sciences,clinical medicine
-101007901,mechanical engineering,mechanical engineering
+101007901,mechanical engineering,mathematics
 101007934,clinical medicine,clinical medicine
 101007950,biological sciences,biological sciences
-101008005,social geography,computer and information sciences
+101008005,social geography,psychology
 101008058,environmental engineering,chemical sciences
-101008085,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
+101008085,"electrical engineering, electronic engineering, information engineering",social geography
 101008114,computer and information sciences,medical engineering
 101008159,clinical medicine,medical engineering
 101008193,economics and business,clinical medicine
@@ -4475,11 +4475,11 @@ projectID,y_true,y_pred
 101008500,physical sciences,chemical sciences
 101008626,civil engineering,civil engineering
 101008984,"electrical engineering, electronic engineering, information engineering",environmental engineering
-101009255,medical biotechnology,medical biotechnology
+101009255,medical biotechnology,chemical sciences
 101009283,environmental engineering,environmental engineering
 101009619,materials engineering,materials engineering
 101009685,mechanical engineering,mechanical engineering
-101010029,basic medicine,basic medicine
+101010029,basic medicine,biological sciences
 101010031,physical sciences,"electrical engineering, electronic engineering, information engineering"
 101010139,social geography,environmental engineering
 101010321,computer and information sciences,environmental engineering
@@ -4490,7 +4490,7 @@ projectID,y_true,y_pred
 101015442,computer and information sciences,computer and information sciences
 101015956,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 101016065,computer and information sciences,computer and information sciences
-101016442,computer and information sciences,"electrical engineering, electronic engineering, information engineering"
+101016442,computer and information sciences,sociology
 101016673,biological sciences,computer and information sciences
 101016958,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
 101017008,sociology,sociology
@@ -4501,8 +4501,8 @@ projectID,y_true,y_pred
 101017274,sociology,computer and information sciences
 101017450,political sciences,health sciences
 101017453,computer and information sciences,computer and information sciences
-101017501,earth and related environmental sciences,biological sciences
-101017523,clinical medicine,clinical medicine
+101017501,earth and related environmental sciences,computer and information sciences
+101017523,clinical medicine,"electrical engineering, electronic engineering, information engineering"
 101017603,biological sciences,biological sciences
 101017682,social geography,social geography
 101017702,social geography,social geography
@@ -4531,18 +4531,18 @@ projectID,y_true,y_pred
 101019515,biological sciences,biological sciences
 101019560,biological sciences,biological sciences
 101019613,biological sciences,biological sciences
-101019693,civil engineering,political sciences
+101019693,civil engineering,biological sciences
 101019807,basic medicine,basic medicine
 101019978,physical sciences,physical sciences
 101019998,chemical sciences,physical sciences
 101020005,civil engineering,computer and information sciences
 101020068,economics and business,economics and business
 101020076,arts,sociology
-101020077,political sciences,political sciences
+101020077,political sciences,languages and literature
 101020190,basic medicine,basic medicine
 101020438,physical sciences,physical sciences
 101020558,biological sciences,biological sciences
-101020715,environmental engineering,"electrical engineering, electronic engineering, information engineering"
+101020715,environmental engineering,materials engineering
 101020769,basic medicine,basic medicine
 101021166,chemical sciences,chemical sciences
 101021271,computer and information sciences,computer and information sciences
@@ -4553,11 +4553,11 @@ projectID,y_true,y_pred
 101021857,law,computer and information sciences
 101022257,environmental engineering,environmental engineering
 101022339,computer and information sciences,mathematics
-101022421,basic medicine,clinical medicine
+101022421,basic medicine,biological sciences
 101022449,biological sciences,clinical medicine
 101022498,chemical sciences,chemical sciences
 101022521,computer and information sciences,biological sciences
-101022539,"agriculture, forestry, and fisheries","agriculture, forestry, and fisheries"
+101022539,"agriculture, forestry, and fisheries",biological sciences
 101022565,environmental engineering,environmental engineering
 101022703,sociology,sociology
 101022731,political sciences,sociology
@@ -4580,16 +4580,16 @@ projectID,y_true,y_pred
 101023536,computer and information sciences,basic medicine
 101023593,"agriculture, forestry, and fisheries",biological sciences
 101023666,computer and information sciences,computer and information sciences
-101023721,clinical medicine,clinical medicine
+101023721,clinical medicine,basic medicine
 101023763,biological sciences,biological sciences
-101023931,biological sciences,earth and related environmental sciences
+101023931,biological sciences,biological sciences
 101023989,psychology,biological sciences
 101023993,clinical medicine,clinical medicine
 101024030,clinical medicine,social geography
 101024077,materials engineering,"electrical engineering, electronic engineering, information engineering"
 101024100,biological sciences,biological sciences
 101024144,environmental engineering,environmental engineering
-101024149,materials engineering,social geography
+101024149,materials engineering,computer and information sciences
 101024231,sociology,clinical medicine
 101024264,computer and information sciences,mathematics
 101024357,basic medicine,basic medicine
@@ -4599,8 +4599,8 @@ projectID,y_true,y_pred
 101024523,biological sciences,biological sciences
 101024758,chemical sciences,chemical sciences
 101024805,biological sciences,biological sciences
-101024836,environmental engineering,political sciences
-101024886,earth and related environmental sciences,biological sciences
+101024836,environmental engineering,environmental engineering
+101024886,earth and related environmental sciences,economics and business
 101024970,clinical medicine,biological sciences
 101024996,sociology,computer and information sciences
 101025085,physical sciences,physical sciences
@@ -4608,16 +4608,16 @@ projectID,y_true,y_pred
 101025130,biological sciences,biological sciences
 101025211,physical sciences,physical sciences
 101025327,sociology,earth and related environmental sciences
-101025342,biological sciences,basic medicine
+101025342,biological sciences,biological sciences
 101025429,biological sciences,basic medicine
-101025489,other humanities,law
+101025489,other humanities,sociology
 101025533,computer and information sciences,physical sciences
 101025547,biological sciences,sociology
-101025598,biological sciences,biological sciences
+101025598,biological sciences,history and archaeology
 101025649,biological sciences,biological sciences
 101025683,physical sciences,physical sciences
 101025789,physical sciences,clinical medicine
-101025881,law,sociology
+101025881,law,law
 101025891,basic medicine,biological sciences
 101026000,"agriculture, forestry, and fisheries",sociology
 101026030,biological sciences,biological sciences
@@ -4640,7 +4640,7 @@ projectID,y_true,y_pred
 101026865,clinical medicine,clinical medicine
 101026892,political sciences,political sciences
 101027067,biological sciences,biological sciences
-101027093,biological sciences,biological sciences
+101027093,biological sciences,clinical medicine
 101027187,physical sciences,physical sciences
 101027463,mathematics,mathematics
 101027512,basic medicine,basic medicine
@@ -4656,20 +4656,20 @@ projectID,y_true,y_pred
 101027973,basic medicine,basic medicine
 101028251,sociology,history and archaeology
 101028321,environmental engineering,environmental engineering
-101028354,chemical sciences,chemical sciences
+101028354,chemical sciences,biological sciences
 101028453,chemical sciences,chemical sciences
 101028566,sociology,computer and information sciences
-101028617,mathematics,physical sciences
+101028617,mathematics,mathematics
 101028626,physical sciences,physical sciences
-101028714,basic medicine,basic medicine
-101028724,basic medicine,computer and information sciences
+101028714,basic medicine,clinical medicine
+101028724,basic medicine,"electrical engineering, electronic engineering, information engineering"
 101028744,biological sciences,biological sciences
 101028970,clinical medicine,biological sciences
 101028978,"agriculture, forestry, and fisheries",biological sciences
 101029063,biological sciences,biological sciences
 101029081,biological sciences,basic medicine
 101029190,chemical sciences,chemical sciences
-101029233,political sciences,political sciences
+101029233,political sciences,sociology
 101029270,biological sciences,biological sciences
 101029279,economics and business,economics and business
 101029304,chemical sciences,physical sciences
@@ -4685,7 +4685,7 @@ projectID,y_true,y_pred
 101029791,clinical medicine,clinical medicine
 101029792,civil engineering,computer and information sciences
 101029801,political sciences,political sciences
-101029842,biological sciences,biological sciences
+101029842,biological sciences,physical sciences
 101029853,biological sciences,chemical sciences
 101029870,biological sciences,biological sciences
 101029907,nanotechnology,social geography
@@ -4704,11 +4704,11 @@ projectID,y_true,y_pred
 101030430,mathematics,chemical sciences
 101030479,sociology,sociology
 101030536,"electrical engineering, electronic engineering, information engineering","electrical engineering, electronic engineering, information engineering"
-101030549,earth and related environmental sciences,biological sciences
-101030591,earth and related environmental sciences,biological sciences
+101030549,earth and related environmental sciences,earth and related environmental sciences
+101030591,earth and related environmental sciences,earth and related environmental sciences
 101030688,mathematics,computer and information sciences
 101030691,"electrical engineering, electronic engineering, information engineering",computer and information sciences
-101030728,psychology,psychology
+101030728,psychology,computer and information sciences
 101030735,physical sciences,"electrical engineering, electronic engineering, information engineering"
 101030750,earth and related environmental sciences,earth and related environmental sciences
 101030754,physical sciences,biological sciences
@@ -4731,7 +4731,7 @@ projectID,y_true,y_pred
 101031434,mathematics,mathematics
 101031566,biological sciences,economics and business
 101031596,physical sciences,physical sciences
-101031632,sociology,sociology
+101031632,sociology,computer and information sciences
 101031656,chemical sciences,chemical sciences
 101031698,computer and information sciences,political sciences
 101031711,sociology,sociology
@@ -4746,15 +4746,15 @@ projectID,y_true,y_pred
 101032337,earth and related environmental sciences,chemical sciences
 101032467,arts,political sciences
 101032494,political sciences,sociology
-101032594,history and archaeology,history and archaeology
+101032594,history and archaeology,languages and literature
 101032710,biological sciences,biological sciences
 101032712,sociology,sociology
 101032769,biological sciences,physical sciences
 101032806,mathematics,mathematics
 101032990,biological sciences,biological sciences
-101033260,"electrical engineering, electronic engineering, information engineering",physical sciences
-101033296,sociology,political sciences
-101033310,health sciences,clinical medicine
+101033260,"electrical engineering, electronic engineering, information engineering",computer and information sciences
+101033296,sociology,computer and information sciences
+101033310,health sciences,basic medicine
 101033347,biological sciences,biological sciences
 101033411,environmental engineering,biological sciences
 101033497,sociology,languages and literature
@@ -4778,8 +4778,8 @@ projectID,y_true,y_pred
 101034880,clinical medicine,computer and information sciences
 101034919,medical biotechnology,materials engineering
 101035013,physical sciences,physical sciences
-101035497,earth and related environmental sciences,earth and related environmental sciences
-101035652,economics and business,economics and business
+101035497,earth and related environmental sciences,economics and business
+101035652,economics and business,environmental engineering
 101035794,political sciences,political sciences
 101036337,economics and business,environmental engineering
 101036504,economics and business,economics and business
@@ -4790,7 +4790,7 @@ projectID,y_true,y_pred
 101037193,earth and related environmental sciences,political sciences
 101037293,earth and related environmental sciences,earth and related environmental sciences
 101037389,chemical sciences,environmental engineering
-101037424,earth and related environmental sciences,biological sciences
+101037424,earth and related environmental sciences,earth and related environmental sciences
 101038048,chemical sciences,chemical sciences
 101038057,earth and related environmental sciences,earth and related environmental sciences
 101038059,biological sciences,biological sciences
