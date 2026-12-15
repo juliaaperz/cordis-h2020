@@ -511,7 +511,9 @@ Todos los modelos superan con mucho al baseline. Lo que sacamos de la comparaci�
   logística) es significativa: +0,046 de macro-F1, con un intervalo del 95 % de 0,021 a 0,069.
 - Representaciones: con el mismo clasificador (regresión logística), TF-IDF supera a Word2Vec
   (+0,098) y a BERT congelado (+0,088), y las dos diferencias son significativas. Word2Vec y BERT
-  congelado quedan empatados (-0,010, con un intervalo de -0,030 a 0,009).
+  congelado quedan empatados (-0,010, con un intervalo de -0,030 a 0,009). Ojo: de las tres, solo la
+  regresión logística con TF-IDF usa pesos balanceados (en validación le daban +0,036, sección 5.1), así
+  que parte de esta ventaja puede venir de ahí.
 - BERT congelado frente a fine-tuning: usado solo para sacar características, BERT no mejora a TF-IDF.
   Una posible explicación es que sus pesos se entrenaron con texto general y que, al hacer la media de
   los vectores de los tokens, se diluyen las palabras técnicas que distinguen unas áreas de otras. Con
@@ -766,8 +768,9 @@ significativas: suavizar ayuda, pero no lo suficiente para que la jerarquía com
   basadas en palabras.
 - Clases muy pequeñas. Seis clases tienen 14 proyectos o menos en test y el fine-tuning no acierta
   ninguno (F1 = 0). Además, estas clases hacen más ancho el intervalo del macro-F1.
-- Pesos por clase solo en la regresión logística. Ni la red de PyTorch ni el fine-tuning usan pesos
-  por clase, por lo que la comparación de algoritmos no es del todo equivalente.
+- Pesos por clase solo en la regresión logística con TF-IDF. Ni la regresión logística con Word2Vec o
+  con BERT congelado, ni la red de PyTorch, ni el fine-tuning los usan, así que ni la comparación de
+  representaciones ni la de algoritmos es del todo equivalente.
 - Búsqueda de hiperparámetros limitada. Por el tiempo de GPU en Colab, en el fine-tuning solo probamos
   dos learning rates y un máximo de 3 épocas, y el macro-F1 de validación todavía subía en la última.
   Los clasificadores del segundo paso del jerárquico usan la configuración del plano sin volver a
