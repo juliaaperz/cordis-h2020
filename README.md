@@ -229,6 +229,8 @@ Las siguientes curvas corresponden a las configuraciones seleccionadas para nive
 
 ### 5.3. Fine-tuning de un Transformer
 
+### 5.3. Fine-tuning de un Transformer
+
 En este bloque usamos el mismo `bert-base-uncased`, pero descongelando sus pesos. Con el modelo congelado (sección 4.3), BERT saca vectores genéricos que no saben nada de las categorías EuroSciVoc y todo el peso de aprender la tarea recae en la regresión logística. Al usar `AutoModelForSequenceClassification` (que añade una capa lineal de 768 al número de clases sobre el token `[CLS]`) y entrenar toda la red con nuestras etiquetas, forzamos a que las capas internas de BERT se reajusten para separar nuestras clases.
 
 **Configuración.** Montamos un bucle de entrenamiento en PyTorch con `AdamW` (`weight_decay = 0,01`), entropía cruzada, `max_length = 512`, *batch size* de 16 y un máximo de 3 épocas. Activamos precisión mixta (`autocast` en `float16` con `GradScaler`) para no quedarnos sin memoria en la T4 de Colab y acelerar las épocas. El *learning rate* es muy bajo, del orden de `1e-5`, para ajustar los pesos poco a poco sin destrozar el conocimiento previo del modelo.
@@ -241,7 +243,7 @@ En este bloque usamos el mismo `bert-base-uncased`, pero descongelando sus pesos
 | 2 | 0,366 | 0,359 |
 | 3 | 0,385 | **0,423** |
 
-Nos quedamos con `3e-5`. Para el nivel 1 entrenamos directamente con estos mismos hiperparámetros, sin hacer otra búsqueda aparte.
+Nos quedamos con `3e-5`. Las dos curvas se cruzan (en la época 2 va por delante `2e-5`), así que el criterio fue el mejor macro-F1 alcanzado en validación y no el de una época concreta. Para el nivel 1 entrenamos directamente con estos mismos hiperparámetros, sin hacer otra búsqueda aparte.
 
 ![Curvas de aprendizaje del fine-tuning](figuras/bert_finetune_curvas.png)
 
@@ -260,7 +262,7 @@ Eso sí, el coste computacional es otro mundo. Extraer embeddings congelados es 
 
 **Desbalance.** Entrenamos con entropía cruzada estándar sin pesos por clase (como en la red de la sección 5.2, pero al contrario que en la regresión logística con TF-IDF). Aunque la media sube bastante, el problema de las clases minoritarias sigue ahí: sigue habiendo categorías con F1 = 0 que el modelo casi nunca predice (sección 6.4). La mejora viene de acertar mucho más en las clases frecuentes. Lo lógico habría sido probar una *weighted cross-entropy*, pero por límite de tiempo de GPU en Colab no llegamos a ejecutarlo.
 
-**Limitaciones.** Por tiempo de cómputo solo ajustamos el *learning rate*, dejando fijos el tamaño de lote, el *warmup* y las 3 épocas. Tampoco llegamos a probar variantes entrenadas específicamente en textos científicos como SciBERT, que probablemente encajarían mejor con este corpus. Además, al comparar 4.3 y 5.3 no estamos aislando al 100 % el efecto de descongelar BERT, ya que también cambia el clasificador final (regresión logística frente a la capa lineal sobre `[CLS]`).
+**Limitaciones.** Por tiempo de cómputo solo ajustamos el *learning rate*, dejando fijos el tamaño de lote y las 3 épocas, y sin usar *warmup* ni planificación del learning rate. Tampoco llegamos a probar variantes entrenadas específicamente en textos científicos como SciBERT, que probablemente encajarían mejor con este corpus. Además, al comparar 4.3 y 5.3 no estamos aislando al 100 % el efecto de descongelar BERT, ya que también cambia el clasificador final (regresión logística frente a la capa lineal sobre `[CLS]`).
 
 ## 6. Evaluación comparativa
 
