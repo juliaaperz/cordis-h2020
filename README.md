@@ -238,9 +238,9 @@ En este bloque usamos el mismo `bert-base-uncased`, pero descongelando sus pesos
 
 | Época | Macro-F1 val (lr = 2e-5) | Macro-F1 val (lr = 3e-5) |
 | :---: | :---: | :---: |
-| 1 | `___` | `___` |
-| 2 | `___` | `___` |
-| 3 | `___` | **0,423** |
+| 1 | 0,305 | 0,326 |
+| 2 | 0,366 | 0,359 |
+| 3 | 0,385 | **0,423** |
 
 Nos quedamos con `3e-5`. Para el nivel 1 entrenamos directamente con estos mismos hiperparámetros, sin hacer otra búsqueda aparte.
 
