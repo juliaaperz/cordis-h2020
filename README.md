@@ -252,7 +252,7 @@ Nos quedamos con `3e-5`. Las dos curvas se cruzan (en la época 2 va por delante
 | Etiqueta | Macro-F1 en validación | Accuracy en prueba | Macro-F1 en prueba |
 | :--- | :---: | :---: | :---: |
 | **Nivel 2 (39 clases)** | 0,423 | 0,579 | **0,423** |
-| **Nivel 1 (6 clases)** | — | 0,709 | **0,660** |
+| **Nivel 1 (6 clases)** | 0,653 | 0,709 | **0,660** |
 
 Respecto a BERT congelado (sección 4.3), subimos de 0,289 a 0,423 de macro-F1 en nivel 2 y de 0,569 a 0,660 en nivel 1. El salto se nota mucho más en el nivel 2: separar 39 subáreas específicas requiere adaptar las representaciones internas del modelo, mientras que para distinguir 6 grandes áreas generales los vectores preentrenados ya daban una base aceptable.
 
