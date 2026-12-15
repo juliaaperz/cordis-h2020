@@ -136,7 +136,33 @@ El porcentaje de tokens OOV fue del 3,5 % en validación y del 3,4 % en test. No
 Para clasificar utilizamos un pipeline con StandardScaler y regresión logística. Probamos C = 0,01, 0,1 y 1, seleccionando la configuración mediante macro-F1 de validación en nivel 2. La mejor combinación fue Word2Vec de 300 dimensiones y C = 0,1, con un macro-F1 de validación de 0,284. El escalado se ajustó únicamente con entrenamiento.
 
 ### 4.3. Embeddings contextuales (BERT congelado)
-<!-- María -->
+
+Aquí usamos un Transformer preentrenado (encoder-only) solo como extractor de características, sin tocar sus pesos. A diferencia de TF-IDF (donde cada dimensión es una palabra) o Word2Vec (un vector fijo por palabra), en BERT la representación de cada token cambia según el contexto de la frase: *cell* no tiene el mismo vector en un proyecto de biología que en uno de baterías.
+
+Elegimos `bert-base-uncased` (12 capas, vectores de 768 dimensiones). Es el modelo base que vimos en clase y cabe sin problemas en la GPU gratuita de Colab para poder afinarlo luego en la sección 5.3, así comparamos los dos enfoques manteniendo exactamente la misma arquitectura.
+
+**Longitud de los resúmenes.** BERT tiene un límite estricto de 512 tokens. Como su tokenizador divide las palabras raras en sub-palabras (`photovoltaic` → `photo`, `##vol`, `##taic`), el conteo de palabras de la sección 3 no nos vale y tuvimos que volver a medirlo. La mediana es de `___` tokens por resumen y solo un `___` % pasa de 512. Por eso cortamos por el final y nos quedamos con los primeros 512 tokens (que es donde se resume de qué va el proyecto); siendo tan pocos los casos afectados, no merecía la pena trocear los textos y promediarlos.
+
+![Longitud de los resúmenes en tokens de BERT](figuras/bert_longitud_tokens.png)
+
+**De tokens a un vector por documento.** Como BERT saca un vector por cada token, hay que agruparlos (*pooling*) para tener uno solo por proyecto. Probamos las dos formas estándar:
+- **media:** promediar los estados ocultos de la última capa, usando la máscara de atención para ignorar el relleno (*padding*).
+- **[CLS]:** quedarse directamente con el vector del token especial que BERT mete al principio de cada secuencia.
+
+Sacamos ambos en la misma pasada usando `model.eval()` y `torch.no_grad()` para no alterar los pesos, y decidimos cuál usar mirando validación.
+
+**Clasificador.** Entrenamos un pipeline con `StandardScaler` (ajustado solo con train) y regresión logística, igual que en Word2Vec (sección 4.2), para que la comparación sea justa y no dependa del clasificador. Probamos `C` de 0,01, 0,1 y 1 optimizando el macro-F1 de validación en el nivel 2.
+
+| Pooling | Mejor C | Macro-F1 de validación |
+| :--- | :---: | :---: |
+| **media** | 0,01 | **0,302** |
+| **[CLS]** | 0,01 | 0,282 |
+
+![Comparación de los dos tipos de pooling](figuras/bert_pooling.png)
+
+Nos quedamos con **media y C = 0,01**. Tiene sentido que gane la media: sin reentrenar el modelo, el token `[CLS]` sigue arrastrando la representación de la tarea original con la que se preentrenó BERT, mientras que la media recoge información de toda la frase. Cabría esperar que esta diferencia se redujera al afinar los pesos en la sección 5.3, aunque no llegamos a comprobarlo. Que salga la `C` más baja también cuadra: al trabajar con 768 dimensiones densas hace falta regularizar bastante para no sobreajustar.
+
+Guardamos estos vectores promediados en Drive (`emb_media_*.npy`, respetando el orden de `orden_*.csv`) para reutilizarlos en la red neuronal de la sección 5.2 y ahorrar tiempo de cómputo.
 
 ## 5. Modelos
 ### 5.1. Regresión logística
@@ -203,7 +229,39 @@ Las siguientes curvas corresponden a las configuraciones seleccionadas para nive
 ![Curvas de la red sobre BERT](figuras/bert_mlp_curvas.png)
 
 ### 5.3. Fine-tuning de un Transformer
-<!-- María -->
+
+En este bloque usamos el mismo `bert-base-uncased`, pero descongelando sus pesos. Con el modelo congelado (sección 4.3), BERT saca vectores genéricos que no saben nada de las categorías EuroSciVoc y todo el peso de aprender la tarea recae en la regresión logística. Al usar `AutoModelForSequenceClassification` (que añade una capa lineal de 768 al número de clases sobre el token `[CLS]`) y entrenar toda la red con nuestras etiquetas, forzamos a que las capas internas de BERT se reajusten para separar nuestras clases.
+
+**Configuración.** Montamos un bucle de entrenamiento en PyTorch con `AdamW` (`weight_decay = 0,01`), entropía cruzada, `max_length = 512`, *batch size* de 16 y un máximo de 3 épocas. Activamos precisión mixta (`autocast` en `float16` con `GradScaler`) para no quedarnos sin memoria en la T4 de Colab y acelerar las épocas. El *learning rate* es muy bajo, del orden de `1e-5`, para ajustar los pesos poco a poco sin destrozar el conocimiento previo del modelo.
+
+**Selección del learning rate y de la época.** Evaluamos en validación al terminar cada época y guardamos los pesos de la mejor (con *early stopping* de paciencia 1 sobre el macro-F1 de validación). Probamos dos *learning rates*:
+
+| Época | Macro-F1 val (lr = 2e-5) | Macro-F1 val (lr = 3e-5) |
+| :---: | :---: | :---: |
+| 1 | `___` | `___` |
+| 2 | `___` | `___` |
+| 3 | `___` | **0,423** |
+
+Nos quedamos con `3e-5`. Para el nivel 1 entrenamos directamente con estos mismos hiperparámetros, sin hacer otra búsqueda aparte.
+
+![Curvas de aprendizaje del fine-tuning](figuras/bert_finetune_curvas.png)
+
+**Lectura de las curvas.** `___` *(comentar aquí lo que se ve en los CSV)*. Hay que tener en cuenta que la pérdida y el macro-F1 miran cosas distintas: la pérdida penaliza lo calibradas que están las probabilidades (si el modelo se confía demasiado y falla, sube mucho), mientras que el macro-F1 solo evalúa la clase predicha tras el `argmax`. Es normal que el modelo empiece a sobreajustar en probabilidades antes de que caiga su acierto en clasificación, por eso usamos el macro-F1 como criterio para guardar el mejor checkpoint.
+
+**Resultados.**
+
+| Etiqueta | Macro-F1 en validación | Accuracy en prueba | Macro-F1 en prueba |
+| :--- | :---: | :---: | :---: |
+| **Nivel 2 (39 clases)** | 0,423 | 0,579 | **0,423** |
+| **Nivel 1 (6 clases)** | — | 0,709 | **0,660** |
+
+Respecto a BERT congelado (sección 4.3), subimos de 0,289 a 0,423 de macro-F1 en nivel 2 y de 0,569 a 0,660 en nivel 1. El salto se nota mucho más en el nivel 2: separar 39 subáreas específicas requiere adaptar las representaciones internas del modelo, mientras que para distinguir 6 grandes áreas generales los vectores preentrenados ya daban una base aceptable.
+
+Eso sí, el coste computacional es otro mundo. Extraer embeddings congelados es una sola pasada *forward* que queda guardada en disco para usarla en cualquier modelo (como hacemos en la 5.2); hacer *fine-tuning* implica actualizar 110 millones de parámetros durante 3 épocas cada vez, generando un modelo pesado que solo sirve para este nivel concreto.
+
+**Desbalance.** Entrenamos con entropía cruzada estándar sin pesos por clase (como en la red de la sección 5.2, pero al contrario que en la regresión logística con TF-IDF). Aunque la media sube bastante, el problema de las clases minoritarias sigue ahí: sigue habiendo categorías con F1 = 0 que el modelo casi nunca predice (sección 6.4). La mejora viene de acertar mucho más en las clases frecuentes. Lo lógico habría sido probar una *weighted cross-entropy*, pero por límite de tiempo de GPU en Colab no llegamos a ejecutarlo.
+
+**Limitaciones.** Por tiempo de cómputo solo ajustamos el *learning rate*, dejando fijos el tamaño de lote, el *warmup* y las 3 épocas. Tampoco llegamos a probar variantes entrenadas específicamente en textos científicos como SciBERT, que probablemente encajarían mejor con este corpus. Además, al comparar 4.3 y 5.3 no estamos aislando al 100 % el efecto de descongelar BERT, ya que también cambia el clasificador final (regresión logística frente a la capa lineal sobre `[CLS]`).
 
 ## 6. Evaluación comparativa
 
