@@ -141,8 +141,7 @@ Aquí usamos un Transformer preentrenado (encoder-only) solo como extractor de c
 
 Elegimos `bert-base-uncased` (12 capas, vectores de 768 dimensiones). Es el modelo base que vimos en clase y cabe sin problemas en la GPU gratuita de Colab para poder afinarlo luego en la sección 5.3, así comparamos los dos enfoques manteniendo exactamente la misma arquitectura.
 
-**Longitud de los resúmenes.** BERT tiene un límite estricto de 512 tokens. Como su tokenizador divide las palabras raras en sub-palabras (`photovoltaic` → `photo`, `##vol`, `##taic`), el conteo de palabras de la sección 3 no nos vale y tuvimos que volver a medirlo. La mediana es de `___` tokens por resumen y solo un `___` % pasa de 512. Por eso cortamos por el final y nos quedamos con los primeros 512 tokens (que es donde se resume de qué va el proyecto); siendo tan pocos los casos afectados, no merecía la pena trocear los textos y promediarlos.
-
+**Longitud de los resúmenes.** BERT tiene un límite estricto de 512 tokens. Como su tokenizador divide las palabras raras en sub-palabras (`photovoltaic` → `photo`, `##vol`, `##taic`), el conteo de palabras de la sección 3 no nos vale y tuvimos que volver a medirlo. La mediana es de 366 tokens por resumen y solo un 0,1 % pasa de 512. Por eso cortamos por el final y nos quedamos con los primeros 512 tokens (que es donde se resume de qué va el proyecto); siendo tan pocos los casos afectados, no merecía la pena trocear los textos y promediarlos.
 ![Longitud de los resúmenes en tokens de BERT](figuras/bert_longitud_tokens.png)
 
 **De tokens a un vector por documento.** Como BERT saca un vector por cada token, hay que agruparlos (*pooling*) para tener uno solo por proyecto. Probamos las dos formas estándar:
