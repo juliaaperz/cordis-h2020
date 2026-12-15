@@ -229,8 +229,6 @@ Las siguientes curvas corresponden a las configuraciones seleccionadas para nive
 
 ### 5.3. Fine-tuning de un Transformer
 
-### 5.3. Fine-tuning de un Transformer
-
 En este bloque usamos el mismo `bert-base-uncased`, pero descongelando sus pesos. Con el modelo congelado (sección 4.3), BERT saca vectores genéricos que no saben nada de las categorías EuroSciVoc y todo el peso de aprender la tarea recae en la regresión logística. Al usar `AutoModelForSequenceClassification` (que añade una capa lineal de 768 al número de clases sobre el token `[CLS]`) y entrenar toda la red con nuestras etiquetas, forzamos a que las capas internas de BERT se reajusten para separar nuestras clases.
 
 **Configuración.** Montamos un bucle de entrenamiento en PyTorch con `AdamW` (`weight_decay = 0,01`), entropía cruzada, `max_length = 512`, *batch size* de 16 y un máximo de 3 épocas. Activamos precisión mixta (`autocast` en `float16` con `GradScaler`) para no quedarnos sin memoria en la T4 de Colab y acelerar las épocas. El *learning rate* es muy bajo, del orden de `1e-5`, para ajustar los pesos poco a poco sin destrozar el conocimiento previo del modelo.
