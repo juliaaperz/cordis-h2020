@@ -245,7 +245,7 @@ Nos quedamos con `3e-5`. Para el nivel 1 entrenamos directamente con estos mismo
 
 ![Curvas de aprendizaje del fine-tuning](figuras/bert_finetune_curvas.png)
 
-**Lectura de las curvas.** `___` *(comentar aquí lo que se ve en los CSV)*. Hay que tener en cuenta que la pérdida y el macro-F1 miran cosas distintas: la pérdida penaliza lo calibradas que están las probabilidades (si el modelo se confía demasiado y falla, sube mucho), mientras que el macro-F1 solo evalúa la clase predicha tras el `argmax`. Es normal que el modelo empiece a sobreajustar en probabilidades antes de que caiga su acierto en clasificación, por eso usamos el macro-F1 como criterio para guardar el mejor checkpoint.
+**Lectura de las curvas.** Con los dos *learning rates* la pérdida de entrenamiento cae con fuerza (de 2,11 a 1,22 con `2e-5` y de 2,02 a 1,17 con `3e-5`), pero la de validación también baja en las tres épocas, aunque cada vez menos (1,68 → 1,51 → 1,49 y 1,61 → 1,51 → 1,49), y el macro-F1 de validación sigue subiendo hasta el final. Es decir, el modelo todavía no ha empezado a sobreajustar: el tope de 3 épocas lo pusimos nosotras por el tiempo de GPU disponible, no porque dejara de mejorar, así que con más épocas probablemente habríamos sacado algo más. Aun así, conviene tener en cuenta que la pérdida y el macro-F1 miran cosas distintas: la pérdida penaliza lo calibradas que están las probabilidades (si el modelo se confía demasiado y falla, sube mucho), mientras que el macro-F1 solo evalúa la clase predicha tras el `argmax`. Un modelo puede empezar a descalibrarse antes de que caiga su acierto en clasificación, y por eso usamos el macro-F1 como criterio para guardar el mejor checkpoint.
 
 **Resultados.**
 
